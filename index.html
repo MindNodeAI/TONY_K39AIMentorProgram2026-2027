@@ -3,7 +3,7 @@
 <head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <meta name="theme-color" content="#0b2038">
- <meta name="description" content="新光人壽 x 龍華科大 AI指導員/領航員 共學計畫入口。探索3次精華工作坊、7次工具應用課程，以及TONY楊文澤老師原創18套保險教學Skill。">
+ <meta name="description" content="新光人壽 x 龍華科大 AI指導員/領航員 共學計畫入口。探索3次精華工作坊、7次工具應用課程，以及TONY楊文澤老師原創保險教學 Skill。">
  <title>新光人壽 x 龍華科大 AI指導員/領航員 共學計畫</title>
  <link rel="icon" href="https://firebasestorage.googleapis.com/v0/b/k16-tony-ai-wisdom-platform.firebasestorage.app/o/assets%2F6av64EOvvqQNAIoXqcPfHC5BBeF3%2F1793628824605_DMCC%E9%80%8F%E6%98%8ELOGO.png?alt=media&token=3c7472cc-a7f1-4c3e-bdf3-cd8d715dccf6" type="image/png">
  <style>
@@ -426,6 +426,15 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
  .lesson-content{padding:14px 18px 20px}
  .footer-top{grid-template-columns:1fr}
 }
+#catalog-form{margin:14px 0}
+#catalog-form fieldset{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px}
+#catalog-form legend{font-weight:750;padding:0 6px}
+#catalog-form label{display:grid;gap:4px;font-weight:650}
+#catalog-form .wide{grid-column:1/-1}
+#catalog-form input,#catalog-form select,#catalog-form textarea{box-sizing:border-box;width:100%;font:inherit;color:var(--ink);border:1px solid #aebec6;border-radius:6px;padding:7px;background:white}
+#catalog-status{margin:8px 0;color:#253f52;font-size:14px}
+.catalog-delete{color:#9b2924;border-color:#dcb9b6}
+.catalog-manual{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
 </style>
 </head>
 <body>
@@ -444,11 +453,11 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
   <div class="auth-hero-info">
    <p class="eyebrow" style="color:var(--lime);margin-bottom:12px">● 2026—2027 產學合作計畫</p>
    <h1>把專業經驗，<br>轉成 <span>AI 服務力。</span></h1>
-   <p>歡迎來到「新光人壽 x 龍華科大 AI指導員/領航員 共學計畫」全端學習系統。完成會員註冊與信箱驗證後，即可完整探索 3 次精華工作坊、7 次工具應用課程，以及 TONY 楊文澤老師原創開發的 18 套保險情境教學 Skill。</p>
+   <p>歡迎來到「新光人壽 x 龍華科大 AI指導員/領航員 共學計畫」全端學習系統。完成會員註冊與信箱驗證後，即可完整探索 3 次精華工作坊、7 次工具應用課程，以及 TONY 楊文澤老師原創開發的 <span data-total-skills>20</span> 套保險情境教學 Skill。</p>
    <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:#e2e8f0;font-weight:650">
     <span>✓ 03 大學習主線</span>
     <span>✓ 07 大實作分項</span>
-    <span>✓ 18 套原創教學 Skill</span>
+    <span>✓ <span data-total-skills>20</span> 套原創教學 Skill</span>
    </div>
    <div class="auth-Creator-mini">
     <img src="https://firebasestorage.googleapis.com/v0/b/k16-tony-ai-wisdom-platform.firebasestorage.app/o/assets%2F6av64EOvvqQNAIoXqcPfHC5BBeF3%2F1787580326393_ChatGPT%20Image%202026%E5%B9%B46%E6%9C%8819%E6%97%A5%20%E4%B8%8A%E5%8D%8811_16_14.png?alt=media&token=3c85de41-f36f-46e5-a97a-7bc7eb83a027" alt="TONY 楊文澤老師">
@@ -662,7 +671,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
     <p>共學 <span>×</span> 共創 <span>×</span> 共好</p>
     <div><strong>03</strong><span>大學習主線</span></div>
     <div><strong>07</strong><span>大實作分項</span></div>
-    <div><strong>18</strong><span>套教學 Skill</span></div>
+    <div><strong data-total-skills>20</strong><span>套教學 Skill</span></div>
     <a href="#about" class="scroll-note">SCROLL TO EXPLORE <span>↓</span></a>
    </div>
   </section>
@@ -691,7 +700,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
    </div>
   </section>
 
-  <!-- 三大主線與七大分項（同步對應最適化後的 18 套 Skill） -->
+  <!-- 三大主線與七大分項（同步對應最適化後的 <span data-total-skills>20</span> 套 Skill） -->
   <section class="track-section">
    <div class="container">
     <div class="section-heading">
@@ -699,7 +708,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
       <p class="eyebrow">02 / LEARNING FRAMEWORK</p>
       <h2>三大主線，<br>串起七項工作能力。</h2>
      </div>
-     <p>從溝通、效率到創意表達。<br>18 套 Skill 零重複精準配置於七大實作分項。</p>
+     <p>從溝通、效率到創意表達。<br><span data-total-skills>20</span> 套 Skill 零重複精準配置於七大實作分項。</p>
     </div>
     <div class="track-grid">
      <article class="track-card">
@@ -730,7 +739,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
       <p>讓保險常識成為故事漫畫與短片，並實現一源多創的內容轉製。</p>
       <div class="track-topics">
        <div class="track-topic-row"><span>06 保險常識 8 格漫畫</span><code>H18</code></div>
-       <div class="track-topic-row"><span>07 短影音敘事與製作</span><code>32 · 43 · 30</code></div>
+       <div class="track-topic-row"><span>07 短影音敘事與製作</span><code>32 · 43 · 30 · 54 · M17</code></div>
       </div>
      </article>
     </div>
@@ -750,19 +759,19 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
      <div class="path-tag">AI NAVIGATOR / 精華工作坊</div>
      <div class="path-title"><h3>AI 領航員</h3><span><b>3</b>次</span></div>
      <p class="path-desc">快速串起關鍵能力，<br>把一個情境做成一組可應用成果。</p>
-     <div class="path-meta"><span>每次 3 小時</span><span>共 9 小時</span><span>10 套核心 Skill 實作</span></div>
+     <div class="path-meta"><span>每次 3 小時</span><span>共 9 小時</span><span><span data-nav-total>12</span> 套核心 Skill 實作</span></div>
      <ul>
       <li>W1：客戶溝通對練、LINE 關懷貼圖與節慶賀卡 (H11/01/H19)</li>
       <li>W2：整合 Gemini Notebook、新聞整理、簡報與資訊圖卡 (N02/H10/N03/N04)</li>
-      <li>W3：結合顧問數位孿生、8格漫畫與短影音敘事腳本 (H18/32/20)</li>
+      <li>W3：結合顧問數位孿生、8 格漫畫、腳本、分鏡與短片製作 (H18/32/20/54/M17)</li>
      </ul>
      <button class="path-button" data-select-path="navigator">查看 3 次精華工作坊 <span>↗</span></button>
     </article>
     <article class="path-card educator-card">
      <div class="path-tag">AI EDUCATOR / 工具應用課程</div>
      <div class="path-title"><h3>AI 指導員</h3><span><b>7</b>次</span></div>
-     <p class="path-desc">逐項建立操作與引導能力，<br>18 套 Skill 零重複完整掌握，能實作也能陪伴他人。</p>
-     <div class="path-meta"><span>七大分項</span><span>18 套 Skill 全覆蓋</span><span>零重複最適配</span></div>
+     <p class="path-desc">逐項建立操作與引導能力，<br><span data-total-skills>20</span> 套 Skill 零重複完整掌握，能實作也能陪伴他人。</p>
+     <div class="path-meta"><span>七大分項</span><span><span data-total-skills>20</span> 套 Skill 全覆蓋</span><span>零重複最適配</span></div>
      <ul>
       <li>每次聚焦一項核心分項，對應專屬不重複 Skill</li>
       <li>保留老師示範、同儕修訂與換題重做</li>
@@ -810,7 +819,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
      <p class="eyebrow">05 / SKILL LIBRARY</p>
      <h2>把方法帶走，<br>讓能力留下來。</h2>
     </div>
-    <p>18 套保險情境教學 Skill。<br>先讀專屬實戰手冊，再依課程單元選用與實作。</p>
+    <p><span data-total-skills>20</span> 套保險情境教學 Skill。<br>先讀專屬實戰手冊，再依課程單元選用與實作。</p>
    </div>
    <div class="resource-toolbar">
     <label class="search-box">
@@ -821,16 +830,16 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
     <label class="filter-select">
      <span class="sr-only">篩選主線</span>
      <select id="resource-track">
-      <option value="all">全部學習主線 (18套)</option>
+      <option value="all">全部學習主線 (20套)</option>
       <option value="communication">溝通與客戶經營 (7套)</option>
-      <option value="efficiency">知識整理與效率 (6套)</option>
-      <option value="storytelling">創意敘事與影音 (3套)</option>
-      <option value="common">跨單元核心治理與轉製 (2套)</option>
+      <option value="efficiency">知識整理與效率 (5套)</option>
+      <option value="storytelling">創意敘事與影音 (5套)</option>
+      <option value="common">跨單元核心治理與轉製 (3套)</option>
      </select>
     </label>
    </div>
    <div class="results-bar">
-    <p id="resource-count" role="status">18 套 Skill</p>
+    <p id="resource-count" role="status"><span data-total-skills>20</span> 套 Skill</p>
     <button id="clear-filters" class="clear-filter" hidden>清除篩選 ×</button>
    </div>
    <div class="resource-grid" id="resource-grid"></div>
@@ -840,7 +849,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
     <p>試試「保險」、「漫畫」或代碼，也可以清除篩選。</p>
     <button class="button button-dark" id="empty-clear">清除篩選</button>
    </div>
-   <button class="show-more" id="show-more">展開全部 18 套 Skill <span>↓</span></button>
+   <button class="show-more" id="show-more">展開全部 <span data-total-skills>20</span> 套 Skill <span>↓</span></button>
    <p class="resource-note"><span aria-hidden="true">ⓘ</span> 點擊「使用說明」可立即閱讀每套 Skill 的專屬實戰手冊。Skill 檔案下載由最高管理員於後台雲端管理開放。</p>
   </section>
 
@@ -1011,7 +1020,7 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
  <div class="admin-toolbar">
   <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
    <button type="button" class="admin-tab-switch-btn active" data-admin-tab="members">👥 會員名單與權限管理</button>
-   <button type="button" class="admin-tab-switch-btn" data-admin-tab="skills-storage" id="admin-tab-btn-skills">📦 Skill 檔案上傳管理 (最高管理員專屬)</button>
+   <button type="button" class="admin-tab-switch-btn" data-admin-tab="skills-storage" id="admin-tab-btn-skills">📦 Skill 管理</button>
    <button type="button" class="admin-tab-switch-btn" data-admin-tab="ai-report">📊 AI 分析報告 & 匯出 Word</button>
   </div>
   <div id="admin-member-tools" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
@@ -1052,14 +1061,34 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
   <div class="ai-report-box" style="margin-top:0;margin-bottom:14px;background:#eff6ff;border-color:#bfdbfe">
    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
     <div>
-     <h3 style="font-size:16px;margin:0 0 4px;color:#0b2038">📦 18 套保險情境教學 Skill｜Firebase Storage 雲端檔案管理</h3>
+     <h3 style="font-size:16px;margin:0 0 4px;color:#0b2038">📦 <span data-total-skills>20</span> 套保險情境教學 Skill｜Firebase Storage 雲端檔案管理</h3>
      <p style="font-size:13px;color:#334155;margin:0">
-      🔒 <strong>最高管理員專屬權限（mindnodeai@gmail.com）：</strong>於此處上傳各單元 Skill 檔案。重新上傳新檔案將<strong>直接覆蓋</strong>原有雲端檔案，並即時開啟前台「下載 Skill ↗」按鈕。
+      🔒 <strong>最高管理員專屬權限（mindnodeai@gmail.com）：</strong>新增 Skill 時選擇課程單元。上傳教材後，學員即可從資源庫下載。刪除 Skill 將同步移除課程入口。
      </p>
     </div>
     <span id="skill-Creator-lock-badge" class="role-tag creator">👑 最高管理員操作模式</span>
    </div>
   </div>
+<div id="catalog-tools" hidden>
+ <button type="button" id="catalog-new" class="button button-dark" aria-expanded="false" aria-controls="catalog-form">＋ 新增 Skill</button>
+ <form id="catalog-form" hidden>
+  <fieldset id="catalog-fields">
+   <legend>新增課程 Skill</legend>
+   <label class="wide">教材 ZIP（選填，可讀入 SKILL.md）<input id="catalog-zip" type="file" accept=".zip"></label>
+   <label>Skill 代碼<input id="catalog-code" required maxlength="32" placeholder="例如 M18"></label>
+   <label>版本<input id="catalog-version" required maxlength="40" value="1.0.0"></label>
+   <label class="wide">Skill 名稱<input id="catalog-title" required maxlength="160"></label>
+   <label>AI 指導員單元<select id="catalog-edu" required></select></label>
+   <label>AI 領航員工作坊<select id="catalog-nav"></select></label>
+   <label>資源庫分類<select id="catalog-track"></select></label>
+   <label class="wide">用途說明<textarea id="catalog-description" required maxlength="3000" rows="2"></textarea></label>
+   <label class="wide">示範任務（選填）<textarea id="catalog-example" maxlength="4000" rows="2"></textarea></label>
+   <label class="wide">使用手冊（可修改匯入的文字）<textarea id="catalog-manual" rows="5"></textarea></label>
+   <div class="wide"><button class="button button-dark" type="submit" id="catalog-submit">儲存並加入課程</button> <button type="button" class="table-btn" id="catalog-cancel">取消</button></div>
+  </fieldset>
+ </form>
+</div>
+<p id="catalog-status" role="status" aria-live="polite"></p>
   <div class="admin-table-wrap">
    <table class="admin-table">
     <thead>
@@ -1068,11 +1097,11 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
       <th>Skill 名稱與對應單元</th>
       <th>前台下載狀態</th>
       <th>目前雲端檔案名稱 / 更新時間</th>
-      <th>上傳 / 覆蓋更新檔案 (僅限最高管理員)</th>
+      <th>教材與管理操作</th>
      </tr>
     </thead>
     <tbody id="admin-skills-tbody">
-     <tr><td colspan="5" style="text-align:center;padding:30px">載入 18 套 Skill 檔案狀態中...</td></tr>
+     <tr><td colspan="5" style="text-align:center;padding:30px">載入 <span data-total-skills>20</span> 套 Skill 檔案狀態中...</td></tr>
     </tbody>
    </table>
   </div>
@@ -1083,13 +1112,13 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
   <div class="ai-report-box">
    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px">
     <h3 style="font-size:17px;margin:0">📈 產學合作計畫 AI 智慧分析報告生成器</h3>
-    <span class="role-tag admin" style="font-size:12px;padding:5px 12px">🤖 驅動模型：gemini-4-hydrogen</span>
+    <span class="role-tag admin" style="font-size:12px;padding:5px 12px"><label>Gemini 模型 <input id="report-model" value="gemini-4-hydrogen" aria-label="Gemini 模型 ID" style="max-width:18em"></label></span>
    </div>
-   <p style="font-size:13px;color:#64748b;margin-bottom:14px">設定統計起訖時間，透過 <strong>gemini-4-hydrogen</strong> 針對期間內註冊與活躍之 AI 指導員、AI 領航員、學員、輔導老師及各企業/學校參與度產出結構化洞察報告，並可一鍵下載為 Word (.doc) 檔案。</p>
+   <p style="font-size:13px;color:#64748b;margin-bottom:14px">設定統計起訖時間，透過選定的 Gemini 模型 分析期間內註冊的會員、所屬單位及這批會員的累計登入次數，並可一鍵下載為 Word (.doc) 檔案。</p>
    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid #cbd5e1;padding:10px 14px;border-radius:8px;margin-bottom:14px">
     <label for="gemini-api-key-input" style="font-size:12px;font-weight:800;color:#0b2038;white-space:nowrap">🔑 Gemini API Key：</label>
     <div class="pwd-wrapper" style="flex:1;min-width:220px">
-     <input type="password" id="gemini-api-key-input" placeholder="輸入 Google AI Studio API Key 以啟用 gemini-4-hydrogen 即時推理（僅儲存於本機瀏覽器）" style="width:100%;padding:7px 38px 7px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:12px">
+     <input type="password" id="gemini-api-key-input" placeholder="輸入 Google AI Studio API Key 以啟用 Gemini 即時分析（僅儲存於本機瀏覽器）" style="width:100%;padding:7px 38px 7px 10px;border:1px solid #cbd5e1;border-radius:6px;font-size:12px">
      <button type="button" class="pwd-toggle" id="toggle-gemini-key-btn" aria-label="顯示或隱藏 API Key">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
      </button>
@@ -1105,11 +1134,11 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
      <label for="report-end-date" style="display:block;font-size:12px;font-weight:700;margin-bottom:4px">結束日期</label>
      <input type="date" id="report-end-date" style="padding:8px 12px;border:1px solid #cbd5e1;border-radius:6px;font-size:13px">
     </div>
-    <button type="button" class="button button-dark" id="generate-ai-report-btn" style="padding:9px 16px;font-size:13px">✨ 以 gemini-4-hydrogen 產出報告</button>
+    <button type="button" class="button button-dark" id="generate-ai-report-btn" style="padding:9px 16px;font-size:13px">✨ 產出分析報告</button>
     <button type="button" class="button button-lime" id="export-word-btn" style="padding:9px 16px;font-size:13px">📄 輸出成 WORD 檔 (.doc)</button>
    </div>
    <div id="ai-report-container" class="ai-report-output">
-    <p style="color:#64748b;text-align:center;margin:24px 0">請點擊上方「✨ 以 gemini-4-hydrogen 產出報告」按鈕以生成最新數據分析報告。</p>
+    <p style="color:#64748b;text-align:center;margin:24px 0">請點擊上方「✨ 產出分析報告」按鈕以生成最新數據分析報告。</p>
    </div>
   </div>
  </div>
@@ -1129,7 +1158,22 @@ dialog::backdrop{background:#061727ad;backdrop-filter:blur(4px)}
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<!-- ==================== 課程資料、最適配 Skill 對應矩陣與 18 套專屬深度實戰手冊 ==================== -->
+<!-- ==================== 課程資料、最適配 Skill 對應矩陣與 <span data-total-skills>20</span> 套專屬深度實戰手冊 ==================== -->
+<script>
+/*!
+
+JSZip v3.10.1 - A JavaScript class for generating and reading zip files
+<http://stuartk.com/jszip>
+
+(c) 2009-2016 Stuart Knightley <stuart [at] stuartk.com>
+Dual licenced under the MIT license or GPLv3. See https://raw.github.com/Stuk/jszip/main/LICENSE.markdown.
+
+JSZip uses the library pako released under the MIT license :
+https://github.com/nodeca/pako/blob/main/LICENSE
+*/
+
+!function(e){if("object"==typeof exports&&"undefined"!=typeof module)module.exports=e();else if("function"==typeof define&&define.amd)define([],e);else{("undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof self?self:this).JSZip=e()}}(function(){return function s(a,o,h){function u(r,e){if(!o[r]){if(!a[r]){var t="function"==typeof require&&require;if(!e&&t)return t(r,!0);if(l)return l(r,!0);var n=new Error("Cannot find module '"+r+"'");throw n.code="MODULE_NOT_FOUND",n}var i=o[r]={exports:{}};a[r][0].call(i.exports,function(e){var t=a[r][1][e];return u(t||e)},i,i.exports,s,a,o,h)}return o[r].exports}for(var l="function"==typeof require&&require,e=0;e<h.length;e++)u(h[e]);return u}({1:[function(e,t,r){"use strict";var d=e("./utils"),c=e("./support"),p="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";r.encode=function(e){for(var t,r,n,i,s,a,o,h=[],u=0,l=e.length,f=l,c="string"!==d.getTypeOf(e);u<e.length;)f=l-u,n=c?(t=e[u++],r=u<l?e[u++]:0,u<l?e[u++]:0):(t=e.charCodeAt(u++),r=u<l?e.charCodeAt(u++):0,u<l?e.charCodeAt(u++):0),i=t>>2,s=(3&t)<<4|r>>4,a=1<f?(15&r)<<2|n>>6:64,o=2<f?63&n:64,h.push(p.charAt(i)+p.charAt(s)+p.charAt(a)+p.charAt(o));return h.join("")},r.decode=function(e){var t,r,n,i,s,a,o=0,h=0,u="data:";if(e.substr(0,u.length)===u)throw new Error("Invalid base64 input, it looks like a data url.");var l,f=3*(e=e.replace(/[^A-Za-z0-9+/=]/g,"")).length/4;if(e.charAt(e.length-1)===p.charAt(64)&&f--,e.charAt(e.length-2)===p.charAt(64)&&f--,f%1!=0)throw new Error("Invalid base64 input, bad content length.");for(l=c.uint8array?new Uint8Array(0|f):new Array(0|f);o<e.length;)t=p.indexOf(e.charAt(o++))<<2|(i=p.indexOf(e.charAt(o++)))>>4,r=(15&i)<<4|(s=p.indexOf(e.charAt(o++)))>>2,n=(3&s)<<6|(a=p.indexOf(e.charAt(o++))),l[h++]=t,64!==s&&(l[h++]=r),64!==a&&(l[h++]=n);return l}},{"./support":30,"./utils":32}],2:[function(e,t,r){"use strict";var n=e("./external"),i=e("./stream/DataWorker"),s=e("./stream/Crc32Probe"),a=e("./stream/DataLengthProbe");function o(e,t,r,n,i){this.compressedSize=e,this.uncompressedSize=t,this.crc32=r,this.compression=n,this.compressedContent=i}o.prototype={getContentWorker:function(){var e=new i(n.Promise.resolve(this.compressedContent)).pipe(this.compression.uncompressWorker()).pipe(new a("data_length")),t=this;return e.on("end",function(){if(this.streamInfo.data_length!==t.uncompressedSize)throw new Error("Bug : uncompressed data size mismatch")}),e},getCompressedWorker:function(){return new i(n.Promise.resolve(this.compressedContent)).withStreamInfo("compressedSize",this.compressedSize).withStreamInfo("uncompressedSize",this.uncompressedSize).withStreamInfo("crc32",this.crc32).withStreamInfo("compression",this.compression)}},o.createWorkerFrom=function(e,t,r){return e.pipe(new s).pipe(new a("uncompressedSize")).pipe(t.compressWorker(r)).pipe(new a("compressedSize")).withStreamInfo("compression",t)},t.exports=o},{"./external":6,"./stream/Crc32Probe":25,"./stream/DataLengthProbe":26,"./stream/DataWorker":27}],3:[function(e,t,r){"use strict";var n=e("./stream/GenericWorker");r.STORE={magic:"\0\0",compressWorker:function(){return new n("STORE compression")},uncompressWorker:function(){return new n("STORE decompression")}},r.DEFLATE=e("./flate")},{"./flate":7,"./stream/GenericWorker":28}],4:[function(e,t,r){"use strict";var n=e("./utils");var o=function(){for(var e,t=[],r=0;r<256;r++){e=r;for(var n=0;n<8;n++)e=1&e?3988292384^e>>>1:e>>>1;t[r]=e}return t}();t.exports=function(e,t){return void 0!==e&&e.length?"string"!==n.getTypeOf(e)?function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t[a])];return-1^e}(0|t,e,e.length,0):function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t.charCodeAt(a))];return-1^e}(0|t,e,e.length,0):0}},{"./utils":32}],5:[function(e,t,r){"use strict";r.base64=!1,r.binary=!1,r.dir=!1,r.createFolders=!0,r.date=null,r.compression=null,r.compressionOptions=null,r.comment=null,r.unixPermissions=null,r.dosPermissions=null},{}],6:[function(e,t,r){"use strict";var n=null;n="undefined"!=typeof Promise?Promise:e("lie"),t.exports={Promise:n}},{lie:37}],7:[function(e,t,r){"use strict";var n="undefined"!=typeof Uint8Array&&"undefined"!=typeof Uint16Array&&"undefined"!=typeof Uint32Array,i=e("pako"),s=e("./utils"),a=e("./stream/GenericWorker"),o=n?"uint8array":"array";function h(e,t){a.call(this,"FlateWorker/"+e),this._pako=null,this._pakoAction=e,this._pakoOptions=t,this.meta={}}r.magic="\b\0",s.inherits(h,a),h.prototype.processChunk=function(e){this.meta=e.meta,null===this._pako&&this._createPako(),this._pako.push(s.transformTo(o,e.data),!1)},h.prototype.flush=function(){a.prototype.flush.call(this),null===this._pako&&this._createPako(),this._pako.push([],!0)},h.prototype.cleanUp=function(){a.prototype.cleanUp.call(this),this._pako=null},h.prototype._createPako=function(){this._pako=new i[this._pakoAction]({raw:!0,level:this._pakoOptions.level||-1});var t=this;this._pako.onData=function(e){t.push({data:e,meta:t.meta})}},r.compressWorker=function(e){return new h("Deflate",e)},r.uncompressWorker=function(){return new h("Inflate",{})}},{"./stream/GenericWorker":28,"./utils":32,pako:38}],8:[function(e,t,r){"use strict";function A(e,t){var r,n="";for(r=0;r<t;r++)n+=String.fromCharCode(255&e),e>>>=8;return n}function n(e,t,r,n,i,s){var a,o,h=e.file,u=e.compression,l=s!==O.utf8encode,f=I.transformTo("string",s(h.name)),c=I.transformTo("string",O.utf8encode(h.name)),d=h.comment,p=I.transformTo("string",s(d)),m=I.transformTo("string",O.utf8encode(d)),_=c.length!==h.name.length,g=m.length!==d.length,b="",v="",y="",w=h.dir,k=h.date,x={crc32:0,compressedSize:0,uncompressedSize:0};t&&!r||(x.crc32=e.crc32,x.compressedSize=e.compressedSize,x.uncompressedSize=e.uncompressedSize);var S=0;t&&(S|=8),l||!_&&!g||(S|=2048);var z=0,C=0;w&&(z|=16),"UNIX"===i?(C=798,z|=function(e,t){var r=e;return e||(r=t?16893:33204),(65535&r)<<16}(h.unixPermissions,w)):(C=20,z|=function(e){return 63&(e||0)}(h.dosPermissions)),a=k.getUTCHours(),a<<=6,a|=k.getUTCMinutes(),a<<=5,a|=k.getUTCSeconds()/2,o=k.getUTCFullYear()-1980,o<<=4,o|=k.getUTCMonth()+1,o<<=5,o|=k.getUTCDate(),_&&(v=A(1,1)+A(B(f),4)+c,b+="up"+A(v.length,2)+v),g&&(y=A(1,1)+A(B(p),4)+m,b+="uc"+A(y.length,2)+y);var E="";return E+="\n\0",E+=A(S,2),E+=u.magic,E+=A(a,2),E+=A(o,2),E+=A(x.crc32,4),E+=A(x.compressedSize,4),E+=A(x.uncompressedSize,4),E+=A(f.length,2),E+=A(b.length,2),{fileRecord:R.LOCAL_FILE_HEADER+E+f+b,dirRecord:R.CENTRAL_FILE_HEADER+A(C,2)+E+A(p.length,2)+"\0\0\0\0"+A(z,4)+A(n,4)+f+b+p}}var I=e("../utils"),i=e("../stream/GenericWorker"),O=e("../utf8"),B=e("../crc32"),R=e("../signature");function s(e,t,r,n){i.call(this,"ZipFileWorker"),this.bytesWritten=0,this.zipComment=t,this.zipPlatform=r,this.encodeFileName=n,this.streamFiles=e,this.accumulate=!1,this.contentBuffer=[],this.dirRecords=[],this.currentSourceOffset=0,this.entriesCount=0,this.currentFile=null,this._sources=[]}I.inherits(s,i),s.prototype.push=function(e){var t=e.meta.percent||0,r=this.entriesCount,n=this._sources.length;this.accumulate?this.contentBuffer.push(e):(this.bytesWritten+=e.data.length,i.prototype.push.call(this,{data:e.data,meta:{currentFile:this.currentFile,percent:r?(t+100*(r-n-1))/r:100}}))},s.prototype.openedSource=function(e){this.currentSourceOffset=this.bytesWritten,this.currentFile=e.file.name;var t=this.streamFiles&&!e.file.dir;if(t){var r=n(e,t,!1,this.currentSourceOffset,this.zipPlatform,this.encodeFileName);this.push({data:r.fileRecord,meta:{percent:0}})}else this.accumulate=!0},s.prototype.closedSource=function(e){this.accumulate=!1;var t=this.streamFiles&&!e.file.dir,r=n(e,t,!0,this.currentSourceOffset,this.zipPlatform,this.encodeFileName);if(this.dirRecords.push(r.dirRecord),t)this.push({data:function(e){return R.DATA_DESCRIPTOR+A(e.crc32,4)+A(e.compressedSize,4)+A(e.uncompressedSize,4)}(e),meta:{percent:100}});else for(this.push({data:r.fileRecord,meta:{percent:0}});this.contentBuffer.length;)this.push(this.contentBuffer.shift());this.currentFile=null},s.prototype.flush=function(){for(var e=this.bytesWritten,t=0;t<this.dirRecords.length;t++)this.push({data:this.dirRecords[t],meta:{percent:100}});var r=this.bytesWritten-e,n=function(e,t,r,n,i){var s=I.transformTo("string",i(n));return R.CENTRAL_DIRECTORY_END+"\0\0\0\0"+A(e,2)+A(e,2)+A(t,4)+A(r,4)+A(s.length,2)+s}(this.dirRecords.length,r,e,this.zipComment,this.encodeFileName);this.push({data:n,meta:{percent:100}})},s.prototype.prepareNextSource=function(){this.previous=this._sources.shift(),this.openedSource(this.previous.streamInfo),this.isPaused?this.previous.pause():this.previous.resume()},s.prototype.registerPrevious=function(e){this._sources.push(e);var t=this;return e.on("data",function(e){t.processChunk(e)}),e.on("end",function(){t.closedSource(t.previous.streamInfo),t._sources.length?t.prepareNextSource():t.end()}),e.on("error",function(e){t.error(e)}),this},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(!this.previous&&this._sources.length?(this.prepareNextSource(),!0):this.previous||this._sources.length||this.generatedError?void 0:(this.end(),!0))},s.prototype.error=function(e){var t=this._sources;if(!i.prototype.error.call(this,e))return!1;for(var r=0;r<t.length;r++)try{t[r].error(e)}catch(e){}return!0},s.prototype.lock=function(){i.prototype.lock.call(this);for(var e=this._sources,t=0;t<e.length;t++)e[t].lock()},t.exports=s},{"../crc32":4,"../signature":23,"../stream/GenericWorker":28,"../utf8":31,"../utils":32}],9:[function(e,t,r){"use strict";var u=e("../compressions"),n=e("./ZipFileWorker");r.generateWorker=function(e,a,t){var o=new n(a.streamFiles,t,a.platform,a.encodeFileName),h=0;try{e.forEach(function(e,t){h++;var r=function(e,t){var r=e||t,n=u[r];if(!n)throw new Error(r+" is not a valid compression method !");return n}(t.options.compression,a.compression),n=t.options.compressionOptions||a.compressionOptions||{},i=t.dir,s=t.date;t._compressWorker(r,n).withStreamInfo("file",{name:e,dir:i,date:s,comment:t.comment||"",unixPermissions:t.unixPermissions,dosPermissions:t.dosPermissions}).pipe(o)}),o.entriesCount=h}catch(e){o.error(e)}return o}},{"../compressions":3,"./ZipFileWorker":8}],10:[function(e,t,r){"use strict";function n(){if(!(this instanceof n))return new n;if(arguments.length)throw new Error("The constructor with parameters has been removed in JSZip 3.0, please check the upgrade guide.");this.files=Object.create(null),this.comment=null,this.root="",this.clone=function(){var e=new n;for(var t in this)"function"!=typeof this[t]&&(e[t]=this[t]);return e}}(n.prototype=e("./object")).loadAsync=e("./load"),n.support=e("./support"),n.defaults=e("./defaults"),n.version="3.10.1",n.loadAsync=function(e,t){return(new n).loadAsync(e,t)},n.external=e("./external"),t.exports=n},{"./defaults":5,"./external":6,"./load":11,"./object":15,"./support":30}],11:[function(e,t,r){"use strict";var u=e("./utils"),i=e("./external"),n=e("./utf8"),s=e("./zipEntries"),a=e("./stream/Crc32Probe"),l=e("./nodejsUtils");function f(n){return new i.Promise(function(e,t){var r=n.decompressed.getContentWorker().pipe(new a);r.on("error",function(e){t(e)}).on("end",function(){r.streamInfo.crc32!==n.decompressed.crc32?t(new Error("Corrupted zip : CRC32 mismatch")):e()}).resume()})}t.exports=function(e,o){var h=this;return o=u.extend(o||{},{base64:!1,checkCRC32:!1,optimizedBinaryString:!1,createFolders:!1,decodeFileName:n.utf8decode}),l.isNode&&l.isStream(e)?i.Promise.reject(new Error("JSZip can't accept a stream when loading a zip file.")):u.prepareContent("the loaded zip file",e,!0,o.optimizedBinaryString,o.base64).then(function(e){var t=new s(o);return t.load(e),t}).then(function(e){var t=[i.Promise.resolve(e)],r=e.files;if(o.checkCRC32)for(var n=0;n<r.length;n++)t.push(f(r[n]));return i.Promise.all(t)}).then(function(e){for(var t=e.shift(),r=t.files,n=0;n<r.length;n++){var i=r[n],s=i.fileNameStr,a=u.resolve(i.fileNameStr);h.file(a,i.decompressed,{binary:!0,optimizedBinaryString:!0,date:i.date,dir:i.dir,comment:i.fileCommentStr.length?i.fileCommentStr:null,unixPermissions:i.unixPermissions,dosPermissions:i.dosPermissions,createFolders:o.createFolders}),i.dir||(h.file(a).unsafeOriginalName=s)}return t.zipComment.length&&(h.comment=t.zipComment),h})}},{"./external":6,"./nodejsUtils":14,"./stream/Crc32Probe":25,"./utf8":31,"./utils":32,"./zipEntries":33}],12:[function(e,t,r){"use strict";var n=e("../utils"),i=e("../stream/GenericWorker");function s(e,t){i.call(this,"Nodejs stream input adapter for "+e),this._upstreamEnded=!1,this._bindStream(t)}n.inherits(s,i),s.prototype._bindStream=function(e){var t=this;(this._stream=e).pause(),e.on("data",function(e){t.push({data:e,meta:{percent:0}})}).on("error",function(e){t.isPaused?this.generatedError=e:t.error(e)}).on("end",function(){t.isPaused?t._upstreamEnded=!0:t.end()})},s.prototype.pause=function(){return!!i.prototype.pause.call(this)&&(this._stream.pause(),!0)},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(this._upstreamEnded?this.end():this._stream.resume(),!0)},t.exports=s},{"../stream/GenericWorker":28,"../utils":32}],13:[function(e,t,r){"use strict";var i=e("readable-stream").Readable;function n(e,t,r){i.call(this,t),this._helper=e;var n=this;e.on("data",function(e,t){n.push(e)||n._helper.pause(),r&&r(t)}).on("error",function(e){n.emit("error",e)}).on("end",function(){n.push(null)})}e("../utils").inherits(n,i),n.prototype._read=function(){this._helper.resume()},t.exports=n},{"../utils":32,"readable-stream":16}],14:[function(e,t,r){"use strict";t.exports={isNode:"undefined"!=typeof Buffer,newBufferFrom:function(e,t){if(Buffer.from&&Buffer.from!==Uint8Array.from)return Buffer.from(e,t);if("number"==typeof e)throw new Error('The "data" argument must not be a number');return new Buffer(e,t)},allocBuffer:function(e){if(Buffer.alloc)return Buffer.alloc(e);var t=new Buffer(e);return t.fill(0),t},isBuffer:function(e){return Buffer.isBuffer(e)},isStream:function(e){return e&&"function"==typeof e.on&&"function"==typeof e.pause&&"function"==typeof e.resume}}},{}],15:[function(e,t,r){"use strict";function s(e,t,r){var n,i=u.getTypeOf(t),s=u.extend(r||{},f);s.date=s.date||new Date,null!==s.compression&&(s.compression=s.compression.toUpperCase()),"string"==typeof s.unixPermissions&&(s.unixPermissions=parseInt(s.unixPermissions,8)),s.unixPermissions&&16384&s.unixPermissions&&(s.dir=!0),s.dosPermissions&&16&s.dosPermissions&&(s.dir=!0),s.dir&&(e=g(e)),s.createFolders&&(n=_(e))&&b.call(this,n,!0);var a="string"===i&&!1===s.binary&&!1===s.base64;r&&void 0!==r.binary||(s.binary=!a),(t instanceof c&&0===t.uncompressedSize||s.dir||!t||0===t.length)&&(s.base64=!1,s.binary=!0,t="",s.compression="STORE",i="string");var o=null;o=t instanceof c||t instanceof l?t:p.isNode&&p.isStream(t)?new m(e,t):u.prepareContent(e,t,s.binary,s.optimizedBinaryString,s.base64);var h=new d(e,o,s);this.files[e]=h}var i=e("./utf8"),u=e("./utils"),l=e("./stream/GenericWorker"),a=e("./stream/StreamHelper"),f=e("./defaults"),c=e("./compressedObject"),d=e("./zipObject"),o=e("./generate"),p=e("./nodejsUtils"),m=e("./nodejs/NodejsStreamInputAdapter"),_=function(e){"/"===e.slice(-1)&&(e=e.substring(0,e.length-1));var t=e.lastIndexOf("/");return 0<t?e.substring(0,t):""},g=function(e){return"/"!==e.slice(-1)&&(e+="/"),e},b=function(e,t){return t=void 0!==t?t:f.createFolders,e=g(e),this.files[e]||s.call(this,e,null,{dir:!0,createFolders:t}),this.files[e]};function h(e){return"[object RegExp]"===Object.prototype.toString.call(e)}var n={load:function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},forEach:function(e){var t,r,n;for(t in this.files)n=this.files[t],(r=t.slice(this.root.length,t.length))&&t.slice(0,this.root.length)===this.root&&e(r,n)},filter:function(r){var n=[];return this.forEach(function(e,t){r(e,t)&&n.push(t)}),n},file:function(e,t,r){if(1!==arguments.length)return e=this.root+e,s.call(this,e,t,r),this;if(h(e)){var n=e;return this.filter(function(e,t){return!t.dir&&n.test(e)})}var i=this.files[this.root+e];return i&&!i.dir?i:null},folder:function(r){if(!r)return this;if(h(r))return this.filter(function(e,t){return t.dir&&r.test(e)});var e=this.root+r,t=b.call(this,e),n=this.clone();return n.root=t.name,n},remove:function(r){r=this.root+r;var e=this.files[r];if(e||("/"!==r.slice(-1)&&(r+="/"),e=this.files[r]),e&&!e.dir)delete this.files[r];else for(var t=this.filter(function(e,t){return t.name.slice(0,r.length)===r}),n=0;n<t.length;n++)delete this.files[t[n].name];return this},generate:function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},generateInternalStream:function(e){var t,r={};try{if((r=u.extend(e||{},{streamFiles:!1,compression:"STORE",compressionOptions:null,type:"",platform:"DOS",comment:null,mimeType:"application/zip",encodeFileName:i.utf8encode})).type=r.type.toLowerCase(),r.compression=r.compression.toUpperCase(),"binarystring"===r.type&&(r.type="string"),!r.type)throw new Error("No output type specified.");u.checkSupport(r.type),"darwin"!==r.platform&&"freebsd"!==r.platform&&"linux"!==r.platform&&"sunos"!==r.platform||(r.platform="UNIX"),"win32"===r.platform&&(r.platform="DOS");var n=r.comment||this.comment||"";t=o.generateWorker(this,r,n)}catch(e){(t=new l("error")).error(e)}return new a(t,r.type||"string",r.mimeType)},generateAsync:function(e,t){return this.generateInternalStream(e).accumulate(t)},generateNodeStream:function(e,t){return(e=e||{}).type||(e.type="nodebuffer"),this.generateInternalStream(e).toNodejsStream(t)}};t.exports=n},{"./compressedObject":2,"./defaults":5,"./generate":9,"./nodejs/NodejsStreamInputAdapter":12,"./nodejsUtils":14,"./stream/GenericWorker":28,"./stream/StreamHelper":29,"./utf8":31,"./utils":32,"./zipObject":35}],16:[function(e,t,r){"use strict";t.exports=e("stream")},{stream:void 0}],17:[function(e,t,r){"use strict";var n=e("./DataReader");function i(e){n.call(this,e);for(var t=0;t<this.data.length;t++)e[t]=255&e[t]}e("../utils").inherits(i,n),i.prototype.byteAt=function(e){return this.data[this.zero+e]},i.prototype.lastIndexOfSignature=function(e){for(var t=e.charCodeAt(0),r=e.charCodeAt(1),n=e.charCodeAt(2),i=e.charCodeAt(3),s=this.length-4;0<=s;--s)if(this.data[s]===t&&this.data[s+1]===r&&this.data[s+2]===n&&this.data[s+3]===i)return s-this.zero;return-1},i.prototype.readAndCheckSignature=function(e){var t=e.charCodeAt(0),r=e.charCodeAt(1),n=e.charCodeAt(2),i=e.charCodeAt(3),s=this.readData(4);return t===s[0]&&r===s[1]&&n===s[2]&&i===s[3]},i.prototype.readData=function(e){if(this.checkOffset(e),0===e)return[];var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./DataReader":18}],18:[function(e,t,r){"use strict";var n=e("../utils");function i(e){this.data=e,this.length=e.length,this.index=0,this.zero=0}i.prototype={checkOffset:function(e){this.checkIndex(this.index+e)},checkIndex:function(e){if(this.length<this.zero+e||e<0)throw new Error("End of data reached (data length = "+this.length+", asked index = "+e+"). Corrupted zip ?")},setIndex:function(e){this.checkIndex(e),this.index=e},skip:function(e){this.setIndex(this.index+e)},byteAt:function(){},readInt:function(e){var t,r=0;for(this.checkOffset(e),t=this.index+e-1;t>=this.index;t--)r=(r<<8)+this.byteAt(t);return this.index+=e,r},readString:function(e){return n.transformTo("string",this.readData(e))},readData:function(){},lastIndexOfSignature:function(){},readAndCheckSignature:function(){},readDate:function(){var e=this.readInt(4);return new Date(Date.UTC(1980+(e>>25&127),(e>>21&15)-1,e>>16&31,e>>11&31,e>>5&63,(31&e)<<1))}},t.exports=i},{"../utils":32}],19:[function(e,t,r){"use strict";var n=e("./Uint8ArrayReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.readData=function(e){this.checkOffset(e);var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./Uint8ArrayReader":21}],20:[function(e,t,r){"use strict";var n=e("./DataReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.byteAt=function(e){return this.data.charCodeAt(this.zero+e)},i.prototype.lastIndexOfSignature=function(e){return this.data.lastIndexOf(e)-this.zero},i.prototype.readAndCheckSignature=function(e){return e===this.readData(4)},i.prototype.readData=function(e){this.checkOffset(e);var t=this.data.slice(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./DataReader":18}],21:[function(e,t,r){"use strict";var n=e("./ArrayReader");function i(e){n.call(this,e)}e("../utils").inherits(i,n),i.prototype.readData=function(e){if(this.checkOffset(e),0===e)return new Uint8Array(0);var t=this.data.subarray(this.zero+this.index,this.zero+this.index+e);return this.index+=e,t},t.exports=i},{"../utils":32,"./ArrayReader":17}],22:[function(e,t,r){"use strict";var n=e("../utils"),i=e("../support"),s=e("./ArrayReader"),a=e("./StringReader"),o=e("./NodeBufferReader"),h=e("./Uint8ArrayReader");t.exports=function(e){var t=n.getTypeOf(e);return n.checkSupport(t),"string"!==t||i.uint8array?"nodebuffer"===t?new o(e):i.uint8array?new h(n.transformTo("uint8array",e)):new s(n.transformTo("array",e)):new a(e)}},{"../support":30,"../utils":32,"./ArrayReader":17,"./NodeBufferReader":19,"./StringReader":20,"./Uint8ArrayReader":21}],23:[function(e,t,r){"use strict";r.LOCAL_FILE_HEADER="PK",r.CENTRAL_FILE_HEADER="PK",r.CENTRAL_DIRECTORY_END="PK",r.ZIP64_CENTRAL_DIRECTORY_LOCATOR="PK ",r.ZIP64_CENTRAL_DIRECTORY_END="PK",r.DATA_DESCRIPTOR="PK \b"},{}],24:[function(e,t,r){"use strict";var n=e("./GenericWorker"),i=e("../utils");function s(e){n.call(this,"ConvertWorker to "+e),this.destType=e}i.inherits(s,n),s.prototype.processChunk=function(e){this.push({data:i.transformTo(this.destType,e.data),meta:e.meta})},t.exports=s},{"../utils":32,"./GenericWorker":28}],25:[function(e,t,r){"use strict";var n=e("./GenericWorker"),i=e("../crc32");function s(){n.call(this,"Crc32Probe"),this.withStreamInfo("crc32",0)}e("../utils").inherits(s,n),s.prototype.processChunk=function(e){this.streamInfo.crc32=i(e.data,this.streamInfo.crc32||0),this.push(e)},t.exports=s},{"../crc32":4,"../utils":32,"./GenericWorker":28}],26:[function(e,t,r){"use strict";var n=e("../utils"),i=e("./GenericWorker");function s(e){i.call(this,"DataLengthProbe for "+e),this.propName=e,this.withStreamInfo(e,0)}n.inherits(s,i),s.prototype.processChunk=function(e){if(e){var t=this.streamInfo[this.propName]||0;this.streamInfo[this.propName]=t+e.data.length}i.prototype.processChunk.call(this,e)},t.exports=s},{"../utils":32,"./GenericWorker":28}],27:[function(e,t,r){"use strict";var n=e("../utils"),i=e("./GenericWorker");function s(e){i.call(this,"DataWorker");var t=this;this.dataIsReady=!1,this.index=0,this.max=0,this.data=null,this.type="",this._tickScheduled=!1,e.then(function(e){t.dataIsReady=!0,t.data=e,t.max=e&&e.length||0,t.type=n.getTypeOf(e),t.isPaused||t._tickAndRepeat()},function(e){t.error(e)})}n.inherits(s,i),s.prototype.cleanUp=function(){i.prototype.cleanUp.call(this),this.data=null},s.prototype.resume=function(){return!!i.prototype.resume.call(this)&&(!this._tickScheduled&&this.dataIsReady&&(this._tickScheduled=!0,n.delay(this._tickAndRepeat,[],this)),!0)},s.prototype._tickAndRepeat=function(){this._tickScheduled=!1,this.isPaused||this.isFinished||(this._tick(),this.isFinished||(n.delay(this._tickAndRepeat,[],this),this._tickScheduled=!0))},s.prototype._tick=function(){if(this.isPaused||this.isFinished)return!1;var e=null,t=Math.min(this.max,this.index+16384);if(this.index>=this.max)return this.end();switch(this.type){case"string":e=this.data.substring(this.index,t);break;case"uint8array":e=this.data.subarray(this.index,t);break;case"array":case"nodebuffer":e=this.data.slice(this.index,t)}return this.index=t,this.push({data:e,meta:{percent:this.max?this.index/this.max*100:0}})},t.exports=s},{"../utils":32,"./GenericWorker":28}],28:[function(e,t,r){"use strict";function n(e){this.name=e||"default",this.streamInfo={},this.generatedError=null,this.extraStreamInfo={},this.isPaused=!0,this.isFinished=!1,this.isLocked=!1,this._listeners={data:[],end:[],error:[]},this.previous=null}n.prototype={push:function(e){this.emit("data",e)},end:function(){if(this.isFinished)return!1;this.flush();try{this.emit("end"),this.cleanUp(),this.isFinished=!0}catch(e){this.emit("error",e)}return!0},error:function(e){return!this.isFinished&&(this.isPaused?this.generatedError=e:(this.isFinished=!0,this.emit("error",e),this.previous&&this.previous.error(e),this.cleanUp()),!0)},on:function(e,t){return this._listeners[e].push(t),this},cleanUp:function(){this.streamInfo=this.generatedError=this.extraStreamInfo=null,this._listeners=[]},emit:function(e,t){if(this._listeners[e])for(var r=0;r<this._listeners[e].length;r++)this._listeners[e][r].call(this,t)},pipe:function(e){return e.registerPrevious(this)},registerPrevious:function(e){if(this.isLocked)throw new Error("The stream '"+this+"' has already been used.");this.streamInfo=e.streamInfo,this.mergeStreamInfo(),this.previous=e;var t=this;return e.on("data",function(e){t.processChunk(e)}),e.on("end",function(){t.end()}),e.on("error",function(e){t.error(e)}),this},pause:function(){return!this.isPaused&&!this.isFinished&&(this.isPaused=!0,this.previous&&this.previous.pause(),!0)},resume:function(){if(!this.isPaused||this.isFinished)return!1;var e=this.isPaused=!1;return this.generatedError&&(this.error(this.generatedError),e=!0),this.previous&&this.previous.resume(),!e},flush:function(){},processChunk:function(e){this.push(e)},withStreamInfo:function(e,t){return this.extraStreamInfo[e]=t,this.mergeStreamInfo(),this},mergeStreamInfo:function(){for(var e in this.extraStreamInfo)Object.prototype.hasOwnProperty.call(this.extraStreamInfo,e)&&(this.streamInfo[e]=this.extraStreamInfo[e])},lock:function(){if(this.isLocked)throw new Error("The stream '"+this+"' has already been used.");this.isLocked=!0,this.previous&&this.previous.lock()},toString:function(){var e="Worker "+this.name;return this.previous?this.previous+" -> "+e:e}},t.exports=n},{}],29:[function(e,t,r){"use strict";var h=e("../utils"),i=e("./ConvertWorker"),s=e("./GenericWorker"),u=e("../base64"),n=e("../support"),a=e("../external"),o=null;if(n.nodestream)try{o=e("../nodejs/NodejsStreamOutputAdapter")}catch(e){}function l(e,o){return new a.Promise(function(t,r){var n=[],i=e._internalType,s=e._outputType,a=e._mimeType;e.on("data",function(e,t){n.push(e),o&&o(t)}).on("error",function(e){n=[],r(e)}).on("end",function(){try{var e=function(e,t,r){switch(e){case"blob":return h.newBlob(h.transformTo("arraybuffer",t),r);case"base64":return u.encode(t);default:return h.transformTo(e,t)}}(s,function(e,t){var r,n=0,i=null,s=0;for(r=0;r<t.length;r++)s+=t[r].length;switch(e){case"string":return t.join("");case"array":return Array.prototype.concat.apply([],t);case"uint8array":for(i=new Uint8Array(s),r=0;r<t.length;r++)i.set(t[r],n),n+=t[r].length;return i;case"nodebuffer":return Buffer.concat(t);default:throw new Error("concat : unsupported type '"+e+"'")}}(i,n),a);t(e)}catch(e){r(e)}n=[]}).resume()})}function f(e,t,r){var n=t;switch(t){case"blob":case"arraybuffer":n="uint8array";break;case"base64":n="string"}try{this._internalType=n,this._outputType=t,this._mimeType=r,h.checkSupport(n),this._worker=e.pipe(new i(n)),e.lock()}catch(e){this._worker=new s("error"),this._worker.error(e)}}f.prototype={accumulate:function(e){return l(this,e)},on:function(e,t){var r=this;return"data"===e?this._worker.on(e,function(e){t.call(r,e.data,e.meta)}):this._worker.on(e,function(){h.delay(t,arguments,r)}),this},resume:function(){return h.delay(this._worker.resume,[],this._worker),this},pause:function(){return this._worker.pause(),this},toNodejsStream:function(e){if(h.checkSupport("nodestream"),"nodebuffer"!==this._outputType)throw new Error(this._outputType+" is not supported by this method");return new o(this,{objectMode:"nodebuffer"!==this._outputType},e)}},t.exports=f},{"../base64":1,"../external":6,"../nodejs/NodejsStreamOutputAdapter":13,"../support":30,"../utils":32,"./ConvertWorker":24,"./GenericWorker":28}],30:[function(e,t,r){"use strict";if(r.base64=!0,r.array=!0,r.string=!0,r.arraybuffer="undefined"!=typeof ArrayBuffer&&"undefined"!=typeof Uint8Array,r.nodebuffer="undefined"!=typeof Buffer,r.uint8array="undefined"!=typeof Uint8Array,"undefined"==typeof ArrayBuffer)r.blob=!1;else{var n=new ArrayBuffer(0);try{r.blob=0===new Blob([n],{type:"application/zip"}).size}catch(e){try{var i=new(self.BlobBuilder||self.WebKitBlobBuilder||self.MozBlobBuilder||self.MSBlobBuilder);i.append(n),r.blob=0===i.getBlob("application/zip").size}catch(e){r.blob=!1}}}try{r.nodestream=!!e("readable-stream").Readable}catch(e){r.nodestream=!1}},{"readable-stream":16}],31:[function(e,t,s){"use strict";for(var o=e("./utils"),h=e("./support"),r=e("./nodejsUtils"),n=e("./stream/GenericWorker"),u=new Array(256),i=0;i<256;i++)u[i]=252<=i?6:248<=i?5:240<=i?4:224<=i?3:192<=i?2:1;u[254]=u[254]=1;function a(){n.call(this,"utf-8 decode"),this.leftOver=null}function l(){n.call(this,"utf-8 encode")}s.utf8encode=function(e){return h.nodebuffer?r.newBufferFrom(e,"utf-8"):function(e){var t,r,n,i,s,a=e.length,o=0;for(i=0;i<a;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),o+=r<128?1:r<2048?2:r<65536?3:4;for(t=h.uint8array?new Uint8Array(o):new Array(o),i=s=0;s<o;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),r<128?t[s++]=r:(r<2048?t[s++]=192|r>>>6:(r<65536?t[s++]=224|r>>>12:(t[s++]=240|r>>>18,t[s++]=128|r>>>12&63),t[s++]=128|r>>>6&63),t[s++]=128|63&r);return t}(e)},s.utf8decode=function(e){return h.nodebuffer?o.transformTo("nodebuffer",e).toString("utf-8"):function(e){var t,r,n,i,s=e.length,a=new Array(2*s);for(t=r=0;t<s;)if((n=e[t++])<128)a[r++]=n;else if(4<(i=u[n]))a[r++]=65533,t+=i-1;else{for(n&=2===i?31:3===i?15:7;1<i&&t<s;)n=n<<6|63&e[t++],i--;1<i?a[r++]=65533:n<65536?a[r++]=n:(n-=65536,a[r++]=55296|n>>10&1023,a[r++]=56320|1023&n)}return a.length!==r&&(a.subarray?a=a.subarray(0,r):a.length=r),o.applyFromCharCode(a)}(e=o.transformTo(h.uint8array?"uint8array":"array",e))},o.inherits(a,n),a.prototype.processChunk=function(e){var t=o.transformTo(h.uint8array?"uint8array":"array",e.data);if(this.leftOver&&this.leftOver.length){if(h.uint8array){var r=t;(t=new Uint8Array(r.length+this.leftOver.length)).set(this.leftOver,0),t.set(r,this.leftOver.length)}else t=this.leftOver.concat(t);this.leftOver=null}var n=function(e,t){var r;for((t=t||e.length)>e.length&&(t=e.length),r=t-1;0<=r&&128==(192&e[r]);)r--;return r<0?t:0===r?t:r+u[e[r]]>t?r:t}(t),i=t;n!==t.length&&(h.uint8array?(i=t.subarray(0,n),this.leftOver=t.subarray(n,t.length)):(i=t.slice(0,n),this.leftOver=t.slice(n,t.length))),this.push({data:s.utf8decode(i),meta:e.meta})},a.prototype.flush=function(){this.leftOver&&this.leftOver.length&&(this.push({data:s.utf8decode(this.leftOver),meta:{}}),this.leftOver=null)},s.Utf8DecodeWorker=a,o.inherits(l,n),l.prototype.processChunk=function(e){this.push({data:s.utf8encode(e.data),meta:e.meta})},s.Utf8EncodeWorker=l},{"./nodejsUtils":14,"./stream/GenericWorker":28,"./support":30,"./utils":32}],32:[function(e,t,a){"use strict";var o=e("./support"),h=e("./base64"),r=e("./nodejsUtils"),u=e("./external");function n(e){return e}function l(e,t){for(var r=0;r<e.length;++r)t[r]=255&e.charCodeAt(r);return t}e("setimmediate"),a.newBlob=function(t,r){a.checkSupport("blob");try{return new Blob([t],{type:r})}catch(e){try{var n=new(self.BlobBuilder||self.WebKitBlobBuilder||self.MozBlobBuilder||self.MSBlobBuilder);return n.append(t),n.getBlob(r)}catch(e){throw new Error("Bug : can't construct the Blob.")}}};var i={stringifyByChunk:function(e,t,r){var n=[],i=0,s=e.length;if(s<=r)return String.fromCharCode.apply(null,e);for(;i<s;)"array"===t||"nodebuffer"===t?n.push(String.fromCharCode.apply(null,e.slice(i,Math.min(i+r,s)))):n.push(String.fromCharCode.apply(null,e.subarray(i,Math.min(i+r,s)))),i+=r;return n.join("")},stringifyByChar:function(e){for(var t="",r=0;r<e.length;r++)t+=String.fromCharCode(e[r]);return t},applyCanBeUsed:{uint8array:function(){try{return o.uint8array&&1===String.fromCharCode.apply(null,new Uint8Array(1)).length}catch(e){return!1}}(),nodebuffer:function(){try{return o.nodebuffer&&1===String.fromCharCode.apply(null,r.allocBuffer(1)).length}catch(e){return!1}}()}};function s(e){var t=65536,r=a.getTypeOf(e),n=!0;if("uint8array"===r?n=i.applyCanBeUsed.uint8array:"nodebuffer"===r&&(n=i.applyCanBeUsed.nodebuffer),n)for(;1<t;)try{return i.stringifyByChunk(e,r,t)}catch(e){t=Math.floor(t/2)}return i.stringifyByChar(e)}function f(e,t){for(var r=0;r<e.length;r++)t[r]=e[r];return t}a.applyFromCharCode=s;var c={};c.string={string:n,array:function(e){return l(e,new Array(e.length))},arraybuffer:function(e){return c.string.uint8array(e).buffer},uint8array:function(e){return l(e,new Uint8Array(e.length))},nodebuffer:function(e){return l(e,r.allocBuffer(e.length))}},c.array={string:s,array:n,arraybuffer:function(e){return new Uint8Array(e).buffer},uint8array:function(e){return new Uint8Array(e)},nodebuffer:function(e){return r.newBufferFrom(e)}},c.arraybuffer={string:function(e){return s(new Uint8Array(e))},array:function(e){return f(new Uint8Array(e),new Array(e.byteLength))},arraybuffer:n,uint8array:function(e){return new Uint8Array(e)},nodebuffer:function(e){return r.newBufferFrom(new Uint8Array(e))}},c.uint8array={string:s,array:function(e){return f(e,new Array(e.length))},arraybuffer:function(e){return e.buffer},uint8array:n,nodebuffer:function(e){return r.newBufferFrom(e)}},c.nodebuffer={string:s,array:function(e){return f(e,new Array(e.length))},arraybuffer:function(e){return c.nodebuffer.uint8array(e).buffer},uint8array:function(e){return f(e,new Uint8Array(e.length))},nodebuffer:n},a.transformTo=function(e,t){if(t=t||"",!e)return t;a.checkSupport(e);var r=a.getTypeOf(t);return c[r][e](t)},a.resolve=function(e){for(var t=e.split("/"),r=[],n=0;n<t.length;n++){var i=t[n];"."===i||""===i&&0!==n&&n!==t.length-1||(".."===i?r.pop():r.push(i))}return r.join("/")},a.getTypeOf=function(e){return"string"==typeof e?"string":"[object Array]"===Object.prototype.toString.call(e)?"array":o.nodebuffer&&r.isBuffer(e)?"nodebuffer":o.uint8array&&e instanceof Uint8Array?"uint8array":o.arraybuffer&&e instanceof ArrayBuffer?"arraybuffer":void 0},a.checkSupport=function(e){if(!o[e.toLowerCase()])throw new Error(e+" is not supported by this platform")},a.MAX_VALUE_16BITS=65535,a.MAX_VALUE_32BITS=-1,a.pretty=function(e){var t,r,n="";for(r=0;r<(e||"").length;r++)n+="\\x"+((t=e.charCodeAt(r))<16?"0":"")+t.toString(16).toUpperCase();return n},a.delay=function(e,t,r){setImmediate(function(){e.apply(r||null,t||[])})},a.inherits=function(e,t){function r(){}r.prototype=t.prototype,e.prototype=new r},a.extend=function(){var e,t,r={};for(e=0;e<arguments.length;e++)for(t in arguments[e])Object.prototype.hasOwnProperty.call(arguments[e],t)&&void 0===r[t]&&(r[t]=arguments[e][t]);return r},a.prepareContent=function(r,e,n,i,s){return u.Promise.resolve(e).then(function(n){return o.blob&&(n instanceof Blob||-1!==["[object File]","[object Blob]"].indexOf(Object.prototype.toString.call(n)))&&"undefined"!=typeof FileReader?new u.Promise(function(t,r){var e=new FileReader;e.onload=function(e){t(e.target.result)},e.onerror=function(e){r(e.target.error)},e.readAsArrayBuffer(n)}):n}).then(function(e){var t=a.getTypeOf(e);return t?("arraybuffer"===t?e=a.transformTo("uint8array",e):"string"===t&&(s?e=h.decode(e):n&&!0!==i&&(e=function(e){return l(e,o.uint8array?new Uint8Array(e.length):new Array(e.length))}(e))),e):u.Promise.reject(new Error("Can't read the data of '"+r+"'. Is it in a supported JavaScript type (String, Blob, ArrayBuffer, etc) ?"))})}},{"./base64":1,"./external":6,"./nodejsUtils":14,"./support":30,setimmediate:54}],33:[function(e,t,r){"use strict";var n=e("./reader/readerFor"),i=e("./utils"),s=e("./signature"),a=e("./zipEntry"),o=e("./support");function h(e){this.files=[],this.loadOptions=e}h.prototype={checkSignature:function(e){if(!this.reader.readAndCheckSignature(e)){this.reader.index-=4;var t=this.reader.readString(4);throw new Error("Corrupted zip or bug: unexpected signature ("+i.pretty(t)+", expected "+i.pretty(e)+")")}},isSignature:function(e,t){var r=this.reader.index;this.reader.setIndex(e);var n=this.reader.readString(4)===t;return this.reader.setIndex(r),n},readBlockEndOfCentral:function(){this.diskNumber=this.reader.readInt(2),this.diskWithCentralDirStart=this.reader.readInt(2),this.centralDirRecordsOnThisDisk=this.reader.readInt(2),this.centralDirRecords=this.reader.readInt(2),this.centralDirSize=this.reader.readInt(4),this.centralDirOffset=this.reader.readInt(4),this.zipCommentLength=this.reader.readInt(2);var e=this.reader.readData(this.zipCommentLength),t=o.uint8array?"uint8array":"array",r=i.transformTo(t,e);this.zipComment=this.loadOptions.decodeFileName(r)},readBlockZip64EndOfCentral:function(){this.zip64EndOfCentralSize=this.reader.readInt(8),this.reader.skip(4),this.diskNumber=this.reader.readInt(4),this.diskWithCentralDirStart=this.reader.readInt(4),this.centralDirRecordsOnThisDisk=this.reader.readInt(8),this.centralDirRecords=this.reader.readInt(8),this.centralDirSize=this.reader.readInt(8),this.centralDirOffset=this.reader.readInt(8),this.zip64ExtensibleData={};for(var e,t,r,n=this.zip64EndOfCentralSize-44;0<n;)e=this.reader.readInt(2),t=this.reader.readInt(4),r=this.reader.readData(t),this.zip64ExtensibleData[e]={id:e,length:t,value:r}},readBlockZip64EndOfCentralLocator:function(){if(this.diskWithZip64CentralDirStart=this.reader.readInt(4),this.relativeOffsetEndOfZip64CentralDir=this.reader.readInt(8),this.disksCount=this.reader.readInt(4),1<this.disksCount)throw new Error("Multi-volumes zip are not supported")},readLocalFiles:function(){var e,t;for(e=0;e<this.files.length;e++)t=this.files[e],this.reader.setIndex(t.localHeaderOffset),this.checkSignature(s.LOCAL_FILE_HEADER),t.readLocalPart(this.reader),t.handleUTF8(),t.processAttributes()},readCentralDir:function(){var e;for(this.reader.setIndex(this.centralDirOffset);this.reader.readAndCheckSignature(s.CENTRAL_FILE_HEADER);)(e=new a({zip64:this.zip64},this.loadOptions)).readCentralPart(this.reader),this.files.push(e);if(this.centralDirRecords!==this.files.length&&0!==this.centralDirRecords&&0===this.files.length)throw new Error("Corrupted zip or bug: expected "+this.centralDirRecords+" records in central dir, got "+this.files.length)},readEndOfCentral:function(){var e=this.reader.lastIndexOfSignature(s.CENTRAL_DIRECTORY_END);if(e<0)throw!this.isSignature(0,s.LOCAL_FILE_HEADER)?new Error("Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html"):new Error("Corrupted zip: can't find end of central directory");this.reader.setIndex(e);var t=e;if(this.checkSignature(s.CENTRAL_DIRECTORY_END),this.readBlockEndOfCentral(),this.diskNumber===i.MAX_VALUE_16BITS||this.diskWithCentralDirStart===i.MAX_VALUE_16BITS||this.centralDirRecordsOnThisDisk===i.MAX_VALUE_16BITS||this.centralDirRecords===i.MAX_VALUE_16BITS||this.centralDirSize===i.MAX_VALUE_32BITS||this.centralDirOffset===i.MAX_VALUE_32BITS){if(this.zip64=!0,(e=this.reader.lastIndexOfSignature(s.ZIP64_CENTRAL_DIRECTORY_LOCATOR))<0)throw new Error("Corrupted zip: can't find the ZIP64 end of central directory locator");if(this.reader.setIndex(e),this.checkSignature(s.ZIP64_CENTRAL_DIRECTORY_LOCATOR),this.readBlockZip64EndOfCentralLocator(),!this.isSignature(this.relativeOffsetEndOfZip64CentralDir,s.ZIP64_CENTRAL_DIRECTORY_END)&&(this.relativeOffsetEndOfZip64CentralDir=this.reader.lastIndexOfSignature(s.ZIP64_CENTRAL_DIRECTORY_END),this.relativeOffsetEndOfZip64CentralDir<0))throw new Error("Corrupted zip: can't find the ZIP64 end of central directory");this.reader.setIndex(this.relativeOffsetEndOfZip64CentralDir),this.checkSignature(s.ZIP64_CENTRAL_DIRECTORY_END),this.readBlockZip64EndOfCentral()}var r=this.centralDirOffset+this.centralDirSize;this.zip64&&(r+=20,r+=12+this.zip64EndOfCentralSize);var n=t-r;if(0<n)this.isSignature(t,s.CENTRAL_FILE_HEADER)||(this.reader.zero=n);else if(n<0)throw new Error("Corrupted zip: missing "+Math.abs(n)+" bytes.")},prepareReader:function(e){this.reader=n(e)},load:function(e){this.prepareReader(e),this.readEndOfCentral(),this.readCentralDir(),this.readLocalFiles()}},t.exports=h},{"./reader/readerFor":22,"./signature":23,"./support":30,"./utils":32,"./zipEntry":34}],34:[function(e,t,r){"use strict";var n=e("./reader/readerFor"),s=e("./utils"),i=e("./compressedObject"),a=e("./crc32"),o=e("./utf8"),h=e("./compressions"),u=e("./support");function l(e,t){this.options=e,this.loadOptions=t}l.prototype={isEncrypted:function(){return 1==(1&this.bitFlag)},useUTF8:function(){return 2048==(2048&this.bitFlag)},readLocalPart:function(e){var t,r;if(e.skip(22),this.fileNameLength=e.readInt(2),r=e.readInt(2),this.fileName=e.readData(this.fileNameLength),e.skip(r),-1===this.compressedSize||-1===this.uncompressedSize)throw new Error("Bug or corrupted zip : didn't get enough information from the central directory (compressedSize === -1 || uncompressedSize === -1)");if(null===(t=function(e){for(var t in h)if(Object.prototype.hasOwnProperty.call(h,t)&&h[t].magic===e)return h[t];return null}(this.compressionMethod)))throw new Error("Corrupted zip : compression "+s.pretty(this.compressionMethod)+" unknown (inner file : "+s.transformTo("string",this.fileName)+")");this.decompressed=new i(this.compressedSize,this.uncompressedSize,this.crc32,t,e.readData(this.compressedSize))},readCentralPart:function(e){this.versionMadeBy=e.readInt(2),e.skip(2),this.bitFlag=e.readInt(2),this.compressionMethod=e.readString(2),this.date=e.readDate(),this.crc32=e.readInt(4),this.compressedSize=e.readInt(4),this.uncompressedSize=e.readInt(4);var t=e.readInt(2);if(this.extraFieldsLength=e.readInt(2),this.fileCommentLength=e.readInt(2),this.diskNumberStart=e.readInt(2),this.internalFileAttributes=e.readInt(2),this.externalFileAttributes=e.readInt(4),this.localHeaderOffset=e.readInt(4),this.isEncrypted())throw new Error("Encrypted zip are not supported");e.skip(t),this.readExtraFields(e),this.parseZIP64ExtraField(e),this.fileComment=e.readData(this.fileCommentLength)},processAttributes:function(){this.unixPermissions=null,this.dosPermissions=null;var e=this.versionMadeBy>>8;this.dir=!!(16&this.externalFileAttributes),0==e&&(this.dosPermissions=63&this.externalFileAttributes),3==e&&(this.unixPermissions=this.externalFileAttributes>>16&65535),this.dir||"/"!==this.fileNameStr.slice(-1)||(this.dir=!0)},parseZIP64ExtraField:function(){if(this.extraFields[1]){var e=n(this.extraFields[1].value);this.uncompressedSize===s.MAX_VALUE_32BITS&&(this.uncompressedSize=e.readInt(8)),this.compressedSize===s.MAX_VALUE_32BITS&&(this.compressedSize=e.readInt(8)),this.localHeaderOffset===s.MAX_VALUE_32BITS&&(this.localHeaderOffset=e.readInt(8)),this.diskNumberStart===s.MAX_VALUE_32BITS&&(this.diskNumberStart=e.readInt(4))}},readExtraFields:function(e){var t,r,n,i=e.index+this.extraFieldsLength;for(this.extraFields||(this.extraFields={});e.index+4<i;)t=e.readInt(2),r=e.readInt(2),n=e.readData(r),this.extraFields[t]={id:t,length:r,value:n};e.setIndex(i)},handleUTF8:function(){var e=u.uint8array?"uint8array":"array";if(this.useUTF8())this.fileNameStr=o.utf8decode(this.fileName),this.fileCommentStr=o.utf8decode(this.fileComment);else{var t=this.findExtraFieldUnicodePath();if(null!==t)this.fileNameStr=t;else{var r=s.transformTo(e,this.fileName);this.fileNameStr=this.loadOptions.decodeFileName(r)}var n=this.findExtraFieldUnicodeComment();if(null!==n)this.fileCommentStr=n;else{var i=s.transformTo(e,this.fileComment);this.fileCommentStr=this.loadOptions.decodeFileName(i)}}},findExtraFieldUnicodePath:function(){var e=this.extraFields[28789];if(e){var t=n(e.value);return 1!==t.readInt(1)?null:a(this.fileName)!==t.readInt(4)?null:o.utf8decode(t.readData(e.length-5))}return null},findExtraFieldUnicodeComment:function(){var e=this.extraFields[25461];if(e){var t=n(e.value);return 1!==t.readInt(1)?null:a(this.fileComment)!==t.readInt(4)?null:o.utf8decode(t.readData(e.length-5))}return null}},t.exports=l},{"./compressedObject":2,"./compressions":3,"./crc32":4,"./reader/readerFor":22,"./support":30,"./utf8":31,"./utils":32}],35:[function(e,t,r){"use strict";function n(e,t,r){this.name=e,this.dir=r.dir,this.date=r.date,this.comment=r.comment,this.unixPermissions=r.unixPermissions,this.dosPermissions=r.dosPermissions,this._data=t,this._dataBinary=r.binary,this.options={compression:r.compression,compressionOptions:r.compressionOptions}}var s=e("./stream/StreamHelper"),i=e("./stream/DataWorker"),a=e("./utf8"),o=e("./compressedObject"),h=e("./stream/GenericWorker");n.prototype={internalStream:function(e){var t=null,r="string";try{if(!e)throw new Error("No output type specified.");var n="string"===(r=e.toLowerCase())||"text"===r;"binarystring"!==r&&"text"!==r||(r="string"),t=this._decompressWorker();var i=!this._dataBinary;i&&!n&&(t=t.pipe(new a.Utf8EncodeWorker)),!i&&n&&(t=t.pipe(new a.Utf8DecodeWorker))}catch(e){(t=new h("error")).error(e)}return new s(t,r,"")},async:function(e,t){return this.internalStream(e).accumulate(t)},nodeStream:function(e,t){return this.internalStream(e||"nodebuffer").toNodejsStream(t)},_compressWorker:function(e,t){if(this._data instanceof o&&this._data.compression.magic===e.magic)return this._data.getCompressedWorker();var r=this._decompressWorker();return this._dataBinary||(r=r.pipe(new a.Utf8EncodeWorker)),o.createWorkerFrom(r,e,t)},_decompressWorker:function(){return this._data instanceof o?this._data.getContentWorker():this._data instanceof h?this._data:new i(this._data)}};for(var u=["asText","asBinary","asNodeBuffer","asUint8Array","asArrayBuffer"],l=function(){throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.")},f=0;f<u.length;f++)n.prototype[u[f]]=l;t.exports=n},{"./compressedObject":2,"./stream/DataWorker":27,"./stream/GenericWorker":28,"./stream/StreamHelper":29,"./utf8":31}],36:[function(e,l,t){(function(t){"use strict";var r,n,e=t.MutationObserver||t.WebKitMutationObserver;if(e){var i=0,s=new e(u),a=t.document.createTextNode("");s.observe(a,{characterData:!0}),r=function(){a.data=i=++i%2}}else if(t.setImmediate||void 0===t.MessageChannel)r="document"in t&&"onreadystatechange"in t.document.createElement("script")?function(){var e=t.document.createElement("script");e.onreadystatechange=function(){u(),e.onreadystatechange=null,e.parentNode.removeChild(e),e=null},t.document.documentElement.appendChild(e)}:function(){setTimeout(u,0)};else{var o=new t.MessageChannel;o.port1.onmessage=u,r=function(){o.port2.postMessage(0)}}var h=[];function u(){var e,t;n=!0;for(var r=h.length;r;){for(t=h,h=[],e=-1;++e<r;)t[e]();r=h.length}n=!1}l.exports=function(e){1!==h.push(e)||n||r()}}).call(this,"undefined"!=typeof global?global:"undefined"!=typeof self?self:"undefined"!=typeof window?window:{})},{}],37:[function(e,t,r){"use strict";var i=e("immediate");function u(){}var l={},s=["REJECTED"],a=["FULFILLED"],n=["PENDING"];function o(e){if("function"!=typeof e)throw new TypeError("resolver must be a function");this.state=n,this.queue=[],this.outcome=void 0,e!==u&&d(this,e)}function h(e,t,r){this.promise=e,"function"==typeof t&&(this.onFulfilled=t,this.callFulfilled=this.otherCallFulfilled),"function"==typeof r&&(this.onRejected=r,this.callRejected=this.otherCallRejected)}function f(t,r,n){i(function(){var e;try{e=r(n)}catch(e){return l.reject(t,e)}e===t?l.reject(t,new TypeError("Cannot resolve promise with itself")):l.resolve(t,e)})}function c(e){var t=e&&e.then;if(e&&("object"==typeof e||"function"==typeof e)&&"function"==typeof t)return function(){t.apply(e,arguments)}}function d(t,e){var r=!1;function n(e){r||(r=!0,l.reject(t,e))}function i(e){r||(r=!0,l.resolve(t,e))}var s=p(function(){e(i,n)});"error"===s.status&&n(s.value)}function p(e,t){var r={};try{r.value=e(t),r.status="success"}catch(e){r.status="error",r.value=e}return r}(t.exports=o).prototype.finally=function(t){if("function"!=typeof t)return this;var r=this.constructor;return this.then(function(e){return r.resolve(t()).then(function(){return e})},function(e){return r.resolve(t()).then(function(){throw e})})},o.prototype.catch=function(e){return this.then(null,e)},o.prototype.then=function(e,t){if("function"!=typeof e&&this.state===a||"function"!=typeof t&&this.state===s)return this;var r=new this.constructor(u);this.state!==n?f(r,this.state===a?e:t,this.outcome):this.queue.push(new h(r,e,t));return r},h.prototype.callFulfilled=function(e){l.resolve(this.promise,e)},h.prototype.otherCallFulfilled=function(e){f(this.promise,this.onFulfilled,e)},h.prototype.callRejected=function(e){l.reject(this.promise,e)},h.prototype.otherCallRejected=function(e){f(this.promise,this.onRejected,e)},l.resolve=function(e,t){var r=p(c,t);if("error"===r.status)return l.reject(e,r.value);var n=r.value;if(n)d(e,n);else{e.state=a,e.outcome=t;for(var i=-1,s=e.queue.length;++i<s;)e.queue[i].callFulfilled(t)}return e},l.reject=function(e,t){e.state=s,e.outcome=t;for(var r=-1,n=e.queue.length;++r<n;)e.queue[r].callRejected(t);return e},o.resolve=function(e){if(e instanceof this)return e;return l.resolve(new this(u),e)},o.reject=function(e){var t=new this(u);return l.reject(t,e)},o.all=function(e){var r=this;if("[object Array]"!==Object.prototype.toString.call(e))return this.reject(new TypeError("must be an array"));var n=e.length,i=!1;if(!n)return this.resolve([]);var s=new Array(n),a=0,t=-1,o=new this(u);for(;++t<n;)h(e[t],t);return o;function h(e,t){r.resolve(e).then(function(e){s[t]=e,++a!==n||i||(i=!0,l.resolve(o,s))},function(e){i||(i=!0,l.reject(o,e))})}},o.race=function(e){var t=this;if("[object Array]"!==Object.prototype.toString.call(e))return this.reject(new TypeError("must be an array"));var r=e.length,n=!1;if(!r)return this.resolve([]);var i=-1,s=new this(u);for(;++i<r;)a=e[i],t.resolve(a).then(function(e){n||(n=!0,l.resolve(s,e))},function(e){n||(n=!0,l.reject(s,e))});var a;return s}},{immediate:36}],38:[function(e,t,r){"use strict";var n={};(0,e("./lib/utils/common").assign)(n,e("./lib/deflate"),e("./lib/inflate"),e("./lib/zlib/constants")),t.exports=n},{"./lib/deflate":39,"./lib/inflate":40,"./lib/utils/common":41,"./lib/zlib/constants":44}],39:[function(e,t,r){"use strict";var a=e("./zlib/deflate"),o=e("./utils/common"),h=e("./utils/strings"),i=e("./zlib/messages"),s=e("./zlib/zstream"),u=Object.prototype.toString,l=0,f=-1,c=0,d=8;function p(e){if(!(this instanceof p))return new p(e);this.options=o.assign({level:f,method:d,chunkSize:16384,windowBits:15,memLevel:8,strategy:c,to:""},e||{});var t=this.options;t.raw&&0<t.windowBits?t.windowBits=-t.windowBits:t.gzip&&0<t.windowBits&&t.windowBits<16&&(t.windowBits+=16),this.err=0,this.msg="",this.ended=!1,this.chunks=[],this.strm=new s,this.strm.avail_out=0;var r=a.deflateInit2(this.strm,t.level,t.method,t.windowBits,t.memLevel,t.strategy);if(r!==l)throw new Error(i[r]);if(t.header&&a.deflateSetHeader(this.strm,t.header),t.dictionary){var n;if(n="string"==typeof t.dictionary?h.string2buf(t.dictionary):"[object ArrayBuffer]"===u.call(t.dictionary)?new Uint8Array(t.dictionary):t.dictionary,(r=a.deflateSetDictionary(this.strm,n))!==l)throw new Error(i[r]);this._dict_set=!0}}function n(e,t){var r=new p(t);if(r.push(e,!0),r.err)throw r.msg||i[r.err];return r.result}p.prototype.push=function(e,t){var r,n,i=this.strm,s=this.options.chunkSize;if(this.ended)return!1;n=t===~~t?t:!0===t?4:0,"string"==typeof e?i.input=h.string2buf(e):"[object ArrayBuffer]"===u.call(e)?i.input=new Uint8Array(e):i.input=e,i.next_in=0,i.avail_in=i.input.length;do{if(0===i.avail_out&&(i.output=new o.Buf8(s),i.next_out=0,i.avail_out=s),1!==(r=a.deflate(i,n))&&r!==l)return this.onEnd(r),!(this.ended=!0);0!==i.avail_out&&(0!==i.avail_in||4!==n&&2!==n)||("string"===this.options.to?this.onData(h.buf2binstring(o.shrinkBuf(i.output,i.next_out))):this.onData(o.shrinkBuf(i.output,i.next_out)))}while((0<i.avail_in||0===i.avail_out)&&1!==r);return 4===n?(r=a.deflateEnd(this.strm),this.onEnd(r),this.ended=!0,r===l):2!==n||(this.onEnd(l),!(i.avail_out=0))},p.prototype.onData=function(e){this.chunks.push(e)},p.prototype.onEnd=function(e){e===l&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=o.flattenChunks(this.chunks)),this.chunks=[],this.err=e,this.msg=this.strm.msg},r.Deflate=p,r.deflate=n,r.deflateRaw=function(e,t){return(t=t||{}).raw=!0,n(e,t)},r.gzip=function(e,t){return(t=t||{}).gzip=!0,n(e,t)}},{"./utils/common":41,"./utils/strings":42,"./zlib/deflate":46,"./zlib/messages":51,"./zlib/zstream":53}],40:[function(e,t,r){"use strict";var c=e("./zlib/inflate"),d=e("./utils/common"),p=e("./utils/strings"),m=e("./zlib/constants"),n=e("./zlib/messages"),i=e("./zlib/zstream"),s=e("./zlib/gzheader"),_=Object.prototype.toString;function a(e){if(!(this instanceof a))return new a(e);this.options=d.assign({chunkSize:16384,windowBits:0,to:""},e||{});var t=this.options;t.raw&&0<=t.windowBits&&t.windowBits<16&&(t.windowBits=-t.windowBits,0===t.windowBits&&(t.windowBits=-15)),!(0<=t.windowBits&&t.windowBits<16)||e&&e.windowBits||(t.windowBits+=32),15<t.windowBits&&t.windowBits<48&&0==(15&t.windowBits)&&(t.windowBits|=15),this.err=0,this.msg="",this.ended=!1,this.chunks=[],this.strm=new i,this.strm.avail_out=0;var r=c.inflateInit2(this.strm,t.windowBits);if(r!==m.Z_OK)throw new Error(n[r]);this.header=new s,c.inflateGetHeader(this.strm,this.header)}function o(e,t){var r=new a(t);if(r.push(e,!0),r.err)throw r.msg||n[r.err];return r.result}a.prototype.push=function(e,t){var r,n,i,s,a,o,h=this.strm,u=this.options.chunkSize,l=this.options.dictionary,f=!1;if(this.ended)return!1;n=t===~~t?t:!0===t?m.Z_FINISH:m.Z_NO_FLUSH,"string"==typeof e?h.input=p.binstring2buf(e):"[object ArrayBuffer]"===_.call(e)?h.input=new Uint8Array(e):h.input=e,h.next_in=0,h.avail_in=h.input.length;do{if(0===h.avail_out&&(h.output=new d.Buf8(u),h.next_out=0,h.avail_out=u),(r=c.inflate(h,m.Z_NO_FLUSH))===m.Z_NEED_DICT&&l&&(o="string"==typeof l?p.string2buf(l):"[object ArrayBuffer]"===_.call(l)?new Uint8Array(l):l,r=c.inflateSetDictionary(this.strm,o)),r===m.Z_BUF_ERROR&&!0===f&&(r=m.Z_OK,f=!1),r!==m.Z_STREAM_END&&r!==m.Z_OK)return this.onEnd(r),!(this.ended=!0);h.next_out&&(0!==h.avail_out&&r!==m.Z_STREAM_END&&(0!==h.avail_in||n!==m.Z_FINISH&&n!==m.Z_SYNC_FLUSH)||("string"===this.options.to?(i=p.utf8border(h.output,h.next_out),s=h.next_out-i,a=p.buf2string(h.output,i),h.next_out=s,h.avail_out=u-s,s&&d.arraySet(h.output,h.output,i,s,0),this.onData(a)):this.onData(d.shrinkBuf(h.output,h.next_out)))),0===h.avail_in&&0===h.avail_out&&(f=!0)}while((0<h.avail_in||0===h.avail_out)&&r!==m.Z_STREAM_END);return r===m.Z_STREAM_END&&(n=m.Z_FINISH),n===m.Z_FINISH?(r=c.inflateEnd(this.strm),this.onEnd(r),this.ended=!0,r===m.Z_OK):n!==m.Z_SYNC_FLUSH||(this.onEnd(m.Z_OK),!(h.avail_out=0))},a.prototype.onData=function(e){this.chunks.push(e)},a.prototype.onEnd=function(e){e===m.Z_OK&&("string"===this.options.to?this.result=this.chunks.join(""):this.result=d.flattenChunks(this.chunks)),this.chunks=[],this.err=e,this.msg=this.strm.msg},r.Inflate=a,r.inflate=o,r.inflateRaw=function(e,t){return(t=t||{}).raw=!0,o(e,t)},r.ungzip=o},{"./utils/common":41,"./utils/strings":42,"./zlib/constants":44,"./zlib/gzheader":47,"./zlib/inflate":49,"./zlib/messages":51,"./zlib/zstream":53}],41:[function(e,t,r){"use strict";var n="undefined"!=typeof Uint8Array&&"undefined"!=typeof Uint16Array&&"undefined"!=typeof Int32Array;r.assign=function(e){for(var t=Array.prototype.slice.call(arguments,1);t.length;){var r=t.shift();if(r){if("object"!=typeof r)throw new TypeError(r+"must be non-object");for(var n in r)r.hasOwnProperty(n)&&(e[n]=r[n])}}return e},r.shrinkBuf=function(e,t){return e.length===t?e:e.subarray?e.subarray(0,t):(e.length=t,e)};var i={arraySet:function(e,t,r,n,i){if(t.subarray&&e.subarray)e.set(t.subarray(r,r+n),i);else for(var s=0;s<n;s++)e[i+s]=t[r+s]},flattenChunks:function(e){var t,r,n,i,s,a;for(t=n=0,r=e.length;t<r;t++)n+=e[t].length;for(a=new Uint8Array(n),t=i=0,r=e.length;t<r;t++)s=e[t],a.set(s,i),i+=s.length;return a}},s={arraySet:function(e,t,r,n,i){for(var s=0;s<n;s++)e[i+s]=t[r+s]},flattenChunks:function(e){return[].concat.apply([],e)}};r.setTyped=function(e){e?(r.Buf8=Uint8Array,r.Buf16=Uint16Array,r.Buf32=Int32Array,r.assign(r,i)):(r.Buf8=Array,r.Buf16=Array,r.Buf32=Array,r.assign(r,s))},r.setTyped(n)},{}],42:[function(e,t,r){"use strict";var h=e("./common"),i=!0,s=!0;try{String.fromCharCode.apply(null,[0])}catch(e){i=!1}try{String.fromCharCode.apply(null,new Uint8Array(1))}catch(e){s=!1}for(var u=new h.Buf8(256),n=0;n<256;n++)u[n]=252<=n?6:248<=n?5:240<=n?4:224<=n?3:192<=n?2:1;function l(e,t){if(t<65537&&(e.subarray&&s||!e.subarray&&i))return String.fromCharCode.apply(null,h.shrinkBuf(e,t));for(var r="",n=0;n<t;n++)r+=String.fromCharCode(e[n]);return r}u[254]=u[254]=1,r.string2buf=function(e){var t,r,n,i,s,a=e.length,o=0;for(i=0;i<a;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),o+=r<128?1:r<2048?2:r<65536?3:4;for(t=new h.Buf8(o),i=s=0;s<o;i++)55296==(64512&(r=e.charCodeAt(i)))&&i+1<a&&56320==(64512&(n=e.charCodeAt(i+1)))&&(r=65536+(r-55296<<10)+(n-56320),i++),r<128?t[s++]=r:(r<2048?t[s++]=192|r>>>6:(r<65536?t[s++]=224|r>>>12:(t[s++]=240|r>>>18,t[s++]=128|r>>>12&63),t[s++]=128|r>>>6&63),t[s++]=128|63&r);return t},r.buf2binstring=function(e){return l(e,e.length)},r.binstring2buf=function(e){for(var t=new h.Buf8(e.length),r=0,n=t.length;r<n;r++)t[r]=e.charCodeAt(r);return t},r.buf2string=function(e,t){var r,n,i,s,a=t||e.length,o=new Array(2*a);for(r=n=0;r<a;)if((i=e[r++])<128)o[n++]=i;else if(4<(s=u[i]))o[n++]=65533,r+=s-1;else{for(i&=2===s?31:3===s?15:7;1<s&&r<a;)i=i<<6|63&e[r++],s--;1<s?o[n++]=65533:i<65536?o[n++]=i:(i-=65536,o[n++]=55296|i>>10&1023,o[n++]=56320|1023&i)}return l(o,n)},r.utf8border=function(e,t){var r;for((t=t||e.length)>e.length&&(t=e.length),r=t-1;0<=r&&128==(192&e[r]);)r--;return r<0?t:0===r?t:r+u[e[r]]>t?r:t}},{"./common":41}],43:[function(e,t,r){"use strict";t.exports=function(e,t,r,n){for(var i=65535&e|0,s=e>>>16&65535|0,a=0;0!==r;){for(r-=a=2e3<r?2e3:r;s=s+(i=i+t[n++]|0)|0,--a;);i%=65521,s%=65521}return i|s<<16|0}},{}],44:[function(e,t,r){"use strict";t.exports={Z_NO_FLUSH:0,Z_PARTIAL_FLUSH:1,Z_SYNC_FLUSH:2,Z_FULL_FLUSH:3,Z_FINISH:4,Z_BLOCK:5,Z_TREES:6,Z_OK:0,Z_STREAM_END:1,Z_NEED_DICT:2,Z_ERRNO:-1,Z_STREAM_ERROR:-2,Z_DATA_ERROR:-3,Z_BUF_ERROR:-5,Z_NO_COMPRESSION:0,Z_BEST_SPEED:1,Z_BEST_COMPRESSION:9,Z_DEFAULT_COMPRESSION:-1,Z_FILTERED:1,Z_HUFFMAN_ONLY:2,Z_RLE:3,Z_FIXED:4,Z_DEFAULT_STRATEGY:0,Z_BINARY:0,Z_TEXT:1,Z_UNKNOWN:2,Z_DEFLATED:8}},{}],45:[function(e,t,r){"use strict";var o=function(){for(var e,t=[],r=0;r<256;r++){e=r;for(var n=0;n<8;n++)e=1&e?3988292384^e>>>1:e>>>1;t[r]=e}return t}();t.exports=function(e,t,r,n){var i=o,s=n+r;e^=-1;for(var a=n;a<s;a++)e=e>>>8^i[255&(e^t[a])];return-1^e}},{}],46:[function(e,t,r){"use strict";var h,c=e("../utils/common"),u=e("./trees"),d=e("./adler32"),p=e("./crc32"),n=e("./messages"),l=0,f=4,m=0,_=-2,g=-1,b=4,i=2,v=8,y=9,s=286,a=30,o=19,w=2*s+1,k=15,x=3,S=258,z=S+x+1,C=42,E=113,A=1,I=2,O=3,B=4;function R(e,t){return e.msg=n[t],t}function T(e){return(e<<1)-(4<e?9:0)}function D(e){for(var t=e.length;0<=--t;)e[t]=0}function F(e){var t=e.state,r=t.pending;r>e.avail_out&&(r=e.avail_out),0!==r&&(c.arraySet(e.output,t.pending_buf,t.pending_out,r,e.next_out),e.next_out+=r,t.pending_out+=r,e.total_out+=r,e.avail_out-=r,t.pending-=r,0===t.pending&&(t.pending_out=0))}function N(e,t){u._tr_flush_block(e,0<=e.block_start?e.block_start:-1,e.strstart-e.block_start,t),e.block_start=e.strstart,F(e.strm)}function U(e,t){e.pending_buf[e.pending++]=t}function P(e,t){e.pending_buf[e.pending++]=t>>>8&255,e.pending_buf[e.pending++]=255&t}function L(e,t){var r,n,i=e.max_chain_length,s=e.strstart,a=e.prev_length,o=e.nice_match,h=e.strstart>e.w_size-z?e.strstart-(e.w_size-z):0,u=e.window,l=e.w_mask,f=e.prev,c=e.strstart+S,d=u[s+a-1],p=u[s+a];e.prev_length>=e.good_match&&(i>>=2),o>e.lookahead&&(o=e.lookahead);do{if(u[(r=t)+a]===p&&u[r+a-1]===d&&u[r]===u[s]&&u[++r]===u[s+1]){s+=2,r++;do{}while(u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&u[++s]===u[++r]&&s<c);if(n=S-(c-s),s=c-S,a<n){if(e.match_start=t,o<=(a=n))break;d=u[s+a-1],p=u[s+a]}}}while((t=f[t&l])>h&&0!=--i);return a<=e.lookahead?a:e.lookahead}function j(e){var t,r,n,i,s,a,o,h,u,l,f=e.w_size;do{if(i=e.window_size-e.lookahead-e.strstart,e.strstart>=f+(f-z)){for(c.arraySet(e.window,e.window,f,f,0),e.match_start-=f,e.strstart-=f,e.block_start-=f,t=r=e.hash_size;n=e.head[--t],e.head[t]=f<=n?n-f:0,--r;);for(t=r=f;n=e.prev[--t],e.prev[t]=f<=n?n-f:0,--r;);i+=f}if(0===e.strm.avail_in)break;if(a=e.strm,o=e.window,h=e.strstart+e.lookahead,u=i,l=void 0,l=a.avail_in,u<l&&(l=u),r=0===l?0:(a.avail_in-=l,c.arraySet(o,a.input,a.next_in,l,h),1===a.state.wrap?a.adler=d(a.adler,o,l,h):2===a.state.wrap&&(a.adler=p(a.adler,o,l,h)),a.next_in+=l,a.total_in+=l,l),e.lookahead+=r,e.lookahead+e.insert>=x)for(s=e.strstart-e.insert,e.ins_h=e.window[s],e.ins_h=(e.ins_h<<e.hash_shift^e.window[s+1])&e.hash_mask;e.insert&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[s+x-1])&e.hash_mask,e.prev[s&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=s,s++,e.insert--,!(e.lookahead+e.insert<x)););}while(e.lookahead<z&&0!==e.strm.avail_in)}function Z(e,t){for(var r,n;;){if(e.lookahead<z){if(j(e),e.lookahead<z&&t===l)return A;if(0===e.lookahead)break}if(r=0,e.lookahead>=x&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),0!==r&&e.strstart-r<=e.w_size-z&&(e.match_length=L(e,r)),e.match_length>=x)if(n=u._tr_tally(e,e.strstart-e.match_start,e.match_length-x),e.lookahead-=e.match_length,e.match_length<=e.max_lazy_match&&e.lookahead>=x){for(e.match_length--;e.strstart++,e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart,0!=--e.match_length;);e.strstart++}else e.strstart+=e.match_length,e.match_length=0,e.ins_h=e.window[e.strstart],e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+1])&e.hash_mask;else n=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++;if(n&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=e.strstart<x-1?e.strstart:x-1,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}function W(e,t){for(var r,n,i;;){if(e.lookahead<z){if(j(e),e.lookahead<z&&t===l)return A;if(0===e.lookahead)break}if(r=0,e.lookahead>=x&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),e.prev_length=e.match_length,e.prev_match=e.match_start,e.match_length=x-1,0!==r&&e.prev_length<e.max_lazy_match&&e.strstart-r<=e.w_size-z&&(e.match_length=L(e,r),e.match_length<=5&&(1===e.strategy||e.match_length===x&&4096<e.strstart-e.match_start)&&(e.match_length=x-1)),e.prev_length>=x&&e.match_length<=e.prev_length){for(i=e.strstart+e.lookahead-x,n=u._tr_tally(e,e.strstart-1-e.prev_match,e.prev_length-x),e.lookahead-=e.prev_length-1,e.prev_length-=2;++e.strstart<=i&&(e.ins_h=(e.ins_h<<e.hash_shift^e.window[e.strstart+x-1])&e.hash_mask,r=e.prev[e.strstart&e.w_mask]=e.head[e.ins_h],e.head[e.ins_h]=e.strstart),0!=--e.prev_length;);if(e.match_available=0,e.match_length=x-1,e.strstart++,n&&(N(e,!1),0===e.strm.avail_out))return A}else if(e.match_available){if((n=u._tr_tally(e,0,e.window[e.strstart-1]))&&N(e,!1),e.strstart++,e.lookahead--,0===e.strm.avail_out)return A}else e.match_available=1,e.strstart++,e.lookahead--}return e.match_available&&(n=u._tr_tally(e,0,e.window[e.strstart-1]),e.match_available=0),e.insert=e.strstart<x-1?e.strstart:x-1,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}function M(e,t,r,n,i){this.good_length=e,this.max_lazy=t,this.nice_length=r,this.max_chain=n,this.func=i}function H(){this.strm=null,this.status=0,this.pending_buf=null,this.pending_buf_size=0,this.pending_out=0,this.pending=0,this.wrap=0,this.gzhead=null,this.gzindex=0,this.method=v,this.last_flush=-1,this.w_size=0,this.w_bits=0,this.w_mask=0,this.window=null,this.window_size=0,this.prev=null,this.head=null,this.ins_h=0,this.hash_size=0,this.hash_bits=0,this.hash_mask=0,this.hash_shift=0,this.block_start=0,this.match_length=0,this.prev_match=0,this.match_available=0,this.strstart=0,this.match_start=0,this.lookahead=0,this.prev_length=0,this.max_chain_length=0,this.max_lazy_match=0,this.level=0,this.strategy=0,this.good_match=0,this.nice_match=0,this.dyn_ltree=new c.Buf16(2*w),this.dyn_dtree=new c.Buf16(2*(2*a+1)),this.bl_tree=new c.Buf16(2*(2*o+1)),D(this.dyn_ltree),D(this.dyn_dtree),D(this.bl_tree),this.l_desc=null,this.d_desc=null,this.bl_desc=null,this.bl_count=new c.Buf16(k+1),this.heap=new c.Buf16(2*s+1),D(this.heap),this.heap_len=0,this.heap_max=0,this.depth=new c.Buf16(2*s+1),D(this.depth),this.l_buf=0,this.lit_bufsize=0,this.last_lit=0,this.d_buf=0,this.opt_len=0,this.static_len=0,this.matches=0,this.insert=0,this.bi_buf=0,this.bi_valid=0}function G(e){var t;return e&&e.state?(e.total_in=e.total_out=0,e.data_type=i,(t=e.state).pending=0,t.pending_out=0,t.wrap<0&&(t.wrap=-t.wrap),t.status=t.wrap?C:E,e.adler=2===t.wrap?0:1,t.last_flush=l,u._tr_init(t),m):R(e,_)}function K(e){var t=G(e);return t===m&&function(e){e.window_size=2*e.w_size,D(e.head),e.max_lazy_match=h[e.level].max_lazy,e.good_match=h[e.level].good_length,e.nice_match=h[e.level].nice_length,e.max_chain_length=h[e.level].max_chain,e.strstart=0,e.block_start=0,e.lookahead=0,e.insert=0,e.match_length=e.prev_length=x-1,e.match_available=0,e.ins_h=0}(e.state),t}function Y(e,t,r,n,i,s){if(!e)return _;var a=1;if(t===g&&(t=6),n<0?(a=0,n=-n):15<n&&(a=2,n-=16),i<1||y<i||r!==v||n<8||15<n||t<0||9<t||s<0||b<s)return R(e,_);8===n&&(n=9);var o=new H;return(e.state=o).strm=e,o.wrap=a,o.gzhead=null,o.w_bits=n,o.w_size=1<<o.w_bits,o.w_mask=o.w_size-1,o.hash_bits=i+7,o.hash_size=1<<o.hash_bits,o.hash_mask=o.hash_size-1,o.hash_shift=~~((o.hash_bits+x-1)/x),o.window=new c.Buf8(2*o.w_size),o.head=new c.Buf16(o.hash_size),o.prev=new c.Buf16(o.w_size),o.lit_bufsize=1<<i+6,o.pending_buf_size=4*o.lit_bufsize,o.pending_buf=new c.Buf8(o.pending_buf_size),o.d_buf=1*o.lit_bufsize,o.l_buf=3*o.lit_bufsize,o.level=t,o.strategy=s,o.method=r,K(e)}h=[new M(0,0,0,0,function(e,t){var r=65535;for(r>e.pending_buf_size-5&&(r=e.pending_buf_size-5);;){if(e.lookahead<=1){if(j(e),0===e.lookahead&&t===l)return A;if(0===e.lookahead)break}e.strstart+=e.lookahead,e.lookahead=0;var n=e.block_start+r;if((0===e.strstart||e.strstart>=n)&&(e.lookahead=e.strstart-n,e.strstart=n,N(e,!1),0===e.strm.avail_out))return A;if(e.strstart-e.block_start>=e.w_size-z&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):(e.strstart>e.block_start&&(N(e,!1),e.strm.avail_out),A)}),new M(4,4,8,4,Z),new M(4,5,16,8,Z),new M(4,6,32,32,Z),new M(4,4,16,16,W),new M(8,16,32,32,W),new M(8,16,128,128,W),new M(8,32,128,256,W),new M(32,128,258,1024,W),new M(32,258,258,4096,W)],r.deflateInit=function(e,t){return Y(e,t,v,15,8,0)},r.deflateInit2=Y,r.deflateReset=K,r.deflateResetKeep=G,r.deflateSetHeader=function(e,t){return e&&e.state?2!==e.state.wrap?_:(e.state.gzhead=t,m):_},r.deflate=function(e,t){var r,n,i,s;if(!e||!e.state||5<t||t<0)return e?R(e,_):_;if(n=e.state,!e.output||!e.input&&0!==e.avail_in||666===n.status&&t!==f)return R(e,0===e.avail_out?-5:_);if(n.strm=e,r=n.last_flush,n.last_flush=t,n.status===C)if(2===n.wrap)e.adler=0,U(n,31),U(n,139),U(n,8),n.gzhead?(U(n,(n.gzhead.text?1:0)+(n.gzhead.hcrc?2:0)+(n.gzhead.extra?4:0)+(n.gzhead.name?8:0)+(n.gzhead.comment?16:0)),U(n,255&n.gzhead.time),U(n,n.gzhead.time>>8&255),U(n,n.gzhead.time>>16&255),U(n,n.gzhead.time>>24&255),U(n,9===n.level?2:2<=n.strategy||n.level<2?4:0),U(n,255&n.gzhead.os),n.gzhead.extra&&n.gzhead.extra.length&&(U(n,255&n.gzhead.extra.length),U(n,n.gzhead.extra.length>>8&255)),n.gzhead.hcrc&&(e.adler=p(e.adler,n.pending_buf,n.pending,0)),n.gzindex=0,n.status=69):(U(n,0),U(n,0),U(n,0),U(n,0),U(n,0),U(n,9===n.level?2:2<=n.strategy||n.level<2?4:0),U(n,3),n.status=E);else{var a=v+(n.w_bits-8<<4)<<8;a|=(2<=n.strategy||n.level<2?0:n.level<6?1:6===n.level?2:3)<<6,0!==n.strstart&&(a|=32),a+=31-a%31,n.status=E,P(n,a),0!==n.strstart&&(P(n,e.adler>>>16),P(n,65535&e.adler)),e.adler=1}if(69===n.status)if(n.gzhead.extra){for(i=n.pending;n.gzindex<(65535&n.gzhead.extra.length)&&(n.pending!==n.pending_buf_size||(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending!==n.pending_buf_size));)U(n,255&n.gzhead.extra[n.gzindex]),n.gzindex++;n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),n.gzindex===n.gzhead.extra.length&&(n.gzindex=0,n.status=73)}else n.status=73;if(73===n.status)if(n.gzhead.name){i=n.pending;do{if(n.pending===n.pending_buf_size&&(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending===n.pending_buf_size)){s=1;break}s=n.gzindex<n.gzhead.name.length?255&n.gzhead.name.charCodeAt(n.gzindex++):0,U(n,s)}while(0!==s);n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),0===s&&(n.gzindex=0,n.status=91)}else n.status=91;if(91===n.status)if(n.gzhead.comment){i=n.pending;do{if(n.pending===n.pending_buf_size&&(n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),F(e),i=n.pending,n.pending===n.pending_buf_size)){s=1;break}s=n.gzindex<n.gzhead.comment.length?255&n.gzhead.comment.charCodeAt(n.gzindex++):0,U(n,s)}while(0!==s);n.gzhead.hcrc&&n.pending>i&&(e.adler=p(e.adler,n.pending_buf,n.pending-i,i)),0===s&&(n.status=103)}else n.status=103;if(103===n.status&&(n.gzhead.hcrc?(n.pending+2>n.pending_buf_size&&F(e),n.pending+2<=n.pending_buf_size&&(U(n,255&e.adler),U(n,e.adler>>8&255),e.adler=0,n.status=E)):n.status=E),0!==n.pending){if(F(e),0===e.avail_out)return n.last_flush=-1,m}else if(0===e.avail_in&&T(t)<=T(r)&&t!==f)return R(e,-5);if(666===n.status&&0!==e.avail_in)return R(e,-5);if(0!==e.avail_in||0!==n.lookahead||t!==l&&666!==n.status){var o=2===n.strategy?function(e,t){for(var r;;){if(0===e.lookahead&&(j(e),0===e.lookahead)){if(t===l)return A;break}if(e.match_length=0,r=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++,r&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}(n,t):3===n.strategy?function(e,t){for(var r,n,i,s,a=e.window;;){if(e.lookahead<=S){if(j(e),e.lookahead<=S&&t===l)return A;if(0===e.lookahead)break}if(e.match_length=0,e.lookahead>=x&&0<e.strstart&&(n=a[i=e.strstart-1])===a[++i]&&n===a[++i]&&n===a[++i]){s=e.strstart+S;do{}while(n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&n===a[++i]&&i<s);e.match_length=S-(s-i),e.match_length>e.lookahead&&(e.match_length=e.lookahead)}if(e.match_length>=x?(r=u._tr_tally(e,1,e.match_length-x),e.lookahead-=e.match_length,e.strstart+=e.match_length,e.match_length=0):(r=u._tr_tally(e,0,e.window[e.strstart]),e.lookahead--,e.strstart++),r&&(N(e,!1),0===e.strm.avail_out))return A}return e.insert=0,t===f?(N(e,!0),0===e.strm.avail_out?O:B):e.last_lit&&(N(e,!1),0===e.strm.avail_out)?A:I}(n,t):h[n.level].func(n,t);if(o!==O&&o!==B||(n.status=666),o===A||o===O)return 0===e.avail_out&&(n.last_flush=-1),m;if(o===I&&(1===t?u._tr_align(n):5!==t&&(u._tr_stored_block(n,0,0,!1),3===t&&(D(n.head),0===n.lookahead&&(n.strstart=0,n.block_start=0,n.insert=0))),F(e),0===e.avail_out))return n.last_flush=-1,m}return t!==f?m:n.wrap<=0?1:(2===n.wrap?(U(n,255&e.adler),U(n,e.adler>>8&255),U(n,e.adler>>16&255),U(n,e.adler>>24&255),U(n,255&e.total_in),U(n,e.total_in>>8&255),U(n,e.total_in>>16&255),U(n,e.total_in>>24&255)):(P(n,e.adler>>>16),P(n,65535&e.adler)),F(e),0<n.wrap&&(n.wrap=-n.wrap),0!==n.pending?m:1)},r.deflateEnd=function(e){var t;return e&&e.state?(t=e.state.status)!==C&&69!==t&&73!==t&&91!==t&&103!==t&&t!==E&&666!==t?R(e,_):(e.state=null,t===E?R(e,-3):m):_},r.deflateSetDictionary=function(e,t){var r,n,i,s,a,o,h,u,l=t.length;if(!e||!e.state)return _;if(2===(s=(r=e.state).wrap)||1===s&&r.status!==C||r.lookahead)return _;for(1===s&&(e.adler=d(e.adler,t,l,0)),r.wrap=0,l>=r.w_size&&(0===s&&(D(r.head),r.strstart=0,r.block_start=0,r.insert=0),u=new c.Buf8(r.w_size),c.arraySet(u,t,l-r.w_size,r.w_size,0),t=u,l=r.w_size),a=e.avail_in,o=e.next_in,h=e.input,e.avail_in=l,e.next_in=0,e.input=t,j(r);r.lookahead>=x;){for(n=r.strstart,i=r.lookahead-(x-1);r.ins_h=(r.ins_h<<r.hash_shift^r.window[n+x-1])&r.hash_mask,r.prev[n&r.w_mask]=r.head[r.ins_h],r.head[r.ins_h]=n,n++,--i;);r.strstart=n,r.lookahead=x-1,j(r)}return r.strstart+=r.lookahead,r.block_start=r.strstart,r.insert=r.lookahead,r.lookahead=0,r.match_length=r.prev_length=x-1,r.match_available=0,e.next_in=o,e.input=h,e.avail_in=a,r.wrap=s,m},r.deflateInfo="pako deflate (from Nodeca project)"},{"../utils/common":41,"./adler32":43,"./crc32":45,"./messages":51,"./trees":52}],47:[function(e,t,r){"use strict";t.exports=function(){this.text=0,this.time=0,this.xflags=0,this.os=0,this.extra=null,this.extra_len=0,this.name="",this.comment="",this.hcrc=0,this.done=!1}},{}],48:[function(e,t,r){"use strict";t.exports=function(e,t){var r,n,i,s,a,o,h,u,l,f,c,d,p,m,_,g,b,v,y,w,k,x,S,z,C;r=e.state,n=e.next_in,z=e.input,i=n+(e.avail_in-5),s=e.next_out,C=e.output,a=s-(t-e.avail_out),o=s+(e.avail_out-257),h=r.dmax,u=r.wsize,l=r.whave,f=r.wnext,c=r.window,d=r.hold,p=r.bits,m=r.lencode,_=r.distcode,g=(1<<r.lenbits)-1,b=(1<<r.distbits)-1;e:do{p<15&&(d+=z[n++]<<p,p+=8,d+=z[n++]<<p,p+=8),v=m[d&g];t:for(;;){if(d>>>=y=v>>>24,p-=y,0===(y=v>>>16&255))C[s++]=65535&v;else{if(!(16&y)){if(0==(64&y)){v=m[(65535&v)+(d&(1<<y)-1)];continue t}if(32&y){r.mode=12;break e}e.msg="invalid literal/length code",r.mode=30;break e}w=65535&v,(y&=15)&&(p<y&&(d+=z[n++]<<p,p+=8),w+=d&(1<<y)-1,d>>>=y,p-=y),p<15&&(d+=z[n++]<<p,p+=8,d+=z[n++]<<p,p+=8),v=_[d&b];r:for(;;){if(d>>>=y=v>>>24,p-=y,!(16&(y=v>>>16&255))){if(0==(64&y)){v=_[(65535&v)+(d&(1<<y)-1)];continue r}e.msg="invalid distance code",r.mode=30;break e}if(k=65535&v,p<(y&=15)&&(d+=z[n++]<<p,(p+=8)<y&&(d+=z[n++]<<p,p+=8)),h<(k+=d&(1<<y)-1)){e.msg="invalid distance too far back",r.mode=30;break e}if(d>>>=y,p-=y,(y=s-a)<k){if(l<(y=k-y)&&r.sane){e.msg="invalid distance too far back",r.mode=30;break e}if(S=c,(x=0)===f){if(x+=u-y,y<w){for(w-=y;C[s++]=c[x++],--y;);x=s-k,S=C}}else if(f<y){if(x+=u+f-y,(y-=f)<w){for(w-=y;C[s++]=c[x++],--y;);if(x=0,f<w){for(w-=y=f;C[s++]=c[x++],--y;);x=s-k,S=C}}}else if(x+=f-y,y<w){for(w-=y;C[s++]=c[x++],--y;);x=s-k,S=C}for(;2<w;)C[s++]=S[x++],C[s++]=S[x++],C[s++]=S[x++],w-=3;w&&(C[s++]=S[x++],1<w&&(C[s++]=S[x++]))}else{for(x=s-k;C[s++]=C[x++],C[s++]=C[x++],C[s++]=C[x++],2<(w-=3););w&&(C[s++]=C[x++],1<w&&(C[s++]=C[x++]))}break}}break}}while(n<i&&s<o);n-=w=p>>3,d&=(1<<(p-=w<<3))-1,e.next_in=n,e.next_out=s,e.avail_in=n<i?i-n+5:5-(n-i),e.avail_out=s<o?o-s+257:257-(s-o),r.hold=d,r.bits=p}},{}],49:[function(e,t,r){"use strict";var I=e("../utils/common"),O=e("./adler32"),B=e("./crc32"),R=e("./inffast"),T=e("./inftrees"),D=1,F=2,N=0,U=-2,P=1,n=852,i=592;function L(e){return(e>>>24&255)+(e>>>8&65280)+((65280&e)<<8)+((255&e)<<24)}function s(){this.mode=0,this.last=!1,this.wrap=0,this.havedict=!1,this.flags=0,this.dmax=0,this.check=0,this.total=0,this.head=null,this.wbits=0,this.wsize=0,this.whave=0,this.wnext=0,this.window=null,this.hold=0,this.bits=0,this.length=0,this.offset=0,this.extra=0,this.lencode=null,this.distcode=null,this.lenbits=0,this.distbits=0,this.ncode=0,this.nlen=0,this.ndist=0,this.have=0,this.next=null,this.lens=new I.Buf16(320),this.work=new I.Buf16(288),this.lendyn=null,this.distdyn=null,this.sane=0,this.back=0,this.was=0}function a(e){var t;return e&&e.state?(t=e.state,e.total_in=e.total_out=t.total=0,e.msg="",t.wrap&&(e.adler=1&t.wrap),t.mode=P,t.last=0,t.havedict=0,t.dmax=32768,t.head=null,t.hold=0,t.bits=0,t.lencode=t.lendyn=new I.Buf32(n),t.distcode=t.distdyn=new I.Buf32(i),t.sane=1,t.back=-1,N):U}function o(e){var t;return e&&e.state?((t=e.state).wsize=0,t.whave=0,t.wnext=0,a(e)):U}function h(e,t){var r,n;return e&&e.state?(n=e.state,t<0?(r=0,t=-t):(r=1+(t>>4),t<48&&(t&=15)),t&&(t<8||15<t)?U:(null!==n.window&&n.wbits!==t&&(n.window=null),n.wrap=r,n.wbits=t,o(e))):U}function u(e,t){var r,n;return e?(n=new s,(e.state=n).window=null,(r=h(e,t))!==N&&(e.state=null),r):U}var l,f,c=!0;function j(e){if(c){var t;for(l=new I.Buf32(512),f=new I.Buf32(32),t=0;t<144;)e.lens[t++]=8;for(;t<256;)e.lens[t++]=9;for(;t<280;)e.lens[t++]=7;for(;t<288;)e.lens[t++]=8;for(T(D,e.lens,0,288,l,0,e.work,{bits:9}),t=0;t<32;)e.lens[t++]=5;T(F,e.lens,0,32,f,0,e.work,{bits:5}),c=!1}e.lencode=l,e.lenbits=9,e.distcode=f,e.distbits=5}function Z(e,t,r,n){var i,s=e.state;return null===s.window&&(s.wsize=1<<s.wbits,s.wnext=0,s.whave=0,s.window=new I.Buf8(s.wsize)),n>=s.wsize?(I.arraySet(s.window,t,r-s.wsize,s.wsize,0),s.wnext=0,s.whave=s.wsize):(n<(i=s.wsize-s.wnext)&&(i=n),I.arraySet(s.window,t,r-n,i,s.wnext),(n-=i)?(I.arraySet(s.window,t,r-n,n,0),s.wnext=n,s.whave=s.wsize):(s.wnext+=i,s.wnext===s.wsize&&(s.wnext=0),s.whave<s.wsize&&(s.whave+=i))),0}r.inflateReset=o,r.inflateReset2=h,r.inflateResetKeep=a,r.inflateInit=function(e){return u(e,15)},r.inflateInit2=u,r.inflate=function(e,t){var r,n,i,s,a,o,h,u,l,f,c,d,p,m,_,g,b,v,y,w,k,x,S,z,C=0,E=new I.Buf8(4),A=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15];if(!e||!e.state||!e.output||!e.input&&0!==e.avail_in)return U;12===(r=e.state).mode&&(r.mode=13),a=e.next_out,i=e.output,h=e.avail_out,s=e.next_in,n=e.input,o=e.avail_in,u=r.hold,l=r.bits,f=o,c=h,x=N;e:for(;;)switch(r.mode){case P:if(0===r.wrap){r.mode=13;break}for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(2&r.wrap&&35615===u){E[r.check=0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0),l=u=0,r.mode=2;break}if(r.flags=0,r.head&&(r.head.done=!1),!(1&r.wrap)||(((255&u)<<8)+(u>>8))%31){e.msg="incorrect header check",r.mode=30;break}if(8!=(15&u)){e.msg="unknown compression method",r.mode=30;break}if(l-=4,k=8+(15&(u>>>=4)),0===r.wbits)r.wbits=k;else if(k>r.wbits){e.msg="invalid window size",r.mode=30;break}r.dmax=1<<k,e.adler=r.check=1,r.mode=512&u?10:12,l=u=0;break;case 2:for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(r.flags=u,8!=(255&r.flags)){e.msg="unknown compression method",r.mode=30;break}if(57344&r.flags){e.msg="unknown header flags set",r.mode=30;break}r.head&&(r.head.text=u>>8&1),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0,r.mode=3;case 3:for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.head&&(r.head.time=u),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,E[2]=u>>>16&255,E[3]=u>>>24&255,r.check=B(r.check,E,4,0)),l=u=0,r.mode=4;case 4:for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.head&&(r.head.xflags=255&u,r.head.os=u>>8),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0,r.mode=5;case 5:if(1024&r.flags){for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.length=u,r.head&&(r.head.extra_len=u),512&r.flags&&(E[0]=255&u,E[1]=u>>>8&255,r.check=B(r.check,E,2,0)),l=u=0}else r.head&&(r.head.extra=null);r.mode=6;case 6:if(1024&r.flags&&(o<(d=r.length)&&(d=o),d&&(r.head&&(k=r.head.extra_len-r.length,r.head.extra||(r.head.extra=new Array(r.head.extra_len)),I.arraySet(r.head.extra,n,s,d,k)),512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,r.length-=d),r.length))break e;r.length=0,r.mode=7;case 7:if(2048&r.flags){if(0===o)break e;for(d=0;k=n[s+d++],r.head&&k&&r.length<65536&&(r.head.name+=String.fromCharCode(k)),k&&d<o;);if(512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,k)break e}else r.head&&(r.head.name=null);r.length=0,r.mode=8;case 8:if(4096&r.flags){if(0===o)break e;for(d=0;k=n[s+d++],r.head&&k&&r.length<65536&&(r.head.comment+=String.fromCharCode(k)),k&&d<o;);if(512&r.flags&&(r.check=B(r.check,n,d,s)),o-=d,s+=d,k)break e}else r.head&&(r.head.comment=null);r.mode=9;case 9:if(512&r.flags){for(;l<16;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u!==(65535&r.check)){e.msg="header crc mismatch",r.mode=30;break}l=u=0}r.head&&(r.head.hcrc=r.flags>>9&1,r.head.done=!0),e.adler=r.check=0,r.mode=12;break;case 10:for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}e.adler=r.check=L(u),l=u=0,r.mode=11;case 11:if(0===r.havedict)return e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,2;e.adler=r.check=1,r.mode=12;case 12:if(5===t||6===t)break e;case 13:if(r.last){u>>>=7&l,l-=7&l,r.mode=27;break}for(;l<3;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}switch(r.last=1&u,l-=1,3&(u>>>=1)){case 0:r.mode=14;break;case 1:if(j(r),r.mode=20,6!==t)break;u>>>=2,l-=2;break e;case 2:r.mode=17;break;case 3:e.msg="invalid block type",r.mode=30}u>>>=2,l-=2;break;case 14:for(u>>>=7&l,l-=7&l;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if((65535&u)!=(u>>>16^65535)){e.msg="invalid stored block lengths",r.mode=30;break}if(r.length=65535&u,l=u=0,r.mode=15,6===t)break e;case 15:r.mode=16;case 16:if(d=r.length){if(o<d&&(d=o),h<d&&(d=h),0===d)break e;I.arraySet(i,n,s,d,a),o-=d,s+=d,h-=d,a+=d,r.length-=d;break}r.mode=12;break;case 17:for(;l<14;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(r.nlen=257+(31&u),u>>>=5,l-=5,r.ndist=1+(31&u),u>>>=5,l-=5,r.ncode=4+(15&u),u>>>=4,l-=4,286<r.nlen||30<r.ndist){e.msg="too many length or distance symbols",r.mode=30;break}r.have=0,r.mode=18;case 18:for(;r.have<r.ncode;){for(;l<3;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.lens[A[r.have++]]=7&u,u>>>=3,l-=3}for(;r.have<19;)r.lens[A[r.have++]]=0;if(r.lencode=r.lendyn,r.lenbits=7,S={bits:r.lenbits},x=T(0,r.lens,0,19,r.lencode,0,r.work,S),r.lenbits=S.bits,x){e.msg="invalid code lengths set",r.mode=30;break}r.have=0,r.mode=19;case 19:for(;r.have<r.nlen+r.ndist;){for(;g=(C=r.lencode[u&(1<<r.lenbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(b<16)u>>>=_,l-=_,r.lens[r.have++]=b;else{if(16===b){for(z=_+2;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u>>>=_,l-=_,0===r.have){e.msg="invalid bit length repeat",r.mode=30;break}k=r.lens[r.have-1],d=3+(3&u),u>>>=2,l-=2}else if(17===b){for(z=_+3;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}l-=_,k=0,d=3+(7&(u>>>=_)),u>>>=3,l-=3}else{for(z=_+7;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}l-=_,k=0,d=11+(127&(u>>>=_)),u>>>=7,l-=7}if(r.have+d>r.nlen+r.ndist){e.msg="invalid bit length repeat",r.mode=30;break}for(;d--;)r.lens[r.have++]=k}}if(30===r.mode)break;if(0===r.lens[256]){e.msg="invalid code -- missing end-of-block",r.mode=30;break}if(r.lenbits=9,S={bits:r.lenbits},x=T(D,r.lens,0,r.nlen,r.lencode,0,r.work,S),r.lenbits=S.bits,x){e.msg="invalid literal/lengths set",r.mode=30;break}if(r.distbits=6,r.distcode=r.distdyn,S={bits:r.distbits},x=T(F,r.lens,r.nlen,r.ndist,r.distcode,0,r.work,S),r.distbits=S.bits,x){e.msg="invalid distances set",r.mode=30;break}if(r.mode=20,6===t)break e;case 20:r.mode=21;case 21:if(6<=o&&258<=h){e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,R(e,c),a=e.next_out,i=e.output,h=e.avail_out,s=e.next_in,n=e.input,o=e.avail_in,u=r.hold,l=r.bits,12===r.mode&&(r.back=-1);break}for(r.back=0;g=(C=r.lencode[u&(1<<r.lenbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(g&&0==(240&g)){for(v=_,y=g,w=b;g=(C=r.lencode[w+((u&(1<<v+y)-1)>>v)])>>>16&255,b=65535&C,!(v+(_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}u>>>=v,l-=v,r.back+=v}if(u>>>=_,l-=_,r.back+=_,r.length=b,0===g){r.mode=26;break}if(32&g){r.back=-1,r.mode=12;break}if(64&g){e.msg="invalid literal/length code",r.mode=30;break}r.extra=15&g,r.mode=22;case 22:if(r.extra){for(z=r.extra;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.length+=u&(1<<r.extra)-1,u>>>=r.extra,l-=r.extra,r.back+=r.extra}r.was=r.length,r.mode=23;case 23:for(;g=(C=r.distcode[u&(1<<r.distbits)-1])>>>16&255,b=65535&C,!((_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(0==(240&g)){for(v=_,y=g,w=b;g=(C=r.distcode[w+((u&(1<<v+y)-1)>>v)])>>>16&255,b=65535&C,!(v+(_=C>>>24)<=l);){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}u>>>=v,l-=v,r.back+=v}if(u>>>=_,l-=_,r.back+=_,64&g){e.msg="invalid distance code",r.mode=30;break}r.offset=b,r.extra=15&g,r.mode=24;case 24:if(r.extra){for(z=r.extra;l<z;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}r.offset+=u&(1<<r.extra)-1,u>>>=r.extra,l-=r.extra,r.back+=r.extra}if(r.offset>r.dmax){e.msg="invalid distance too far back",r.mode=30;break}r.mode=25;case 25:if(0===h)break e;if(d=c-h,r.offset>d){if((d=r.offset-d)>r.whave&&r.sane){e.msg="invalid distance too far back",r.mode=30;break}p=d>r.wnext?(d-=r.wnext,r.wsize-d):r.wnext-d,d>r.length&&(d=r.length),m=r.window}else m=i,p=a-r.offset,d=r.length;for(h<d&&(d=h),h-=d,r.length-=d;i[a++]=m[p++],--d;);0===r.length&&(r.mode=21);break;case 26:if(0===h)break e;i[a++]=r.length,h--,r.mode=21;break;case 27:if(r.wrap){for(;l<32;){if(0===o)break e;o--,u|=n[s++]<<l,l+=8}if(c-=h,e.total_out+=c,r.total+=c,c&&(e.adler=r.check=r.flags?B(r.check,i,c,a-c):O(r.check,i,c,a-c)),c=h,(r.flags?u:L(u))!==r.check){e.msg="incorrect data check",r.mode=30;break}l=u=0}r.mode=28;case 28:if(r.wrap&&r.flags){for(;l<32;){if(0===o)break e;o--,u+=n[s++]<<l,l+=8}if(u!==(4294967295&r.total)){e.msg="incorrect length check",r.mode=30;break}l=u=0}r.mode=29;case 29:x=1;break e;case 30:x=-3;break e;case 31:return-4;case 32:default:return U}return e.next_out=a,e.avail_out=h,e.next_in=s,e.avail_in=o,r.hold=u,r.bits=l,(r.wsize||c!==e.avail_out&&r.mode<30&&(r.mode<27||4!==t))&&Z(e,e.output,e.next_out,c-e.avail_out)?(r.mode=31,-4):(f-=e.avail_in,c-=e.avail_out,e.total_in+=f,e.total_out+=c,r.total+=c,r.wrap&&c&&(e.adler=r.check=r.flags?B(r.check,i,c,e.next_out-c):O(r.check,i,c,e.next_out-c)),e.data_type=r.bits+(r.last?64:0)+(12===r.mode?128:0)+(20===r.mode||15===r.mode?256:0),(0==f&&0===c||4===t)&&x===N&&(x=-5),x)},r.inflateEnd=function(e){if(!e||!e.state)return U;var t=e.state;return t.window&&(t.window=null),e.state=null,N},r.inflateGetHeader=function(e,t){var r;return e&&e.state?0==(2&(r=e.state).wrap)?U:((r.head=t).done=!1,N):U},r.inflateSetDictionary=function(e,t){var r,n=t.length;return e&&e.state?0!==(r=e.state).wrap&&11!==r.mode?U:11===r.mode&&O(1,t,n,0)!==r.check?-3:Z(e,t,n,n)?(r.mode=31,-4):(r.havedict=1,N):U},r.inflateInfo="pako inflate (from Nodeca project)"},{"../utils/common":41,"./adler32":43,"./crc32":45,"./inffast":48,"./inftrees":50}],50:[function(e,t,r){"use strict";var D=e("../utils/common"),F=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258,0,0],N=[16,16,16,16,16,16,16,16,17,17,17,17,18,18,18,18,19,19,19,19,20,20,20,20,21,21,21,21,16,72,78],U=[1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577,0,0],P=[16,16,16,16,17,17,18,18,19,19,20,20,21,21,22,22,23,23,24,24,25,25,26,26,27,27,28,28,29,29,64,64];t.exports=function(e,t,r,n,i,s,a,o){var h,u,l,f,c,d,p,m,_,g=o.bits,b=0,v=0,y=0,w=0,k=0,x=0,S=0,z=0,C=0,E=0,A=null,I=0,O=new D.Buf16(16),B=new D.Buf16(16),R=null,T=0;for(b=0;b<=15;b++)O[b]=0;for(v=0;v<n;v++)O[t[r+v]]++;for(k=g,w=15;1<=w&&0===O[w];w--);if(w<k&&(k=w),0===w)return i[s++]=20971520,i[s++]=20971520,o.bits=1,0;for(y=1;y<w&&0===O[y];y++);for(k<y&&(k=y),b=z=1;b<=15;b++)if(z<<=1,(z-=O[b])<0)return-1;if(0<z&&(0===e||1!==w))return-1;for(B[1]=0,b=1;b<15;b++)B[b+1]=B[b]+O[b];for(v=0;v<n;v++)0!==t[r+v]&&(a[B[t[r+v]]++]=v);if(d=0===e?(A=R=a,19):1===e?(A=F,I-=257,R=N,T-=257,256):(A=U,R=P,-1),b=y,c=s,S=v=E=0,l=-1,f=(C=1<<(x=k))-1,1===e&&852<C||2===e&&592<C)return 1;for(;;){for(p=b-S,_=a[v]<d?(m=0,a[v]):a[v]>d?(m=R[T+a[v]],A[I+a[v]]):(m=96,0),h=1<<b-S,y=u=1<<x;i[c+(E>>S)+(u-=h)]=p<<24|m<<16|_|0,0!==u;);for(h=1<<b-1;E&h;)h>>=1;if(0!==h?(E&=h-1,E+=h):E=0,v++,0==--O[b]){if(b===w)break;b=t[r+a[v]]}if(k<b&&(E&f)!==l){for(0===S&&(S=k),c+=y,z=1<<(x=b-S);x+S<w&&!((z-=O[x+S])<=0);)x++,z<<=1;if(C+=1<<x,1===e&&852<C||2===e&&592<C)return 1;i[l=E&f]=k<<24|x<<16|c-s|0}}return 0!==E&&(i[c+E]=b-S<<24|64<<16|0),o.bits=k,0}},{"../utils/common":41}],51:[function(e,t,r){"use strict";t.exports={2:"need dictionary",1:"stream end",0:"","-1":"file error","-2":"stream error","-3":"data error","-4":"insufficient memory","-5":"buffer error","-6":"incompatible version"}},{}],52:[function(e,t,r){"use strict";var i=e("../utils/common"),o=0,h=1;function n(e){for(var t=e.length;0<=--t;)e[t]=0}var s=0,a=29,u=256,l=u+1+a,f=30,c=19,_=2*l+1,g=15,d=16,p=7,m=256,b=16,v=17,y=18,w=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],k=[0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],x=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,7],S=[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],z=new Array(2*(l+2));n(z);var C=new Array(2*f);n(C);var E=new Array(512);n(E);var A=new Array(256);n(A);var I=new Array(a);n(I);var O,B,R,T=new Array(f);function D(e,t,r,n,i){this.static_tree=e,this.extra_bits=t,this.extra_base=r,this.elems=n,this.max_length=i,this.has_stree=e&&e.length}function F(e,t){this.dyn_tree=e,this.max_code=0,this.stat_desc=t}function N(e){return e<256?E[e]:E[256+(e>>>7)]}function U(e,t){e.pending_buf[e.pending++]=255&t,e.pending_buf[e.pending++]=t>>>8&255}function P(e,t,r){e.bi_valid>d-r?(e.bi_buf|=t<<e.bi_valid&65535,U(e,e.bi_buf),e.bi_buf=t>>d-e.bi_valid,e.bi_valid+=r-d):(e.bi_buf|=t<<e.bi_valid&65535,e.bi_valid+=r)}function L(e,t,r){P(e,r[2*t],r[2*t+1])}function j(e,t){for(var r=0;r|=1&e,e>>>=1,r<<=1,0<--t;);return r>>>1}function Z(e,t,r){var n,i,s=new Array(g+1),a=0;for(n=1;n<=g;n++)s[n]=a=a+r[n-1]<<1;for(i=0;i<=t;i++){var o=e[2*i+1];0!==o&&(e[2*i]=j(s[o]++,o))}}function W(e){var t;for(t=0;t<l;t++)e.dyn_ltree[2*t]=0;for(t=0;t<f;t++)e.dyn_dtree[2*t]=0;for(t=0;t<c;t++)e.bl_tree[2*t]=0;e.dyn_ltree[2*m]=1,e.opt_len=e.static_len=0,e.last_lit=e.matches=0}function M(e){8<e.bi_valid?U(e,e.bi_buf):0<e.bi_valid&&(e.pending_buf[e.pending++]=e.bi_buf),e.bi_buf=0,e.bi_valid=0}function H(e,t,r,n){var i=2*t,s=2*r;return e[i]<e[s]||e[i]===e[s]&&n[t]<=n[r]}function G(e,t,r){for(var n=e.heap[r],i=r<<1;i<=e.heap_len&&(i<e.heap_len&&H(t,e.heap[i+1],e.heap[i],e.depth)&&i++,!H(t,n,e.heap[i],e.depth));)e.heap[r]=e.heap[i],r=i,i<<=1;e.heap[r]=n}function K(e,t,r){var n,i,s,a,o=0;if(0!==e.last_lit)for(;n=e.pending_buf[e.d_buf+2*o]<<8|e.pending_buf[e.d_buf+2*o+1],i=e.pending_buf[e.l_buf+o],o++,0===n?L(e,i,t):(L(e,(s=A[i])+u+1,t),0!==(a=w[s])&&P(e,i-=I[s],a),L(e,s=N(--n),r),0!==(a=k[s])&&P(e,n-=T[s],a)),o<e.last_lit;);L(e,m,t)}function Y(e,t){var r,n,i,s=t.dyn_tree,a=t.stat_desc.static_tree,o=t.stat_desc.has_stree,h=t.stat_desc.elems,u=-1;for(e.heap_len=0,e.heap_max=_,r=0;r<h;r++)0!==s[2*r]?(e.heap[++e.heap_len]=u=r,e.depth[r]=0):s[2*r+1]=0;for(;e.heap_len<2;)s[2*(i=e.heap[++e.heap_len]=u<2?++u:0)]=1,e.depth[i]=0,e.opt_len--,o&&(e.static_len-=a[2*i+1]);for(t.max_code=u,r=e.heap_len>>1;1<=r;r--)G(e,s,r);for(i=h;r=e.heap[1],e.heap[1]=e.heap[e.heap_len--],G(e,s,1),n=e.heap[1],e.heap[--e.heap_max]=r,e.heap[--e.heap_max]=n,s[2*i]=s[2*r]+s[2*n],e.depth[i]=(e.depth[r]>=e.depth[n]?e.depth[r]:e.depth[n])+1,s[2*r+1]=s[2*n+1]=i,e.heap[1]=i++,G(e,s,1),2<=e.heap_len;);e.heap[--e.heap_max]=e.heap[1],function(e,t){var r,n,i,s,a,o,h=t.dyn_tree,u=t.max_code,l=t.stat_desc.static_tree,f=t.stat_desc.has_stree,c=t.stat_desc.extra_bits,d=t.stat_desc.extra_base,p=t.stat_desc.max_length,m=0;for(s=0;s<=g;s++)e.bl_count[s]=0;for(h[2*e.heap[e.heap_max]+1]=0,r=e.heap_max+1;r<_;r++)p<(s=h[2*h[2*(n=e.heap[r])+1]+1]+1)&&(s=p,m++),h[2*n+1]=s,u<n||(e.bl_count[s]++,a=0,d<=n&&(a=c[n-d]),o=h[2*n],e.opt_len+=o*(s+a),f&&(e.static_len+=o*(l[2*n+1]+a)));if(0!==m){do{for(s=p-1;0===e.bl_count[s];)s--;e.bl_count[s]--,e.bl_count[s+1]+=2,e.bl_count[p]--,m-=2}while(0<m);for(s=p;0!==s;s--)for(n=e.bl_count[s];0!==n;)u<(i=e.heap[--r])||(h[2*i+1]!==s&&(e.opt_len+=(s-h[2*i+1])*h[2*i],h[2*i+1]=s),n--)}}(e,t),Z(s,u,e.bl_count)}function X(e,t,r){var n,i,s=-1,a=t[1],o=0,h=7,u=4;for(0===a&&(h=138,u=3),t[2*(r+1)+1]=65535,n=0;n<=r;n++)i=a,a=t[2*(n+1)+1],++o<h&&i===a||(o<u?e.bl_tree[2*i]+=o:0!==i?(i!==s&&e.bl_tree[2*i]++,e.bl_tree[2*b]++):o<=10?e.bl_tree[2*v]++:e.bl_tree[2*y]++,s=i,u=(o=0)===a?(h=138,3):i===a?(h=6,3):(h=7,4))}function V(e,t,r){var n,i,s=-1,a=t[1],o=0,h=7,u=4;for(0===a&&(h=138,u=3),n=0;n<=r;n++)if(i=a,a=t[2*(n+1)+1],!(++o<h&&i===a)){if(o<u)for(;L(e,i,e.bl_tree),0!=--o;);else 0!==i?(i!==s&&(L(e,i,e.bl_tree),o--),L(e,b,e.bl_tree),P(e,o-3,2)):o<=10?(L(e,v,e.bl_tree),P(e,o-3,3)):(L(e,y,e.bl_tree),P(e,o-11,7));s=i,u=(o=0)===a?(h=138,3):i===a?(h=6,3):(h=7,4)}}n(T);var q=!1;function J(e,t,r,n){P(e,(s<<1)+(n?1:0),3),function(e,t,r,n){M(e),n&&(U(e,r),U(e,~r)),i.arraySet(e.pending_buf,e.window,t,r,e.pending),e.pending+=r}(e,t,r,!0)}r._tr_init=function(e){q||(function(){var e,t,r,n,i,s=new Array(g+1);for(n=r=0;n<a-1;n++)for(I[n]=r,e=0;e<1<<w[n];e++)A[r++]=n;for(A[r-1]=n,n=i=0;n<16;n++)for(T[n]=i,e=0;e<1<<k[n];e++)E[i++]=n;for(i>>=7;n<f;n++)for(T[n]=i<<7,e=0;e<1<<k[n]-7;e++)E[256+i++]=n;for(t=0;t<=g;t++)s[t]=0;for(e=0;e<=143;)z[2*e+1]=8,e++,s[8]++;for(;e<=255;)z[2*e+1]=9,e++,s[9]++;for(;e<=279;)z[2*e+1]=7,e++,s[7]++;for(;e<=287;)z[2*e+1]=8,e++,s[8]++;for(Z(z,l+1,s),e=0;e<f;e++)C[2*e+1]=5,C[2*e]=j(e,5);O=new D(z,w,u+1,l,g),B=new D(C,k,0,f,g),R=new D(new Array(0),x,0,c,p)}(),q=!0),e.l_desc=new F(e.dyn_ltree,O),e.d_desc=new F(e.dyn_dtree,B),e.bl_desc=new F(e.bl_tree,R),e.bi_buf=0,e.bi_valid=0,W(e)},r._tr_stored_block=J,r._tr_flush_block=function(e,t,r,n){var i,s,a=0;0<e.level?(2===e.strm.data_type&&(e.strm.data_type=function(e){var t,r=4093624447;for(t=0;t<=31;t++,r>>>=1)if(1&r&&0!==e.dyn_ltree[2*t])return o;if(0!==e.dyn_ltree[18]||0!==e.dyn_ltree[20]||0!==e.dyn_ltree[26])return h;for(t=32;t<u;t++)if(0!==e.dyn_ltree[2*t])return h;return o}(e)),Y(e,e.l_desc),Y(e,e.d_desc),a=function(e){var t;for(X(e,e.dyn_ltree,e.l_desc.max_code),X(e,e.dyn_dtree,e.d_desc.max_code),Y(e,e.bl_desc),t=c-1;3<=t&&0===e.bl_tree[2*S[t]+1];t--);return e.opt_len+=3*(t+1)+5+5+4,t}(e),i=e.opt_len+3+7>>>3,(s=e.static_len+3+7>>>3)<=i&&(i=s)):i=s=r+5,r+4<=i&&-1!==t?J(e,t,r,n):4===e.strategy||s===i?(P(e,2+(n?1:0),3),K(e,z,C)):(P(e,4+(n?1:0),3),function(e,t,r,n){var i;for(P(e,t-257,5),P(e,r-1,5),P(e,n-4,4),i=0;i<n;i++)P(e,e.bl_tree[2*S[i]+1],3);V(e,e.dyn_ltree,t-1),V(e,e.dyn_dtree,r-1)}(e,e.l_desc.max_code+1,e.d_desc.max_code+1,a+1),K(e,e.dyn_ltree,e.dyn_dtree)),W(e),n&&M(e)},r._tr_tally=function(e,t,r){return e.pending_buf[e.d_buf+2*e.last_lit]=t>>>8&255,e.pending_buf[e.d_buf+2*e.last_lit+1]=255&t,e.pending_buf[e.l_buf+e.last_lit]=255&r,e.last_lit++,0===t?e.dyn_ltree[2*r]++:(e.matches++,t--,e.dyn_ltree[2*(A[r]+u+1)]++,e.dyn_dtree[2*N(t)]++),e.last_lit===e.lit_bufsize-1},r._tr_align=function(e){P(e,2,3),L(e,m,z),function(e){16===e.bi_valid?(U(e,e.bi_buf),e.bi_buf=0,e.bi_valid=0):8<=e.bi_valid&&(e.pending_buf[e.pending++]=255&e.bi_buf,e.bi_buf>>=8,e.bi_valid-=8)}(e)}},{"../utils/common":41}],53:[function(e,t,r){"use strict";t.exports=function(){this.input=null,this.next_in=0,this.avail_in=0,this.total_in=0,this.output=null,this.next_out=0,this.avail_out=0,this.total_out=0,this.msg="",this.state=null,this.data_type=2,this.adler=0}},{}],54:[function(e,t,r){(function(e){!function(r,n){"use strict";if(!r.setImmediate){var i,s,t,a,o=1,h={},u=!1,l=r.document,e=Object.getPrototypeOf&&Object.getPrototypeOf(r);e=e&&e.setTimeout?e:r,i="[object process]"==={}.toString.call(r.process)?function(e){process.nextTick(function(){c(e)})}:function(){if(r.postMessage&&!r.importScripts){var e=!0,t=r.onmessage;return r.onmessage=function(){e=!1},r.postMessage("","*"),r.onmessage=t,e}}()?(a="setImmediate$"+Math.random()+"$",r.addEventListener?r.addEventListener("message",d,!1):r.attachEvent("onmessage",d),function(e){r.postMessage(a+e,"*")}):r.MessageChannel?((t=new MessageChannel).port1.onmessage=function(e){c(e.data)},function(e){t.port2.postMessage(e)}):l&&"onreadystatechange"in l.createElement("script")?(s=l.documentElement,function(e){var t=l.createElement("script");t.onreadystatechange=function(){c(e),t.onreadystatechange=null,s.removeChild(t),t=null},s.appendChild(t)}):function(e){setTimeout(c,0,e)},e.setImmediate=function(e){"function"!=typeof e&&(e=new Function(""+e));for(var t=new Array(arguments.length-1),r=0;r<t.length;r++)t[r]=arguments[r+1];var n={callback:e,args:t};return h[o]=n,i(o),o++},e.clearImmediate=f}function f(e){delete h[e]}function c(e){if(u)setTimeout(c,0,e);else{var t=h[e];if(t){u=!0;try{!function(e){var t=e.callback,r=e.args;switch(r.length){case 0:t();break;case 1:t(r[0]);break;case 2:t(r[0],r[1]);break;case 3:t(r[0],r[1],r[2]);break;default:t.apply(n,r)}}(t)}finally{f(e),u=!1}}}}function d(e){e.source===r&&"string"==typeof e.data&&0===e.data.indexOf(a)&&c(+e.data.slice(a.length))}}("undefined"==typeof self?void 0===e?this:e:self)}).call(this,"undefined"!=typeof global?global:"undefined"!=typeof self?self:"undefined"!=typeof window?window:{})},{}]},{},[10])(10)});
+</script>
 <script>
 window.COURSE_DATA = {
   "version": "1.0.0",
@@ -1460,6 +1504,57 @@ window.COURSE_DATA = {
       "glyph": "✳",
       "description": "將單一已核對保險主題延伸出 5 種差異化受眾切角（貼文/圖卡/簡報/漫畫/短片），最大化內容價值。",
       "tags": ["保險知識一源五創", "30", "一源五創", "跨媒體"]
+    },
+    {
+      "id": "script-to-storyboard",
+      "code": "54",
+      "title": "TONY 腳本視覺化分鏡導演",
+      "version": "1.0.0",
+      "nav_unit": "W3",
+      "edu_unit": "U7 短影音敘事與製作",
+      "lesson_example": "請將這份 25 秒虛構保戶教育腳本整理成鏡次表，列出角色、場景與待確認處。核對後製作定裝圖、每鏡一張的分鏡圖，以及含繁體中文敘述的分鏡總覽。",
+      "acceptance": [
+        "鏡號、起訖時間與腳本一致，缺漏的時間已標示。",
+        "每個主要角色與場景有可辨識的設定圖，每鏡都有獨立圖檔。",
+        "總覽使用已驗收的同一批分鏡圖，依鏡號排列並附文字說明。"
+      ],
+      "track": "storytelling",
+      "glyph": "▦",
+      "description": "把 25 秒腳本拆成鏡次表，以人物定裝、場景空景和獨立分鏡圖建立連續的視覺敘事。",
+      "tags": [
+        "腳本",
+        "定裝",
+        "分鏡",
+        "故事板",
+        "Storyboard",
+        "前製"
+      ]
+    },
+    {
+      "id": "ai-video-production-pipeline",
+      "code": "M17",
+      "title": "TONY AI 影片生成與自動剪輯引擎",
+      "version": "1.4.5",
+      "nav_unit": "W3",
+      "edu_unit": "U7 短影音敘事與製作",
+      "lesson_example": "選 A。請依這份 25 秒保險教育腳本及 Skill 54 的分鏡圖製作 9:16 示範片。沿用既定角色與鏡序，確認旁白、字幕及素材後合成 MP4，最後檢查字幕安全區與靜音觀看效果。",
+      "acceptance": [
+        "成片使用核准的分鏡版本，角色、鏡序與目標時長相符。",
+        "手機播放時字幕清楚；開聲可聽清旁白，靜音仍看得懂重點。",
+        "實際開啟 MP4 核對首尾、音畫同步與片尾素材。"
+      ],
+      "track": "storytelling",
+      "glyph": "▶",
+      "description": "把確認過的分鏡、旁白與素材依時間軸剪成 MP4，並檢查手機字幕、音量與片尾。",
+      "tags": [
+        "影片",
+        "自動剪輯",
+        "成片",
+        "字幕",
+        "FFmpeg",
+        "MP4",
+        "短影音"
+      ]
     }
   ],
   "paths": {
@@ -1502,24 +1597,26 @@ window.COURSE_DATA = {
           "number": 3,
           "title": "讓保險知識成為故事與短片",
           "track": "創意敘事與影音表達",
-          "summary": "結合保險顧問數位孿生形象，設計生活化 8 格漫畫與 25 秒短影音敘事腳本，讓保險常識成為容易理解與分享的故事。",
+          "summary": "結合保險顧問數位孿生形象，設計生活化 8 格漫畫與 25 秒短影音敘事腳本，再用 54 把腳本轉成逐鏡分鏡圖，以 M17 完成直式示範片。",
           "goals": [
             "使用 Skill 20 建立保險顧問個人數位孿生形象參照",
             "透過 Skill H18 設計生活化 8 格漫畫腳本與分鏡草稿",
-            "運用 Skill 32 設計黃金前 3 秒看點與 25 秒短影音敘事腳本"
+            "運用 Skill 32 設計黃金前 3 秒看點與 25 秒短影音敘事腳本",
+            "以 54 建立人物與場景設定，將腳本轉成逐鏡圖及分鏡總覽",
+            "用 M17 接手分鏡、配置字幕及旁白，輸出示範短片並試播"
           ],
-          "outcome": "顧問數位孿生形象構圖、個人8格漫畫草稿與25秒短影音敘事腳本。",
-          "skillCodes": ["H18", "32", "20"],
-          "timing": [[25,"顧問數位孿生形象(20)"],[40,"8格漫畫腳本(H18)"],[40,"漫畫分鏡修訂"],[10,"休息"],[40,"短影音選題腳本(32)"],[25,"展示檢核"]]
+          "outcome": "顧問數位孿生形象構圖、8 格漫畫草稿、25 秒腳本、分鏡圖及直式示範短片。",
+          "skillCodes": ["H18", "32", "20", "54", "M17"],
+          "timing": [[20,"顧問形象參照(20)"],[25,"8 格漫畫草稿(H18)"],[25,"25 秒腳本(32)"],[10,"休息"],[40,"定裝與逐鏡分鏡(54)"],[45,"剪輯與輸出(M17)"],[15,"試播與檢核"]]
         }
       ]
     },
     "educator": {
       "badge": "AI EDUCATOR",
-      "heading": "七次工具應用課程（18套 Skill 零重複最適配）",
+      "heading": "七次工具應用課程（20套 Skill 零重複最適配）",
       "description": "每次聚焦一個核心分項，去除重複、精準配置最適合的專屬 Skill，從完成作品走到能檢核與陪伴他人。",
       "count": "07",
-      "duration": "七大主題零重複<br>18 套 Skill 完整覆蓋",
+      "duration": "七大主題零重複<br>20 套 Skill 完整覆蓋",
       "lessons": [
         {
           "number": 1,
@@ -1609,14 +1706,16 @@ window.COURSE_DATA = {
           "number": 7,
           "title": "短影音敘事與製作",
           "track": "創意敘事與影音表達",
-          "summary": "整合短影音選題腳本、漫畫轉製動態短片與「一源五創」跨媒體延伸，完成高傳播力成果。",
+          "summary": "整合短影音選題腳本、漫畫轉製動態短片與「一源五創」跨媒體延伸，再以 54、M17 走完分鏡前製、剪輯與交片。",
           "goals": [
             "使用 32 設計 3 組差異化黃金前 3 秒 Hook 與 25 秒連續時間碼腳本",
             "使用 43 將 8 格漫畫精選 3~4 格轉製為 9:16 直式短影音製作包",
-            "使用 30 執行「知識一源五創」，將核心觀念同步延伸出 5 種跨載體切角"
+            "使用 30 執行「知識一源五創」，將核心觀念同步延伸出 5 種跨載體切角",
+            "用 54 示範鏡號、人物定裝與場景連續性，帶學員修訂指定鏡次",
+            "用 M17 合成 MP4，帶學員檢查字幕、旁白與交付版本"
           ],
-          "outcome": "25秒短影音腳本、漫畫轉短片製作包與一源五創跨媒體矩陣。",
-          "skillCodes": ["32", "43", "30"],
+          "outcome": "25秒短影音腳本、漫畫轉短片製作包、一源五創跨媒體矩陣、分鏡總覽、MP4 示範片與試播紀錄。",
+          "skillCodes": ["32", "43", "30", "54", "M17"],
           "timing": null
         }
       ]
@@ -1666,7 +1765,17 @@ window.RESOURCE_CONFIG = {
   "tony-edu-28-insurance-deidentify": {"downloadUrl": "", "provider": "pending", "version": "1.0.0"},
   "tony-edu-46-insurance-factcheck": {"downloadUrl": "", "provider": "pending", "version": "1.0.0"},
   "tony-edu-30-insurance-content-reuse": {"downloadUrl": "", "provider": "pending", "version": "1.0.0"},
-  "tony-edu-h10-insurance-news-brief": {"downloadUrl": "", "provider": "pending", "version": "1.0.0"}
+  "tony-edu-h10-insurance-news-brief": {"downloadUrl": "", "provider": "pending", "version": "1.0.0"},
+  "script-to-storyboard": {
+    "downloadUrl": "",
+    "provider": "pending",
+    "version": "1.0.0"
+  },
+  "ai-video-production-pipeline": {
+    "downloadUrl": "",
+    "provider": "pending",
+    "version": "1.4.5"
+  }
 };
 
 (function(root){
@@ -1687,7 +1796,7 @@ window.RESOURCE_CONFIG = {
  if(root)root.PortalModel=api;
 })(typeof window!=='undefined'?window:null);
 
-// 18 套專屬深度實戰說明書資料庫
+// 20 套專屬深度實戰說明書資料庫
 window.SKILL_DEEP_MANUALS = {
   "tony-edu-n01-insurance-task-collaboration": {
     positioning: "將業務同仁腦中模糊的想法（如「幫我回客戶訊息」），轉化為具備「目標、受眾、輸入條件、輸出格式與法遵邊界」的五維度任務簡報。",
@@ -1724,7 +1833,7 @@ window.SKILL_DEEP_MANUALS = {
     ],
     followup: "請針對我剛剛第二輪的回答，指出哪一句話太像在強迫推銷，並示範 2 句更有同理心的改寫方式，接著讓我們重練第二輪。",
     pitfallBad: "客戶剛說「我買很多了」，顧問立刻回：「你以前買的額度一定不夠，現在住院一天都要五千塊！」（引發防備心）",
-    pitfallGood: "「太棒了！代表您很早就開始為家人做規劃。剛好趁這幾年醫療環境有些變化，我可以幫您把舊保單整理成一張清楚的一覽表，方便您隨時查閱喔！」"
+    pitfallGood: "「太棒！代表您很早就開始為家人做規劃。剛好趁這幾年醫療環境有些變化，我可以幫您把舊保單整理成一張清楚的一覽表，方便您隨時查閱喔！」"
   },
   "tony-edu-21-insurance-social-copy": {
     positioning: "將保險觀念草稿或生硬資訊，轉化為適合 Facebook、IG 或 LINE VOOM 閱讀的純文字貼文，自動去除 AI 常見的 `**` 星號與誇大字眼。",
@@ -2022,6 +2131,84 @@ window.SKILL_DEEP_MANUALS = {
     followup: "請確保這 5 種切角在改編時，每一個切角都完整保留「等待期 30 天與依條款約定」的前提條件，並幫我把第 4 個切角直接展開為 8 格漫畫大綱。",
     pitfallBad: "五個切角內容完全一模一樣只是換句話說，或者在改編成短片與漫畫時把原本的除外責任條件丟掉了。",
     pitfallGood: "五個切角分別針對不同生活情境與認知階段提問，且核心法遵條件在五種載體中 100% 完整傳承。"
+  },
+  "script-to-storyboard": {
+    "positioning": "先決定每一鏡要讓觀眾看見什麼。以已核對的腳本為依據，建立人物、場景與鏡次的共用參照，供後續製片接手。",
+    "frameworkTitle": "從腳本到分鏡總覽",
+    "headers": [
+      "階段",
+      "要做的事",
+      "交付物"
+    ],
+    "rows": [
+      [
+        "腳本解析",
+        "對照秒數、角色、場景與動作",
+        "鏡次表及待確認清單"
+      ],
+      [
+        "視覺定裝",
+        "固定人物特徵、場景結構與光線",
+        "人物設定板及場景空景圖"
+      ],
+      [
+        "逐鏡生成",
+        "依鏡號引用已驗收的定裝圖",
+        "每鏡一張獨立圖片"
+      ],
+      [
+        "整合檢查",
+        "依原順序排版並補上敘述",
+        "同一批分鏡圖的總覽"
+      ]
+    ],
+    "steps": [
+      "貼上 Skill 32 的腳本，確認鏡號、起訖時間、比例與角色清單。",
+      "核准人物及場景設定後，依鏡次產出關鍵畫面，逐一核對服裝、道具與視線。",
+      "用已驗收的原圖組成總覽，將獨立圖、鏡次表與待修項目交給 M17。"
+    ],
+    "followup": "請只修第 2 鏡的道具位置。沿用角色與場景設定，完成後用該鏡新版本更新總覽。",
+    "pitfallBad": "只有一張拼貼圖，無法交付第 2 鏡給剪輯人員。",
+    "pitfallGood": "每鏡有各自的圖檔，總覽由相同圖檔排成；修訂時可追到鏡號。"
+  },
+  "ai-video-production-pipeline": {
+    "positioning": "從前製走到交片。已有腳本與分鏡時直接接手；只有主題或文章時，先整理成可審閱的逐鏡腳本。",
+    "frameworkTitle": "分鏡交接、剪輯與驗收",
+    "headers": [
+      "階段",
+      "製作決策",
+      "檢查重點"
+    ],
+    "rows": [
+      [
+        "選擇入口",
+        "已有腳本用 A；已有影片素材可用 D",
+        "腳本、定裝、素材版本一致"
+      ],
+      [
+        "選擇做法",
+        "按素材選 AI 動態、微運鏡或混合製作",
+        "比例與秒數符合教學情境"
+      ],
+      [
+        "組合時間軸",
+        "對齊畫面、旁白、字幕與片尾",
+        "字幕留在手機安全區"
+      ],
+      [
+        "輸出與修訂",
+        "播放 MP4，記錄需調整的鏡次",
+        "可使用 E 局部修訂"
+      ]
+    ],
+    "steps": [
+      "匯入 54 的鏡次表與獨立圖，核對角色、光線、比例與每鏡時長。",
+      "選定製作模式，準備可使用的聲音與視覺素材，核對字幕後合成 MP4。",
+      "在手機上各播放一次有聲版和靜音版，將修訂記錄到對應鏡次。"
+    ],
+    "followup": "選 E。只調整第 2 鏡字幕的出現時間與位置，保留其他鏡頭和旁白，重新輸出並檢查音畫同步。",
+    "pitfallBad": "只交出剪輯指令或分鏡圖，卻把它列為已完成的影片。",
+    "pitfallGood": "開啟實際 MP4，核對字幕、音畫及首尾；未生成的素材另外列出。"
   }
 };
 
@@ -2052,7 +2239,7 @@ window.SKILL_DEEP_MANUALS = {
   $('path-duration').innerHTML=p.duration;
   $('course-list').innerHTML=p.lessons.map((l,i)=>`<details class="lesson" ${i===0?'open':''}><summary><span class="lesson-number">${String(l.number).padStart(2,'0')}</span><div><h3>${esc(l.title)}</h3><span class="lesson-meta">${esc(l.track)} · ${l.timing?'180 MIN / 3 小時':'工具應用與情境實作（零重複專屬 Skill）'}</span></div><span class="lesson-chevron" aria-hidden="true">＋</span></summary><div class="lesson-content"><p class="lesson-purpose">${esc(l.summary)}</p><h4>這堂課，你會練習</h4><ul>${l.goals.map(g=>`<li>${esc(g)}</li>`).join('')}</ul><div class="outcome"><strong>本堂實作成果</strong>${esc(l.outcome)}</div><h4>對應 Skill（點擊可直接閱讀實戰手冊）</h4><div class="lesson-skills">${l.skillCodes.map(code=>{const s=data.skills.find(s=>s.code===code);return `<button data-open-resource="${esc(s.id)}">${esc(code)} · ${esc(s.title)}</button>`;}).join('')}</div>${l.timing?`<small class="lesson-timing">建議流程｜${l.timing.map(([mins,title])=>esc(title)+' '+mins+'分').join(' → ')}</small>`:''}<button class="lesson-filter" data-filter-codes="${l.skillCodes.join(',')}">篩選本堂 ${l.skillCodes.length} 套 Skill 資源 <span aria-hidden="true">↗</span></button></div></details>`).join('');
   $('course-list').querySelectorAll('[data-open-resource]').forEach(btn=>btn.addEventListener('click',()=>openResource(btn.dataset.openResource)));
-  $('course-list').querySelectorAll('[data-filter-codes]').forEach(btn=>btn.addEventListener('click',()=>{state.codes=btn.dataset.filterCodes.split(',');state.query='';state.track='all';state.expanded=true;$('resource-search').value='';$('resource-track').value='all';renderSkills();scrollToId('resources');}));
+  $('course-list').querySelectorAll('[data-filter-codes]').forEach(btn=>btn.addEventListener('click',()=>{state.lessonFilter={path:state.path,index:[...$('course-list').querySelectorAll('[data-filter-codes]')].indexOf(btn)};state.codes=btn.dataset.filterCodes.split(',').filter(Boolean);state.query='';state.track='all';state.expanded=true;$('resource-search').value='';$('resource-track').value='all';renderSkills();scrollToId('resources');}));
   if(scroll)scrollToId('curriculum');
  }
 
@@ -2064,7 +2251,7 @@ window.SKILL_DEEP_MANUALS = {
  }
 
  function renderSkills(){
-  const all=model.filterSkills(data.skills,state),visible=state.expanded?all:all.slice(0,6),filtered=Boolean(state.query||state.track!=='all'||state.codes.length);
+  const all=state.lessonFilter && !state.codes.length ? [] : model.filterSkills(data.skills,state),visible=state.expanded?all:all.slice(0,6),filtered=Boolean(state.query||state.track!=='all'||state.lessonFilter||state.codes.length);
   $('resource-grid').innerHTML=visible.map(s=>`<article class="skill-card" data-track="${esc(s.track)}">
    <div class="skill-card-top">
     <span class="skill-code">SKILL ${esc(s.code)}</span>
@@ -2088,7 +2275,7 @@ window.SKILL_DEEP_MANUALS = {
   $('resource-grid').querySelectorAll('[data-download-skill]').forEach(a=>a.addEventListener('click',()=>{if(window.logMemberAction)window.logMemberAction('下載 Skill 套件：'+a.dataset.downloadSkill);}));
  }
 
- function clearFilters(){state.query='';state.track='all';state.codes=[];state.expanded=false;$('resource-search').value='';$('resource-track').value='all';renderSkills();}
+ function clearFilters(){state.lessonFilter=null;state.query='';state.track='all';state.codes=[];state.expanded=false;$('resource-search').value='';$('resource-track').value='all';renderSkills();}
 
  async function copyText(text, msg='已複製示範任務'){
   try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(text);else{const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();if(!ok)throw Error('copy');}toast(msg);}
@@ -2096,6 +2283,7 @@ window.SKILL_DEEP_MANUALS = {
  }
 
  function renderDeepManualHtml(s){
+  if (s.manualText) return '<div class="catalog-manual">' + esc(s.manualText) + '</div>';
   const m = window.SKILL_DEEP_MANUALS?.[s.id];
   if(!m) return `<p>${esc(s.description)}</p>`;
   return `
@@ -2159,9 +2347,9 @@ window.SKILL_DEEP_MANUALS = {
   }
  }
 
- function openResource(id){
+ function openResource(id, recordVisit=true){
   const s=data.skills.find(x=>x.id===id);if(!s)return;state.selected=s;
-  if(window.logMemberAction) window.logMemberAction('閱讀 Skill 使用說明：' + s.code + ' ' + s.title);
+  if(recordVisit && window.logMemberAction) window.logMemberAction('閱讀 Skill 使用說明：' + s.code + ' ' + s.title);
   $('dialog-code').textContent='SKILL '+s.code+' / 教學版 v'+s.version;$('dialog-title').textContent=s.title;
   $('reader-overview-content').innerHTML=`
    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
@@ -2211,11 +2399,24 @@ window.SKILL_DEEP_MANUALS = {
  $('dialog-close').addEventListener('click',()=>$('resource-dialog').close());
  $('resource-dialog').addEventListener('close',()=>{document.body.style.overflow='';});
  $('resource-dialog').addEventListener('click',e=>{if(e.target!==$('resource-dialog'))return;const rect=$('resource-dialog').getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)$('resource-dialog').close();});
- window.refreshPortalSkillsUI = function(){
+ window.refreshPortalSkillsUI = function(catalogChanged=false){
+  if(catalogChanged){
+   const openLessons = [...$('course-list').querySelectorAll('details')].map(el => el.open);
+   selectPath(state.path);
+   $('course-list').querySelectorAll('details').forEach((el,i)=>{ if(i<openLessons.length) el.open=openLessons[i]; });
+   if(state.lessonFilter){
+    const {path,index}=state.lessonFilter;
+    state.codes=data.paths[path].lessons[index].skillCodes.slice();
+   }
+   if(state.selected && !data.skills.some(s=>s.id===state.selected.id)){
+    if($('resource-dialog').open) $('resource-dialog').close();
+    state.selected=null;
+   }
+  }
   renderSkills();
   if($('resource-dialog').open && state.selected){
    const curTab = state.reader;
-   openResource(state.selected.id);
+   openResource(state.selected.id, false);
    if(curTab==='manual') selectReader('manual');
   }
  };
@@ -2224,87 +2425,10 @@ window.SKILL_DEEP_MANUALS = {
 </script>
 
 <!-- ==================== Firebase 全端 SaaS 認證、RBAC 與雲端管理後台模組 ==================== -->
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-import {
-  getAuth,
-  onAuthStateChanged,
-  createUserWithEmailAndPassword,
-  signInWithEmailAndPassword,
-  sendEmailVerification,
-  sendPasswordResetEmail,
-  GoogleAuthProvider,
-  signInWithPopup,
-  signOut
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-import {
-  getFirestore,
-  doc,
-  getDoc,
-  setDoc,
-  updateDoc,
-  deleteDoc,
-  collection,
-  getDocs,
-  onSnapshot
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-import {
-  getStorage,
-  ref as storageRef,
-  uploadBytesResumable,
-  getDownloadURL
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-storage.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyBtRcMXYiKjADBfWlGOi_m_RJ-OK63XlOA",
-  authDomain: "k39-ai-mentor-2026-2027.firebaseapp.com",
-  projectId: "k39-ai-mentor-2026-2027",
-  storageBucket: "k39-ai-mentor-2026-2027.firebasestorage.app",
-  messagingSenderId: "10708432724",
-  appId: "1:10708432724:web:54364e689aa946b5c57ac1",
-  measurementId: "G-MJ1BNRPW2L"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const storage = getStorage(app);
-
-const CREATOR_EMAIL = "mindnodeai@gmail.com";
-const USERS_COLLECTION = "users";
-const SKILL_FILES_COLLECTION = "skill_files";
-
+<script>
+(() => {
 const $ = id => document.getElementById(id);
-const esc = window.PortalModel.escapeHtml;
-
-let currentUserProfile = null;
-let allMembersCache = [];
-let skillFilesMetadata = {};
-let unsubscribeSkillFiles = null;
-let pendingGoogleUser = null;
-let isRegisteringFlow = false;
-
-function subscribeSkillFilesRealtime() {
-  if (unsubscribeSkillFiles) return;
-  unsubscribeSkillFiles = onSnapshot(
-    collection(db, SKILL_FILES_COLLECTION),
-    snap => {
-      snap.forEach(docSnap => {
-        const d = docSnap.data();
-        skillFilesMetadata[docSnap.id] = d;
-        if (window.RESOURCE_CONFIG && window.RESOURCE_CONFIG[docSnap.id]) {
-          window.RESOURCE_CONFIG[docSnap.id].downloadUrl = d.downloadUrl || "";
-          window.RESOURCE_CONFIG[docSnap.id].provider = d.downloadUrl ? "firebase_storage" : "pending";
-          if (d.updatedAt) window.RESOURCE_CONFIG[docSnap.id].updatedAt = d.updatedAt;
-        }
-      });
-      if (window.refreshPortalSkillsUI) window.refreshPortalSkillsUI();
-      if ($("admin-dashboard-dialog")?.open) renderAdminSkillsStorageTable();
-    },
-    err => console.warn("Skill files sync notice:", err)
-  );
-}
-
+let serviceUnavailable = false;
 function showAuthAlert(message, type = "error") {
   const box = $("auth-alert-box");
   box.textContent = message;
@@ -2316,7 +2440,7 @@ function hideAuthAlert() {
 }
 
 function switchAuthMode(mode) {
-  hideAuthAlert();
+  if (!serviceUnavailable) hideAuthAlert();
   const isLogin = mode === "login";
   const isReg = mode === "register";
   const isForgot = mode === "forgot";
@@ -2348,6 +2472,211 @@ document.querySelectorAll("[data-toggle-pwd]").forEach(btn => {
   });
 });
 
+
+window.portalAuthAlerts = { showAuthAlert, hideAuthAlert, switchAuthMode };
+const actions = document.querySelectorAll('#auth-gate-view button[type="submit"], #google-login-btn');
+actions.forEach(btn => btn.disabled = true);
+document.querySelectorAll('#auth-gate-view form').forEach(form => {
+  form.addEventListener('submit', event => {
+    if (!window.portalAuthReady) event.preventDefault();
+  });
+});
+window.finishPortalAuthSetup = () => {
+  window.portalAuthReady = true;
+  actions.forEach(btn => btn.disabled = false);
+};
+document.addEventListener('DOMContentLoaded', () => {
+  if (!window.portalAuthReady) {
+    serviceUnavailable = true;
+    showAuthAlert('登入服務載入失敗。請確認網路可連線至 Firebase，再重新整理頁面。');
+  }
+});
+})();
+</script>
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+import {
+  getAuth,
+  onAuthStateChanged,
+  createUserWithEmailAndPassword,
+  signInWithEmailAndPassword,
+  sendEmailVerification,
+  sendPasswordResetEmail,
+  GoogleAuthProvider,
+  signInWithPopup,
+  signOut
+} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+import {
+  getFirestore,
+  doc,
+  getDoc,
+  setDoc,
+  updateDoc,
+  deleteDoc,
+  collection,
+  getDocs,
+  onSnapshot,
+  runTransaction
+} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+import {
+  getStorage,
+  ref as storageRef,
+  uploadBytesResumable,
+  getDownloadURL
+} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-storage.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBtRcMXYiKjADBfWlGOi_m_RJ-OK63XlOA",
+  authDomain: "k39-ai-mentor-2026-2027.firebaseapp.com",
+  projectId: "k39-ai-mentor-2026-2027",
+  storageBucket: "k39-ai-mentor-2026-2027.firebasestorage.app",
+  messagingSenderId: "10708432724",
+  appId: "1:10708432724:web:54364e689aa946b5c57ac1",
+  measurementId: "G-MJ1BNRPW2L"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const storage = getStorage(app);
+
+const CREATOR_EMAIL = "mindnodeai@gmail.com";
+const USERS_COLLECTION = "users";
+const SKILL_FILES_COLLECTION = "skill_files";
+
+const $ = id => document.getElementById(id);
+const esc = window.PortalModel.escapeHtml;
+const { showAuthAlert, hideAuthAlert, switchAuthMode } = window.portalAuthAlerts;
+
+let currentUserProfile = null;
+let allMembersCache = [];
+let membersReady = false;
+let memberReadVersion = 0;
+let reportRevision = 0;
+let reportBusy = false;
+let skillFilesMetadata = {};
+let unsubscribeSkillFiles = null;
+let pendingGoogleUser = null;
+let isRegisteringFlow = false;
+
+const course = window.COURSE_DATA;
+const baseSkills = [...course.skills];
+const basePaths = structuredClone(course.paths);
+const initialResources = structuredClone(window.RESOURCE_CONFIG);
+const catalogPrefix = "catalog--";
+const codePattern = /^[A-Z0-9][A-Z0-9_-]{0,31}$/;
+const categories = [...$("resource-track").options].filter(o => o.value !== "all");
+const catalogDoc = code => doc(db, SKILL_FILES_COLLECTION, catalogPrefix + code.toLowerCase());
+const feedback = message => { $("catalog-status").textContent = message; };
+const navigatorIntro = [...document.querySelectorAll(".navigator-card li")].map(el => el.textContent);
+let catalogSignature = "";
+let catalogReady = false;
+let catalogError = "";
+
+function navigatorSummary() {
+  return course.paths.navigator.lessons.map(l => "W" + l.number + "：" + (l.skillCodes.join("、") || "尚無 Skill")).join("；");
+}
+
+function applyCatalog(records) {
+  const byCode = new Map(baseSkills.map(s => [s.code, s]));
+  for (const [key, record] of records) {
+    if (typeof record.code !== "string" || !codePattern.test(record.code) || key !== catalogPrefix + record.code.toLowerCase()) continue;
+    if (record.deleted === true) {
+      byCode.delete(record.code);
+      continue;
+    }
+    const item = record.skill;
+    if (!item || item.code !== record.code || !/^custom-[a-z\d-]+$/.test(item.id) ||
+        typeof item.title !== "string" || !Array.isArray(item.acceptance) ||
+        !Array.isArray(item.tags) || !categories.some(o => o.value === item.track) ||
+        !basePaths.educator.lessons.some(l => item.edu_unit === "U" + l.number + " " + l.title)) continue;
+    byCode.set(item.code, item);
+  }
+  course.skills = [...byCode.values()];
+  for (const [path, saved] of Object.entries(basePaths)) {
+    course.paths[path].lessons = saved.lessons.map(original => {
+      const unit = (path === "educator" ? "U" : "W") + original.number;
+      const existing = original.skillCodes.filter(code => byCode.get(code) === baseSkills.find(s => s.code === code));
+      const added = course.skills.filter(s => s.id.startsWith("custom-") &&
+        (path === "educator" ? s.edu_unit.split(" ")[0] : s.nav_unit) === unit);
+      const skillCodes = [...existing, ...added.map(s => s.code)];
+      const lesson = { ...original, skillCodes };
+      if (existing.length < original.skillCodes.length) {
+        lesson.summary = skillCodes.length ? "以本堂目前配置的 Skill 練習「" + original.title + "」。" : "本堂尚未配置 Skill。";
+        lesson.goals = skillCodes.map(code => byCode.get(code).description);
+        lesson.outcome = skillCodes.length ? "依各套 Skill 手冊完成實作，並展示成果。" : "待配置教材後安排實作。";
+        if (original.timing) lesson.timing = [[20,"任務準備"],[60,"分組實作"],[10,"休息"],[65,"作品修訂"],[25,"展示與檢核"]];
+      } else {
+        lesson.goals = [...original.goals, ...added.map(s => "使用 " + s.code + " 練習「" + s.title + "」")];
+      }
+      return lesson;
+    });
+  }
+  const total = course.skills.length;
+  const navTotal = course.paths.navigator.lessons.reduce((n,l) => n+l.skillCodes.length,0);
+  document.querySelectorAll("[data-total-skills]").forEach(el => el.textContent = total);
+  document.querySelectorAll("[data-nav-total]").forEach(el => el.textContent = navTotal);
+  course.paths.educator.heading = basePaths.educator.heading.replace("20套", total + "套");
+  course.paths.educator.duration = basePaths.educator.duration.replace("20 套", total + " 套");
+  document.querySelectorAll(".track-topic-row code").forEach((el,i) => {
+    el.textContent = course.paths.educator.lessons[i].skillCodes.join(" · ") || "尚未配置";
+  });
+  document.querySelectorAll(".navigator-card li").forEach((el,i) => {
+    const lesson = course.paths.navigator.lessons[i];
+    const matchesOriginal = lesson.skillCodes.length === basePaths.navigator.lessons[i].skillCodes.length &&
+      lesson.skillCodes.every((code,j) => code === basePaths.navigator.lessons[i].skillCodes[j] && byCode.get(code) === baseSkills.find(s => s.code === code));
+    el.textContent = matchesOriginal ? navigatorIntro[i] : "W" + lesson.number + "：" + lesson.title + "（" + (lesson.skillCodes.join(" / ") || "尚未配置") + "）";
+  });
+  for (const option of $("resource-track").options) {
+    const count = option.value === "all" ? total : course.skills.filter(s => s.track === option.value).length;
+    option.textContent = option.textContent.replace(/\(\d+套\)/, "(" + count + "套)");
+  }
+}
+
+function resetSkillMetadata() {
+  skillFilesMetadata = Object.create(null);
+  for (const key of Object.keys(window.RESOURCE_CONFIG)) delete window.RESOURCE_CONFIG[key];
+  Object.assign(window.RESOURCE_CONFIG, structuredClone(initialResources));
+}
+
+function subscribeSkillFilesRealtime() {
+  if (unsubscribeSkillFiles) return;
+  const uid = auth.currentUser?.uid;
+  unsubscribeSkillFiles = onSnapshot(collection(db, SKILL_FILES_COLLECTION), snap => {
+    if (!uid || auth.currentUser?.uid !== uid) return;
+    const records = [];
+    resetSkillMetadata();
+    snap.forEach(entry => {
+      if (entry.id.startsWith(catalogPrefix)) records.push([entry.id, entry.data()]);
+      else skillFilesMetadata[entry.id] = entry.data();
+    });
+    records.sort(([a],[b]) => a.localeCompare(b));
+    const signature = JSON.stringify(records);
+    const changed = signature !== catalogSignature;
+    if (changed) {
+      applyCatalog(records);
+      catalogSignature = signature;
+      invalidateReport();
+    }
+    for (const s of course.skills) {
+      const file = skillFilesMetadata[s.id];
+      window.RESOURCE_CONFIG[s.id] = file ? {
+        downloadUrl: file.downloadUrl || "", provider: file.downloadUrl ? "firebase_storage" : "pending",
+        version: s.version, updatedAt: file.updatedAt || ""
+      } : { ...initialResources[s.id], version: s.version };
+    }
+    catalogReady = true;
+    catalogError = "";
+    window.refreshPortalSkillsUI(changed);
+    if ($("admin-dashboard-dialog").open) renderAdminSkillsStorageTable();
+  }, err => {
+    catalogReady = false;
+    catalogError = "Skill 清單同步失敗，請重新整理後重試。" + (err.code || "");
+    feedback(catalogError);
+    renderAdminSkillsStorageTable();
+  });
+}
 function formatNowISO() {
   const d = new Date();
   const pad = n => String(n).padStart(2, "0");
@@ -2524,91 +2853,6 @@ $("google-profile-form").addEventListener("submit", async e => {
   }
 });
 
-onAuthStateChanged(auth, async user => {
-  if (isRegisteringFlow) return;
-
-  if (!user) {
-    currentUserProfile = null;
-    $("auth-gate-view").hidden = false;
-    $("app-main-wrapper").hidden = true;
-    return;
-  }
-
-  const isPasswordUser = user.providerData.some(p => p.providerId === "password");
-  if (isPasswordUser && !user.emailVerified) {
-    await signOut(auth);
-    showAuthAlert("⚠️ 您的信箱尚未完成驗證！請至信箱點擊驗證連結。", "error");
-    return;
-  }
-
-  const email = (user.email || "").toLowerCase();
-  const isCreator = email === CREATOR_EMAIL;
-  const userRef = doc(db, USERS_COLLECTION, user.uid);
-
-  try {
-    const snap = await getDoc(userRef);
-    const nowStr = formatNowISO();
-
-    if (!snap.exists()) {
-      if (isCreator) {
-        const creatorProfile = {
-          uid: user.uid,
-          email: email,
-          realName: user.displayName || "TONY 楊文澤 老師",
-          organization: "龍華科技大學 / 脈動心聯 / 智策慧",
-          identity: "AI指導員",
-          role: "admin",
-          isSystemCreator: true,
-          createdAt: nowStr,
-          lastLoginAt: nowStr,
-          loginCount: 1,
-          authProvider: isPasswordUser ? "email" : "google",
-          history: [{ time: nowStr, action: "系統創作者最高管理員首次登入建檔" }]
-        };
-        await setDoc(userRef, creatorProfile);
-        currentUserProfile = creatorProfile;
-        enterMainApplication(creatorProfile);
-      } else {
-        pendingGoogleUser = user;
-        $("g-name").value = user.displayName || "";
-        $("google-profile-dialog").showModal();
-      }
-    } else {
-      const data = snap.data();
-      const newCount = (Number(data.loginCount) || 0) + 1;
-      const historyArr = Array.isArray(data.history) ? [...data.history] : [];
-      historyArr.unshift({ time: nowStr, action: "成功登入系統 (第 " + newCount + " 次登錄)" });
-
-      const updatedRole = isCreator ? "admin" : (data.role || "user");
-      const updatedFields = {
-        role: updatedRole,
-        isSystemCreator: isCreator ? true : Boolean(data.isSystemCreator),
-        lastLoginAt: nowStr,
-        loginCount: newCount,
-        history: historyArr.slice(0, 60)
-      };
-
-      await updateDoc(userRef, updatedFields);
-      currentUserProfile = { ...data, ...updatedFields, uid: user.uid };
-      enterMainApplication(currentUserProfile);
-    }
-  } catch (err) {
-    console.error("Profile load error:", err);
-    const fallbackProfile = {
-      uid: user.uid,
-      email: email,
-      realName: user.displayName || email.split("@")[0],
-      organization: "已驗證會員",
-      identity: isCreator ? "系統創作者" : "學員",
-      role: isCreator ? "admin" : "user",
-      isSystemCreator: isCreator,
-      loginCount: 1
-    };
-    currentUserProfile = fallbackProfile;
-    enterMainApplication(fallbackProfile);
-  }
-});
-
 function enterMainApplication(profile) {
   $("auth-gate-view").hidden = true;
   $("app-main-wrapper").hidden = false;
@@ -2662,26 +2906,186 @@ document.querySelectorAll("[data-admin-tab]").forEach(btn => {
 });
 
 function isSupremeCreator() {
-  const email = (auth.currentUser?.email || currentUserProfile?.email || "").toLowerCase();
-  return email === CREATOR_EMAIL || Boolean(currentUserProfile?.isSystemCreator);
+  const email = (auth.currentUser?.email || "").toLowerCase();
+  return Boolean(auth.currentUser?.emailVerified && email === CREATOR_EMAIL && currentUserProfile);
+}
+
+const skillForm = $("catalog-form");
+let readingZip = false;
+let savingSkill = false;
+let importRevision = 0;
+let importedFile = null;
+for (const [id, path, prefix] of [["catalog-edu","educator","U"],["catalog-nav","navigator","W"]]) {
+  $(id).add(new Option(path === "educator" ? "選擇單元" : "不指定工作坊", ""));
+  for (const lesson of basePaths[path].lessons) {
+    $(id).add(new Option(prefix + lesson.number + " · " + lesson.title, String(lesson.number)));
+  }
+}
+for (const option of categories) $("catalog-track").add(new Option(option.textContent.replace(/\s*\(\d+套\)/,""), option.value));
+
+function toggleSkillForm(open) {
+  importRevision++;
+  readingZip = false;
+  importedFile = null;
+  skillForm.reset();
+  $("catalog-submit").disabled = false;
+  skillForm.hidden = !open;
+  $("catalog-new").setAttribute("aria-expanded", String(open));
+  if (open) $("catalog-code").focus();
+}
+$("catalog-new").addEventListener("click", () => {
+  if (savingSkill) return;
+  toggleSkillForm(skillForm.hidden);
+  feedback("");
+});
+$("catalog-cancel").addEventListener("click", () => { toggleSkillForm(false); feedback(""); });
+
+$("catalog-zip").addEventListener("change", async event => {
+  const revision = ++importRevision;
+  const file = event.target.files[0];
+  importedFile = null;
+  readingZip = Boolean(file);
+  $("catalog-submit").disabled = readingZip;
+  if (!file) { feedback(""); return; }
+  try {
+    const zip = await JSZip.loadAsync(file);
+    const candidates = Object.values(zip.files).filter(e => !e.dir && !e.name.startsWith("__MACOSX/") && /(^|\/)SKILL\.md$/i.test(e.name));
+    if (candidates.length > 1) throw Error("ZIP 內有多份 SKILL.md，請選擇單一 Skill 的套件。");
+    const manual = candidates.length ? (await candidates[0].async("string")).replace(/^\uFEFF/, "") : "";
+    if (revision !== importRevision) return;
+    if (new Blob([manual]).size > 500000) throw Error("手冊內容超過 500 KB，請先精簡後再匯入。");
+    const heading = manual.match(/^#\s+(.+?)\s*$/m)?.[1] || "";
+    const version = heading.match(/\bv(\d+(?:\.\d+)+(?:-[\w.-]+)?)\s*$/i);
+    const description = manual.match(/^description:[ \t]+([^\r\n]+)/m)?.[1];
+    const code = file.name.match(/(?:^|[-_ ])([A-Z]{1,5}\d{1,4}|\d{2})(?=[-_ ])/ig);
+    if (code) $("catalog-code").value = code.at(-1).replace(/^[-_ ]/,"").toUpperCase();
+    if (heading) $("catalog-title").value = heading.slice(0,version ? version.index : heading.length).trim().slice(0,160);
+    if (version) $("catalog-version").value = version[1];
+    if (description && !/^[>|][-+]?\s*$/.test(description)) $("catalog-description").value = description.trim().slice(0,3000);
+    $("catalog-manual").value = manual;
+    importedFile = file;
+    feedback(manual ? "已讀入手冊。請核對代碼、名稱及課程歸屬，再儲存。" : "已選取 ZIP。請填寫名稱、用途及課程歸屬。");
+  } catch (err) {
+    if (revision === importRevision) { $("catalog-zip").value = ""; feedback("無法匯入 ZIP：" + err.message); }
+  } finally {
+    if (revision === importRevision) { readingZip = false; $("catalog-submit").disabled = false; }
+  }
+});
+
+function activeSkillId(snapshot, code) {
+  if (!snapshot.exists()) return baseSkills.find(s => s.code === code)?.id;
+  const data = snapshot.data();
+  return data.deleted ? undefined : data.skill?.id;
+}
+
+skillForm.addEventListener("submit", async event => {
+  event.preventDefault();
+  if (savingSkill || readingZip || !catalogReady || !isSupremeCreator()) return;
+  const value = id => $(id).value.trim();
+  const code = value("catalog-code").normalize("NFKC").toUpperCase();
+  const title = value("catalog-title"), description = value("catalog-description"), version = value("catalog-version");
+  const educator = basePaths.educator.lessons.find(l => String(l.number) === value("catalog-edu"));
+  if (!codePattern.test(code)) return feedback("代碼限 1 至 32 個英文字母、數字、底線或連字號。");
+  if (!title || !description || !version || !educator) return feedback("請填妥名稱、用途、版本及指導員單元。");
+  if (course.skills.some(s => s.code === code)) return feedback("代碼 " + code + " 已存在，請使用其他代碼。");
+  const manualText = value("catalog-manual");
+  if (new Blob([manualText]).size > 500000) return feedback("請將手冊內容縮短至 500 KB 以內。");
+  const id = "custom-" + crypto.randomUUID();
+  const nav = value("catalog-nav");
+  const skill = { id, code, title, version, description, manualText, track:value("catalog-track"), glyph:"✳",
+    tags:[code,title], edu_unit:"U" + educator.number + " " + educator.title, nav_unit:nav ? "W" + nav : null,
+    lesson_example:value("catalog-example") || "請使用「" + title + "」依用途說明完成一個本單元的示範任務。",
+    acceptance:["依用途說明核對實作成果，記錄一項需要調整的地方。"] };
+  const ref = catalogDoc(code);
+  const file = importedFile;
+  let published = false;
+  savingSkill = true;
+  $("catalog-fields").disabled = true;
+  $("catalog-new").disabled = true;
+  try {
+    feedback("正在儲存課程資料…");
+    await runTransaction(db, async tx => {
+      const current = await tx.get(ref);
+      if (activeSkillId(current, code)) throw Error("代碼已存在，請使用其他代碼。");
+      tx.set(ref,{ code, skill, deleted:false });
+    });
+    published = true;
+    if (file) {
+      feedback("已新增 " + code + "，正在上傳教材…");
+      const metadata = await uploadSkillFile(skill,file,pct => feedback("已新增 " + code + "，教材上傳 " + pct + "%"));
+      await saveSkillFile(skill,metadata);
+    }
+    toggleSkillForm(false);
+    feedback("已新增 " + code + " · " + title + (file ? "，教材已開放下載。" : "。可在下方上傳教材。"));
+  } catch (err) {
+    if (published) toggleSkillForm(false);
+    feedback((published ? "Skill 已新增；教材未發布，請在該列重試上傳。" : "新增失敗：") + err.message);
+  } finally {
+    savingSkill = false;
+    $("catalog-fields").disabled = false;
+    $("catalog-new").disabled = !catalogReady;
+  }
+});
+
+async function removeSkill(skill) {
+  if (!catalogReady || !isSupremeCreator()) return;
+  if (!confirm("從課程與資源庫刪除「" + skill.code + " · " + skill.title + "」？平台下載入口會一併移除，儲存空間中的原始檔會保留。")) return;
+  try {
+    const ref = catalogDoc(skill.code);
+    await runTransaction(db, async tx => {
+      const current = await tx.get(ref);
+      if (activeSkillId(current, skill.code) !== skill.id) throw Error("此項目已變更，請重新確認。");
+      tx.set(ref,{ code:skill.code, deleted:true });
+      tx.delete(doc(db,SKILL_FILES_COLLECTION,skill.id));
+    });
+    feedback("已從課程及資源庫刪除 " + skill.code + " · " + skill.title + "。");
+  } catch (err) { feedback("刪除失敗：" + err.message); }
+}
+
+async function uploadSkillFile(skill,file,onProgress) {
+  const storagePath = "skills/" + skill.id + "/latest_skill_package";
+  const upload = uploadBytesResumable(storageRef(storage,storagePath),file,{
+    contentType:file.type || "application/octet-stream",
+    contentDisposition:'attachment; filename="' + encodeURIComponent(file.name) + '"',
+    customMetadata:{ originalFileName:file.name, skillCode:skill.code, skillTitle:skill.title, uploadedBy:CREATOR_EMAIL }
+  });
+  upload.on("state_changed",s => onProgress(s.totalBytes ? Math.round(s.bytesTransferred * 100 / s.totalBytes) : 0), ()=>{});
+  await upload;
+  const downloadUrl = await getDownloadURL(upload.snapshot.ref);
+  return {skillId:skill.id, code:skill.code,title:skill.title, fileName:file.name,fileSize:file.size,
+    storagePath, downloadUrl, updatedAt:formatNowISO(), updatedBy:CREATOR_EMAIL};
+}
+
+async function saveSkillFile(skill,metadata) {
+  await runTransaction(db, async tx => {
+    const current = await tx.get(catalogDoc(skill.code));
+    if (activeSkillId(current,skill.code) !== skill.id) throw Error("該 Skill 已被刪除或取代。");
+    tx.set(doc(db,SKILL_FILES_COLLECTION,skill.id),metadata);
+  });
 }
 
 function renderAdminSkillsStorageTable() {
   const tbody = $("admin-skills-tbody");
   if (!tbody) return;
   const skills = window.COURSE_DATA?.skills || [];
-  const canUpload = isSupremeCreator();
+  const creator = isSupremeCreator();
+  const canUpload = creator && catalogReady;
+  $("catalog-tools").hidden = !creator;
+  $("catalog-new").disabled = !canUpload || savingSkill;
+  if (!creator) skillForm.hidden = true;
+  if (!catalogReady) feedback(catalogError || "正在載入 Skill 清單…");
+  else if ($("catalog-status").textContent === "正在載入 Skill 清單…") feedback("");
 
   const lockBadge = $("skill-Creator-lock-badge");
   if (lockBadge) {
-    lockBadge.textContent = canUpload
-      ? "👑 最高管理員 (mindnodeai@gmail.com) 已解鎖上傳與覆蓋權限"
-      : "🔒 唯讀檢視（僅最高管理員 mindnodeai@gmail.com 可上傳或覆蓋檔案）";
+    lockBadge.textContent = creator
+      ? "👑 最高管理員 (mindnodeai@gmail.com) 可新增、刪除及管理教材"
+      : "🔒 唯讀檢視（僅最高管理員 mindnodeai@gmail.com 可管理教材）";
   }
 
   tbody.innerHTML = skills.map(s => {
     const meta = skillFilesMetadata[s.id] || {};
-    const url = window.RESOURCE_CONFIG?.[s.id]?.downloadUrl || meta.downloadUrl || "";
+    const url = window.PortalModel.resolveDownload(s.id, window.RESOURCE_CONFIG).url;
     const statusBadge = url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="download-link" style="display:inline-block">✓ 已開放下載 ↗</a>`
       : `<span class="role-tag user">下載待開放</span>`;
@@ -2696,6 +3100,7 @@ function renderAdminSkillsStorageTable() {
           <button type="button" class="table-btn" style="background:var(--navy);color:#fff;border-color:var(--navy);padding:6px 12px" data-upload-skill="${esc(s.id)}">
            ${url ? "🔄 覆蓋上傳新檔" : "⬆ 上傳檔案"}
           </button>
+          <button type="button" class="table-btn catalog-delete" data-delete-skill="${esc(s.id)}">刪除 Skill</button>
           <span id="upload-status-${esc(s.id)}" style="font-size:12px;color:#0f766e;font-weight:700"></span>
          </div>`
       : `<span style="font-size:12px;color:#94a3b8">🔒 僅限最高管理員操作</span>`;
@@ -2713,6 +3118,9 @@ function renderAdminSkillsStorageTable() {
   }).join("");
 
   if (canUpload) {
+    tbody.querySelectorAll("[data-delete-skill]").forEach(btn => {
+      btn.addEventListener("click", () => removeSkill(skills.find(s => s.id === btn.dataset.deleteSkill)));
+    });
     tbody.querySelectorAll("[data-upload-skill]").forEach(btn => {
       btn.addEventListener("click", async () => {
         const skillId = btn.dataset.uploadSkill;
@@ -2734,61 +3142,16 @@ function renderAdminSkillsStorageTable() {
         statusSpan.textContent = "準備上傳 0%...";
 
         try {
-          const fixedStoragePath = `skills/${skillId}/latest_skill_package`;
-          const fileRef = storageRef(storage, fixedStoragePath);
-          const metadata = {
-            contentType: file.type || "application/octet-stream",
-            contentDisposition: `attachment; filename="${encodeURIComponent(file.name)}"`,
-            customMetadata: {
-              originalFileName: file.name,
-              skillCode: skillObj?.code || "",
-              skillTitle: skillObj?.title || "",
-              uploadedBy: CREATOR_EMAIL
-            }
-          };
+          const metadata = await uploadSkillFile(skillObj,file,pct => {
+            statusSpan.textContent = "上傳中 " + pct + "%…";
+          });
+          await saveSkillFile(skillObj,metadata);
+          await window.logMemberAction(`上傳並覆蓋更新 Skill 檔案：${skillObj?.code} (${file.name})`);
 
-          const uploadTask = uploadBytesResumable(fileRef, file, metadata);
-          uploadTask.on(
-            "state_changed",
-            snapshot => {
-              const pct = Math.round((snapshot.bytesTransferred / snapshot.totalBytes) * 100);
-              statusSpan.textContent = `上傳中 ${pct}%...`;
-            },
-            error => {
-              statusSpan.style.color = "#dc2626";
-              statusSpan.textContent = "上傳失敗：" + (error.code || error.message);
-              btn.disabled = false;
-            },
-            async () => {
-              const downloadUrl = await getDownloadURL(uploadTask.snapshot.ref);
-              const nowStr = formatNowISO();
-              const docData = {
-                skillId: skillId,
-                code: skillObj?.code || "",
-                title: skillObj?.title || "",
-                fileName: file.name,
-                fileSize: file.size,
-                storagePath: fixedStoragePath,
-                downloadUrl: downloadUrl,
-                updatedAt: nowStr,
-                updatedBy: auth.currentUser?.email || CREATOR_EMAIL
-              };
-
-              await setDoc(doc(db, SKILL_FILES_COLLECTION, skillId), docData);
-              skillFilesMetadata[skillId] = docData;
-              if (window.RESOURCE_CONFIG && window.RESOURCE_CONFIG[skillId]) {
-                window.RESOURCE_CONFIG[skillId].downloadUrl = downloadUrl;
-                window.RESOURCE_CONFIG[skillId].provider = "firebase_storage";
-              }
-              if (window.refreshPortalSkillsUI) window.refreshPortalSkillsUI();
-              await window.logMemberAction(`上傳並覆蓋更新 Skill 檔案：${skillObj?.code} (${file.name})`);
-
-              statusSpan.style.color = "#047857";
-              statusSpan.textContent = "✓ 覆蓋上傳成功！";
-              window.showPortalToast(`🎉 SKILL ${skillObj?.code} 檔案已成功上傳覆蓋並開放前台下載！`);
-              setTimeout(() => renderAdminSkillsStorageTable(), 1200);
-            }
-          );
+          statusSpan.style.color = "#047857";
+          statusSpan.textContent = "✓ 覆蓋上傳成功！";
+          window.showPortalToast(`🎉 SKILL ${skillObj?.code} 檔案已成功上傳覆蓋並開放前台下載！`);
+          feedback("已發布 " + skillObj.code + " 的教材：" + file.name);
         } catch (err) {
           statusSpan.style.color = "#dc2626";
           statusSpan.textContent = "錯誤：" + err.message;
@@ -2800,17 +3163,26 @@ function renderAdminSkillsStorageTable() {
 }
 
 async function loadAllMembersForAdmin() {
+  const version = ++memberReadVersion;
+  membersReady = false;
+  allMembersCache = [];
+  updateAdminStats();
+  invalidateReport("正在載入會員資料…");
   const tbody = $("admin-members-tbody");
   tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;padding:30px">正在從 Firebase Firestore 載入最新會員資料...</td></tr>';
 
   try {
     const snap = await getDocs(collection(db, USERS_COLLECTION));
-    allMembersCache = [];
+    if (version !== memberReadVersion) return;
+    membersReady = true;
+    invalidateReport();
     snap.forEach(docSnap => allMembersCache.push({ uid: docSnap.id, ...docSnap.data() }));
     allMembersCache.sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
     updateAdminStats();
     renderAdminMembersTable();
   } catch (err) {
+    if (version !== memberReadVersion) return;
+    invalidateReport("會員資料讀取失敗，請至會員管理重新整理後再產出報告。");
     tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:#dc2626;padding:30px">讀取失敗：${esc(err.message)}</td></tr>`;
   }
 }
@@ -2966,14 +3338,18 @@ $("export-csv-btn").addEventListener("click", () => {
 });
 
 // AI 分析報告與匯出 Word（串接 gemini-4-hydrogen 模型）
-const GEMINI_MODEL = "gemini-4-hydrogen";
+const DEFAULT_GEMINI_MODEL = "gemini-4-hydrogen";
 const GEMINI_STORAGE_KEY = "tony_saas_gemini_api_key_v1";
+
+function localDate(date) {
+  return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, "0"), String(date.getDate()).padStart(2, "0")].join("-");
+}
 
 (function initDefaultReportDatesAndKey() {
   const today = new Date();
   const start = new Date(today.getFullYear(), 0, 1);
-  $("report-start-date").value = start.toISOString().slice(0, 10);
-  $("report-end-date").value = today.toISOString().slice(0, 10);
+  $("report-start-date").value = localDate(start);
+  $("report-end-date").value = localDate(today);
   try {
     const savedKey = localStorage.getItem(GEMINI_STORAGE_KEY) || "";
     if (savedKey && $("gemini-api-key-input")) $("gemini-api-key-input").value = savedKey;
@@ -2992,19 +3368,20 @@ $("toggle-gemini-key-btn")?.addEventListener("click", () => {
   input.type = input.type === "password" ? "text" : "password";
 });
 
-async function fetchGeminiHydrogenInsights(statsPayload, userApiKey) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(userApiKey)}`;
+async function fetchGeminiInsights(statsPayload, userApiKey, model) {
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const promptText = [
     "你是 TONY 楊文澤資深 AI 科技顧問設計之「新光人壽 x 龍華科大 AI指導員/領航員 共學計畫」數據分析助理。",
     "請根據以下去識別化區間統計數據，為計畫主持人與管理團隊撰寫 4 點具體、專業的「產學共學推動洞察與教學行動建議」（繁體中文）。",
-    "課程背景：AI 領航員為 3 次精華工作坊（共 10 套核心 Skill：W1 為 H11/01/H19；W2 為 N02/H10/N03/N04；W3 為 H18/32/20）；AI 指導員為 7 次工具應用課程（18 套 Skill 零重複全覆蓋）。",
+    `課程背景：AI 領航員 3 堂（${navigatorSummary()}）；AI 指導員 7 堂，共 ${course.skills.length} 套 Skill。`,
     `統計數據：${JSON.stringify(statsPayload)}`,
     "請以 JSON 陣列格式回傳 4 個物件，每個物件包含 title（標題，15字內）與 content（建議內容，60~100字），不要包含多餘說明文字。"
   ].join("\n");
 
   const resp = await fetch(endpoint, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", "x-goog-api-key": userApiKey },
+    signal: AbortSignal.timeout(45000),
     body: JSON.stringify({
       contents: [{ role: "user", parts: [{ text: promptText }] }],
       generationConfig: {
@@ -3015,134 +3392,164 @@ async function fetchGeminiHydrogenInsights(statsPayload, userApiKey) {
   });
 
   if (!resp.ok) {
-    const errText = await resp.text();
-    throw new Error(`API HTTP ${resp.status}: ${errText.slice(0, 120)}`);
+    const reason = resp.status === 404 ? "請確認模型 ID 與帳戶可用模型" :
+      resp.status === 429 ? "請確認配額或稍後重試" : "請確認金鑰、存取權及服務狀態";
+    throw new Error(`HTTP ${resp.status}，${reason}`);
   }
   const result = await resp.json();
   const rawText = result?.candidates?.[0]?.content?.parts?.[0]?.text || "[]";
   const parsed = JSON.parse(rawText);
-  if (!Array.isArray(parsed) || !parsed.length) throw new Error("回傳格式非有效陣列");
+  if (!Array.isArray(parsed) || !parsed.length || !parsed.every(item => typeof item?.title === "string" && typeof item.content === "string" && item.title.trim() && item.content.trim())) throw new Error("回傳格式非有效陣列");
   return parsed;
 }
 
-$("generate-ai-report-btn").addEventListener("click", async () => {
-  const startStr = $("report-start-date").value || "2026-01-01";
-  const endStr = $("report-end-date").value || "2027-12-31";
-  const genBtn = $("generate-ai-report-btn");
+function updateReportButtons() {
+  $("generate-ai-report-btn").disabled = reportBusy || !membersReady;
+  $("export-word-btn").disabled = reportBusy || !membersReady;
+}
 
-  const filtered = allMembersCache.filter(m => {
-    const dStr = String(m.createdAt || "").slice(0, 10);
-    return !dStr || (dStr >= startStr && dStr <= endStr);
-  });
+function invalidateReport(message = "請產出此區間的分析報告，或直接匯出 Word。") {
+  reportRevision++;
+  $("ai-report-container").textContent = message;
+  updateReportButtons();
+}
 
-  const total = filtered.length;
-  const countByIdentity = { "AI指導員": 0, "AI領航員": 0, "學員": 0, "輔導老師": 0 };
-  const orgMap = {};
-  let sumLogins = 0;
+for (const id of ["report-start-date", "report-end-date", "gemini-api-key-input", "report-model"]) {
+  $(id).addEventListener("input", () => invalidateReport());
+}
 
-  filtered.forEach(m => {
-    const idType = m.identity || "學員";
-    countByIdentity[idType] = (countByIdentity[idType] || 0) + 1;
-    const org = (m.organization || "未填寫單位").trim();
-    orgMap[org] = (orgMap[org] || 0) + 1;
-    sumLogins += Number(m.loginCount) || 0;
-  });
-
-  const avgLogins = total ? (sumLogins / total).toFixed(1) : "0.0";
-  const topOrgs = Object.entries(orgMap).sort((a, b) => b[1] - a[1]).slice(0, 8);
-
-  const fallbackInsights = [
-    {
-      title: "落實 7 次課程零重複最適配教學",
-      content: "指導員課程已將 18 套 Skill 精準分流至 U1~U7 七大單元，建議依序推進，確保學員每堂課攻克 2~4 套高關聯 Skill。"
-    },
-    {
-      title: "強化領航員 3 次工作坊專案產出",
-      content: "W1 聚焦溫暖關懷（溝通對練 H11、貼圖 01 與節慶賀卡 H19）、W2 強化知識新聞整理與視覺化（N02、H10、N03、N04）、W3 結合顧問數位孿生（20）、8 格漫畫（H18）與短影音腳本（32）。"
-    }
-  ];
-
-  let insightsList = fallbackInsights;
-  let modelStatusLabel = `${GEMINI_MODEL}（內建統計基準模式）`;
-
-  const inputKey = ($("gemini-api-key-input")?.value || "").trim();
-  if (inputKey) {
-    try {
-      localStorage.setItem(GEMINI_STORAGE_KEY, inputKey);
-    } catch {}
-    genBtn.disabled = true;
-    genBtn.textContent = `⏳ ${GEMINI_MODEL} 智慧分析中...`;
-    try {
-      insightsList = await fetchGeminiHydrogenInsights(
-        {
-          period: `${startStr} ~ ${endStr}`,
-          totalMembers: total,
-          totalLogins: sumLogins,
-          avgLoginsPerMember: avgLogins,
-          identityBreakdown: countByIdentity,
-          topOrganizations: topOrgs
-        },
-        inputKey
-      );
-      modelStatusLabel = `${GEMINI_MODEL}（雲端即時推理完成）`;
-    } catch (err) {
-      console.warn("Gemini API fallback:", err);
-      modelStatusLabel = `${GEMINI_MODEL}（API 連線異常，已自動切換內建洞察）`;
-      window.showPortalToast(`⚠ ${GEMINI_MODEL} 呼叫未成功，已改用內建分析模板`);
-    } finally {
-      genBtn.disabled = false;
-      genBtn.textContent = `✨ 以 ${GEMINI_MODEL} 產出報告`;
-    }
+async function generateReport() {
+  if (!membersReady || reportBusy) return null;
+  const startStr = $("report-start-date").value;
+  const endStr = $("report-end-date").value;
+  if (!startStr || !endStr || startStr > endStr) {
+    invalidateReport("請填妥日期，起始日期必須早於或等於結束日期。");
+    return null;
   }
+  const revision = reportRevision;
+  const genBtn = $("generate-ai-report-btn");
+  const model = $("report-model").value.trim() || DEFAULT_GEMINI_MODEL;
+  reportBusy = true;
+  updateReportButtons();
+  try {
+    const filtered = allMembersCache.filter(m => {
+      const dStr = String(m.createdAt || "").slice(0, 10);
+      return dStr >= startStr && dStr <= endStr;
+    });
 
-  $("ai-report-container").innerHTML = `
-    <div id="word-export-content">
-      <h2 style="color:#0b2038;margin-bottom:6px;font-size:22px">新光人壽 x 龍華科大 AI指導員/領航員 共學計畫｜商業與學習數據 AI 分析報告</h2>
-      <p style="font-size:13px;color:#64748b;margin-top:0">
-        統計區間：<strong>${esc(startStr)} 至 ${esc(endStr)}</strong> ｜ 報告產出時間：${esc(formatNowISO())} ｜ AI 模型：<strong>${esc(modelStatusLabel)}</strong><br>
-        計畫主持人：許麗萍 主任 ｜ 系統設計：TONY 楊文澤 資深 AI 科技顧問
-      </p>
-      <h3>一、 區間關鍵營運指標摘要 (Executive Summary)</h3>
-      <ul>
-        <li><strong>區間註冊總人數：</strong>共 <strong>${total}</strong> 位成員完成註冊建檔。</li>
-        <li><strong>累計總登錄互動次數：</strong>共 <strong>${sumLogins}</strong> 次（平均每位成員登錄 <strong>${avgLogins}</strong> 次）。</li>
-        <li><strong>角色結構分佈：</strong>AI 指導員 <strong>${countByIdentity["AI指導員"] || 0}</strong> 人、AI 領航員 <strong>${countByIdentity["AI領航員"] || 0}</strong> 人、學員 <strong>${countByIdentity["學員"] || 0}</strong> 人、輔導老師 <strong>${countByIdentity["輔導老師"] || 0}</strong> 人。</li>
-      </ul>
-      <h3>二、 參與身份與課程模組配適統計</h3>
-      <table>
-        <thead><tr><th>參與身份類別</th><th>註冊人數</th><th>佔比 (%)</th><th>對應教學模組建議</th></tr></thead>
-        <tbody>
-          ${Object.entries(countByIdentity).map(([roleName, cnt]) => {
-            const pct = total ? ((cnt / total) * 100).toFixed(1) : "0.0";
-            const guide = roleName === "AI領航員" ? "3次精華工作坊 (10套核心Skill整合實作)" : roleName === "AI指導員" ? "7次工具應用課程 (18套Skill零重複全覆蓋)" : "依班別搭配18套保險情境教學Skill";
-            return `<tr><td><strong>${esc(roleName)}</strong></td><td>${cnt} 人</td><td>${pct}%</td><td>${esc(guide)}</td></tr>`;
-          }).join("")}
-        </tbody>
-      </table>
-      <h3>三、 學校與企業參與排行 (Top Organizations)</h3>
-      <table>
-        <thead><tr><th>排名</th><th>學校 / 企業名稱</th><th>參與人數</th></tr></thead>
-        <tbody>
-          ${topOrgs.length ? topOrgs.map(([orgName, cnt], idx) => `<tr><td>第 ${idx + 1} 名</td><td><strong>${esc(orgName)}</strong></td><td>${cnt} 人</td></tr>`).join("") : '<tr><td colspan="3">此區間尚無單位數據</td></tr>'}
-        </tbody>
-      </table>
-      <h3>四、 TONY 顧問 × ${esc(GEMINI_MODEL)} 智能洞察與產學推動建議</h3>
-      <ol>
-        ${insightsList.map(item => `<li><strong>${esc(item.title || "重點建議")}：</strong>${esc(item.content || "")}</li>`).join("")}
-      </ol>
-      <p style="font-size:12px;color:#64748b;margin-top:20px;border-top:1px solid #cbd5e1;padding-top:10px">
-        © 2026 TonyStudio. 本學習平台與分析報告由 TONY 楊文澤資深AI科技顧問設計（AI 分析模型：${esc(GEMINI_MODEL)}）. All Rights Reserved.
-      </p>
-    </div>
-  `;
-  window.showPortalToast(`✨ 已完成 ${GEMINI_MODEL} 分析報告產出！可點擊右側按鈕輸出成 Word 檔。`);
-});
+    const total = filtered.length;
+    const countByIdentity = { "AI指導員": 0, "AI領航員": 0, "學員": 0, "輔導老師": 0 };
+    const orgMap = Object.create(null);
+    let sumLogins = 0;
+
+    filtered.forEach(m => {
+      const idType = m.identity || "學員";
+      countByIdentity[idType] = (countByIdentity[idType] || 0) + 1;
+      const org = (m.organization || "未填寫單位").trim();
+      orgMap[org] = (orgMap[org] || 0) + 1;
+      sumLogins += Number(m.loginCount) || 0;
+    });
+
+    const avgLogins = total ? (sumLogins / total).toFixed(1) : "0.0";
+    const topOrgs = Object.entries(orgMap).sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+    const fallbackInsights = [
+      {
+        title: "落實 7 次課程零重複最適配教學",
+        content: `指導員課程共 ${course.skills.length} 套 Skill，依七個單元安排。請參照各堂教材清單規劃實作。`
+      },
+      {
+        title: "強化領航員 3 次工作坊專案產出",
+        content: navigatorSummary()
+      }
+    ];
+
+    let insightsList = fallbackInsights;
+    let modelStatusLabel = "內建統計與教學建議（未使用雲端模型）";
+
+    const inputKey = ($("gemini-api-key-input")?.value || "").trim();
+    if (inputKey) {
+      try {
+        localStorage.setItem(GEMINI_STORAGE_KEY, inputKey);
+      } catch {}
+      genBtn.textContent = `⏳ ${model} 智慧分析中...`;
+      try {
+        insightsList = await fetchGeminiInsights(
+          {
+            period: `${startStr} ~ ${endStr}`,
+            totalMembers: total,
+            totalLogins: sumLogins,
+            avgLoginsPerMember: avgLogins,
+            identityBreakdown: countByIdentity,
+            topOrganizations: topOrgs
+          },
+          inputKey, model
+        );
+        modelStatusLabel = `${model}（雲端分析完成）`;
+      } catch (err) {
+        console.warn("Gemini API fallback:", err);
+        modelStatusLabel = `內建統計與教學建議（${model} 呼叫失敗：${err.message}）`;
+      }
+    }
+    if (revision !== reportRevision) return null;
+
+    $("ai-report-container").innerHTML = `
+      <div id="word-export-content" data-start="${esc(startStr)}" data-end="${esc(endStr)}">
+        <h2 style="color:#0b2038;margin-bottom:6px;font-size:22px">新光人壽 x 龍華科大 AI指導員/領航員 共學計畫｜商業與學習數據 AI 分析報告</h2>
+        <p style="font-size:13px;color:#64748b;margin-top:0">
+          統計區間：<strong>${esc(startStr)} 至 ${esc(endStr)}</strong> ｜ 報告產出時間：${esc(formatNowISO())} ｜ 分析來源：<strong>${esc(modelStatusLabel)}</strong><br>
+          計畫主持人：許麗萍 主任 ｜ 系統設計：TONY 楊文澤 資深 AI 科技顧問
+        </p>
+        <h3>一、 區間關鍵營運指標摘要 (Executive Summary)</h3>
+        <ul>
+          <li><strong>區間註冊總人數：</strong>共 <strong>${total}</strong> 位成員完成註冊建檔。</li>
+          <li><strong>累計總登錄互動次數：</strong>共 <strong>${sumLogins}</strong> 次（平均每位成員登錄 <strong>${avgLogins}</strong> 次）。</li>
+          <li><strong>角色結構分佈：</strong>AI 指導員 <strong>${countByIdentity["AI指導員"] || 0}</strong> 人、AI 領航員 <strong>${countByIdentity["AI領航員"] || 0}</strong> 人、學員 <strong>${countByIdentity["學員"] || 0}</strong> 人、輔導老師 <strong>${countByIdentity["輔導老師"] || 0}</strong> 人。</li>
+        </ul>
+        <h3>二、 參與身份與課程模組配適統計</h3>
+        <table>
+          <thead><tr><th>參與身份類別</th><th>註冊人數</th><th>佔比 (%)</th><th>對應教學模組建議</th></tr></thead>
+          <tbody>
+            ${Object.entries(countByIdentity).map(([roleName, cnt]) => {
+              const pct = total ? ((cnt / total) * 100).toFixed(1) : "0.0";
+              const guide = roleName === "AI領航員" ? `3次精華工作坊（${course.paths.navigator.lessons.reduce((n,l)=>n+l.skillCodes.length,0)} 套 Skill）` : roleName === "AI指導員" ? `7次工具應用課程（${course.skills.length} 套 Skill）` : `依班別搭配 ${course.skills.length} 套保險情境教學 Skill`;
+              return `<tr><td><strong>${esc(roleName)}</strong></td><td>${cnt} 人</td><td>${pct}%</td><td>${esc(guide)}</td></tr>`;
+            }).join("")}
+          </tbody>
+        </table>
+        <h3>三、 學校與企業參與排行 (Top Organizations)</h3>
+        <table>
+          <thead><tr><th>排名</th><th>學校 / 企業名稱</th><th>參與人數</th></tr></thead>
+          <tbody>
+            ${topOrgs.length ? topOrgs.map(([orgName, cnt], idx) => `<tr><td>第 ${idx + 1} 名</td><td><strong>${esc(orgName)}</strong></td><td>${cnt} 人</td></tr>`).join("") : '<tr><td colspan="3">此區間尚無單位數據</td></tr>'}
+          </tbody>
+        </table>
+        <h3>四、 教學洞察與產學推動建議</h3>
+        <ol>
+          ${insightsList.map(item => `<li><strong>${esc(item.title || "重點建議")}：</strong>${esc(item.content || "")}</li>`).join("")}
+        </ol>
+        <p style="font-size:12px;color:#64748b;margin-top:20px;border-top:1px solid #cbd5e1;padding-top:10px">
+          © 2026 TonyStudio. 本學習平台與分析報告由 TONY 楊文澤資深AI科技顧問設計. All Rights Reserved.
+        </p>
+      </div>
+    `;
+    window.showPortalToast("分析報告已完成，可匯出 Word。");
+    return $("word-export-content");
+  } finally {
+    reportBusy = false;
+    genBtn.textContent = "✨ 產出分析報告";
+    updateReportButtons();
+  }
+}
+
+$("generate-ai-report-btn").addEventListener("click", generateReport);
 
 $("export-word-btn").addEventListener("click", async () => {
-  if (!$("word-export-content")) await $("generate-ai-report-btn").click();
-  const contentHtml = $("ai-report-container").innerHTML;
-  const startStr = $("report-start-date").value || "2026";
-  const endStr = $("report-end-date").value || "2027";
+  if (reportBusy || !membersReady) return;
+  const report = $("word-export-content") || await generateReport();
+  if (!report || !report.isConnected) return;
+  const contentHtml = report.outerHTML;
+  const { start: startStr, end: endStr } = report.dataset;
 
   const wordDoc = `<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'><head><meta charset="utf-8"><title>AI指導員x領航員_AI分析報告</title><style>body{font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;color:#122b42;line-height:1.7;padding:20px}h2{color:#0b2038;font-size:18pt}h3{color:#1965a4;font-size:13.5pt;border-bottom:1px solid #cbd5e1;padding-bottom:4px;margin-top:18px}table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid #64748b;padding:8px 10px;text-align:left;font-size:10.5pt}th{background-color:#eef2f5;font-weight:bold}</style></head><body>${contentHtml}</body></html>`;
   const blob = new Blob(["\ufeff", wordDoc], { type: "application/msword;charset=utf-8" });
@@ -3156,6 +3563,111 @@ $("export-word-btn").addEventListener("click", async () => {
   URL.revokeObjectURL(url);
   window.showPortalToast("📄 已成功下載 Word 格式 (.doc) 分析報告！");
 });
+onAuthStateChanged(auth, async user => {
+  if (isRegisteringFlow) return;
+
+  if (!user) {
+    unsubscribeSkillFiles?.();
+    unsubscribeSkillFiles = null;
+    resetSkillMetadata();
+    catalogSignature = "";
+    catalogReady = false;
+    catalogError = "";
+    applyCatalog([]);
+    toggleSkillForm(false);
+    feedback("");
+    pendingGoogleUser = null;
+    for (const dialog of document.querySelectorAll("dialog[open]")) dialog.close();
+    memberReadVersion++;
+    membersReady = false;
+    allMembersCache = [];
+    invalidateReport("請先載入會員資料。");
+    $("admin-members-tbody").replaceChildren();
+    $("admin-skills-tbody").replaceChildren();
+    $("history-dialog-body").replaceChildren();
+    window.refreshPortalSkillsUI?.(true);
+    currentUserProfile = null;
+    $("auth-gate-view").hidden = false;
+    $("app-main-wrapper").hidden = true;
+    return;
+  }
+
+  const isPasswordUser = user.providerData.some(p => p.providerId === "password");
+  if (isPasswordUser && !user.emailVerified) {
+    await signOut(auth);
+    showAuthAlert("⚠️ 您的信箱尚未完成驗證！請至信箱點擊驗證連結。", "error");
+    return;
+  }
+
+  const email = (user.email || "").toLowerCase();
+  const isCreator = email === CREATOR_EMAIL;
+  const userRef = doc(db, USERS_COLLECTION, user.uid);
+
+  try {
+    const snap = await getDoc(userRef);
+    const nowStr = formatNowISO();
+
+    if (!snap.exists()) {
+      if (isCreator) {
+        const creatorProfile = {
+          uid: user.uid,
+          email: email,
+          realName: user.displayName || "TONY 楊文澤 老師",
+          organization: "龍華科技大學 / 脈動心聯 / 智策慧",
+          identity: "AI指導員",
+          role: "admin",
+          isSystemCreator: true,
+          createdAt: nowStr,
+          lastLoginAt: nowStr,
+          loginCount: 1,
+          authProvider: isPasswordUser ? "email" : "google",
+          history: [{ time: nowStr, action: "系統創作者最高管理員首次登入建檔" }]
+        };
+        await setDoc(userRef, creatorProfile);
+        currentUserProfile = creatorProfile;
+        enterMainApplication(creatorProfile);
+      } else {
+        pendingGoogleUser = user;
+        $("g-name").value = user.displayName || "";
+        $("google-profile-dialog").showModal();
+      }
+    } else {
+      const data = snap.data();
+      const newCount = (Number(data.loginCount) || 0) + 1;
+      const historyArr = Array.isArray(data.history) ? [...data.history] : [];
+      historyArr.unshift({ time: nowStr, action: "成功登入系統 (第 " + newCount + " 次登錄)" });
+
+      const updatedRole = isCreator ? "admin" : (data.role || "user");
+      const updatedFields = {
+        role: updatedRole,
+        isSystemCreator: isCreator ? true : Boolean(data.isSystemCreator),
+        lastLoginAt: nowStr,
+        loginCount: newCount,
+        history: historyArr.slice(0, 60)
+      };
+
+      await updateDoc(userRef, updatedFields);
+      currentUserProfile = { ...data, ...updatedFields, uid: user.uid };
+      enterMainApplication(currentUserProfile);
+    }
+  } catch (err) {
+    console.error("Profile load error:", err);
+    const fallbackProfile = {
+      uid: user.uid,
+      email: email,
+      realName: user.displayName || email.split("@")[0],
+      organization: "已驗證會員",
+      identity: isCreator ? "系統創作者" : "學員",
+      role: isCreator ? "admin" : "user",
+      isSystemCreator: isCreator,
+      loginCount: 1
+    };
+    currentUserProfile = fallbackProfile;
+    enterMainApplication(fallbackProfile);
+  }
+});
+
+window.finishPortalAuthSetup();
 </script>
 </body>
 </html>
